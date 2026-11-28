@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T12:26:36Z",
+  "updatedAt": "2026-11-28T12:41:35Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -222,19 +222,19 @@
         "hotTitle": "巴拉拉东北魔仙"
       },
       {
-        "title": "明天国考：申论考前最后提醒！（加油各位）",
-        "url": "https://www.bilibili.com/video/BV17h1KzLE1b",
+        "title": "申论系统课（全国通用）（适用2025年和2026年备考学生）——公考小马哥",
+        "url": "https://www.bilibili.com/video/BV1YM4y137h3",
         "desc": "",
         "rank": 7,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV17h1KzLE1b",
-        "author": "欢哥公考讲堂",
-        "duration": "4:14",
-        "cover": "//i1.hdslb.com/bfs/archive/d5e4d8d85780a4d37a7d2ce52477bee02700e1a6.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV17h1KzLE1b&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "",
+        "content": "",
+        "bvid": "BV1YM4y137h3",
+        "author": "刘文超Vin",
+        "duration": "1701:5",
+        "cover": "//i0.hdslb.com/bfs/archive/e1991f59e2cb06e6ecce29d5c5d7ba3e6dbeb9e0.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1YM4y137h3&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "小马哥国考申论考前叮嘱"
       },
       {
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1795868765217,
+    "thepaper": 1795869664306,
     "bilibili": 1795868170982,
-    "qbitai": 1795868795801,
-    "36kr": 1795868796075
+    "qbitai": 1795869694771,
+    "36kr": 1795869695204
   },
   "failures": {}
 }
