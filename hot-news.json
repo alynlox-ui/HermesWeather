@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:26:33Z",
+  "updatedAt": "2026-11-29T14:41:36Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -608,6 +608,26 @@
     ],
     "qbitai": [
       {
+        "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+        "url": "https://www.qbitai.com/2026/11/513767.html",
+        "desc": "辍学并加入AI实验室",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/11/qbit-e4731c6e-71a2-4f8a-ba45-cc1686c705cc.png",
+        "date": "2026-11-29T22:27:27",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
+        "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+        "url": "https://www.qbitai.com/2026/11/513753.html",
+        "desc": "",
+        "cover": "",
+        "date": "2026-11-29T22:27:14",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 2
+      },
+      {
         "title": "腾讯AI赛马：WorkBuddy已立",
         "url": "https://www.qbitai.com/2026/11/513721.html",
         "desc": "",
@@ -615,7 +635,7 @@
         "date": "2026-11-29T14:48:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 3
       },
       {
         "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
@@ -625,7 +645,7 @@
         "date": "2026-11-29T14:37:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 4
       },
       {
         "title": "机器人也有“三折叠”了！明年量产进家庭",
@@ -635,7 +655,7 @@
         "date": "2026-11-29T12:53:48",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 5
       },
       {
         "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
@@ -645,7 +665,7 @@
         "date": "2026-11-29T12:23:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 6
       },
       {
         "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
@@ -655,7 +675,7 @@
         "date": "2026-11-29T12:20:03",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 7
       },
       {
         "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
@@ -665,7 +685,7 @@
         "date": "2026-11-29T11:30:12",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 8
       },
       {
         "title": "200亿美元…史上最贵AI自媒体",
@@ -675,7 +695,7 @@
         "date": "2026-11-28T22:38:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 9
       },
       {
         "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
@@ -685,7 +705,7 @@
         "date": "2026-11-28T22:29:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 10
       },
       {
         "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
@@ -695,7 +715,7 @@
         "date": "2026-11-28T22:12:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 11
       },
       {
         "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
@@ -705,7 +725,7 @@
         "date": "2026-11-28T20:53:02",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 12
       },
       {
         "title": "最新：黎曼猜想证明通过独立验证！",
@@ -715,7 +735,7 @@
         "date": "2026-11-28T20:42:37",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 13
       },
       {
         "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
@@ -725,7 +745,7 @@
         "date": "2026-11-28T20:25:48",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 14
       },
       {
         "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
@@ -735,7 +755,7 @@
         "date": "2026-11-28T13:54:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
@@ -745,7 +765,7 @@
         "date": "2026-11-27T22:07:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
@@ -755,7 +775,7 @@
         "date": "2026-11-27T19:18:24",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
@@ -765,7 +785,7 @@
         "date": "2026-11-27T15:39:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "DeepSeek APP突然更新账单，网友：要收费了？",
@@ -775,7 +795,7 @@
         "date": "2026-11-27T15:29:10",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 19
       },
       {
         "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
@@ -785,7 +805,7 @@
         "date": "2026-11-27T15:01:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 20
       },
       {
         "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
@@ -795,7 +815,7 @@
         "date": "2026-11-27T12:05:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 21
       },
       {
         "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
@@ -805,7 +825,7 @@
         "date": "2026-11-27T12:05:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 22
       },
       {
         "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
@@ -815,7 +835,7 @@
         "date": "2026-11-27T11:53:49",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 23
       },
       {
         "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
@@ -825,7 +845,7 @@
         "date": "2026-11-27T11:45:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 24
       },
       {
         "title": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
@@ -835,7 +855,7 @@
         "date": "2026-11-27T11:33:11",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 25
       },
       {
         "title": "百亿具身独角兽破壁，玩家集体涌向它的牌桌",
@@ -845,7 +865,7 @@
         "date": "2026-11-27T11:23:25",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 26
       },
       {
         "title": "第三批嘉宾来袭！速戳报名MEET2027，驭见AI新共识！",
@@ -855,7 +875,7 @@
         "date": "2026-11-27T10:56:03",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 27
       },
       {
         "title": "乾崑共创者计划发布：加入乾崑生态，共创出行未来！",
@@ -865,7 +885,7 @@
         "date": "2026-11-27T10:19:12",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 28
       },
       {
         "title": "陶哲轩下场验证黎曼猜想！“AI批量吐证明就像发电厂排核废料”",
@@ -875,7 +895,7 @@
         "date": "2026-11-27T10:03:10",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 29
       },
       {
         "title": "AI 3D界的“X光”来了！一图直出巴洛克雕塑，3D打印开箱即用",
@@ -883,26 +903,6 @@
         "desc": "还得是科班尖子生",
         "cover": "",
         "date": "2026-11-26T20:39:08",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 28
-      },
-      {
-        "title": "90 秒自动换装补能，具微科技“潘多拉”支撑机器人无人化值守",
-        "url": "https://www.qbitai.com/2026/11/512972.html",
-        "desc": "全栈方案破解工业机器人连续作业难题",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/11/826beb657fe9e9df20a821082ff9abe0.png",
-        "date": "2026-11-26T18:07:55",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "极客公园创新大会 2027 全议程公布！",
-        "url": "https://www.qbitai.com/2026/11/512952.html",
-        "desc": "今天，IF 2027 全议程揭晓。",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/11/e3216a1929f9bff8ccd565f5fd0c50bb-e1795681150823.png",
-        "date": "2026-11-26T16:19:20",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1795962363376,
+    "thepaper": 1795963263306,
     "bilibili": 1795961646857,
-    "qbitai": 1795962393481,
-    "36kr": 1795962393903
+    "qbitai": 1795963295732,
+    "36kr": 1795963296072
   },
   "failures": {}
 }
