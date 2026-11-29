@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T04:41:21Z",
+  "updatedAt": "2026-11-29T04:56:21Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "机器人也有“三折叠”了！明年量产进家庭",
+        "url": "https://www.qbitai.com/2026/11/513654.html",
+        "desc": "",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/11/befa358b063c25864488de6e1c0179b6.webp",
+        "date": "2026-11-29T12:53:48",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
         "url": "https://www.qbitai.com/2026/11/513642.html",
         "desc": "让安全训练持续获得新的挑战与反馈",
@@ -615,7 +625,7 @@
         "date": "2026-11-29T12:23:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
@@ -625,7 +635,7 @@
         "date": "2026-11-29T12:20:03",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
@@ -635,7 +645,7 @@
         "date": "2026-11-29T11:30:12",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "200亿美元…史上最贵AI自媒体",
@@ -645,7 +655,7 @@
         "date": "2026-11-28T22:38:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
@@ -655,7 +665,7 @@
         "date": "2026-11-28T22:29:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
@@ -665,7 +675,7 @@
         "date": "2026-11-28T22:12:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
@@ -675,7 +685,7 @@
         "date": "2026-11-28T20:53:02",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "最新：黎曼猜想证明通过独立验证！",
@@ -685,7 +695,7 @@
         "date": "2026-11-28T20:42:37",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
@@ -695,7 +705,7 @@
         "date": "2026-11-28T20:25:48",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
@@ -705,7 +715,7 @@
         "date": "2026-11-28T13:54:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
@@ -715,7 +725,7 @@
         "date": "2026-11-27T22:07:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
@@ -725,7 +735,7 @@
         "date": "2026-11-27T19:18:24",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
@@ -735,7 +745,7 @@
         "date": "2026-11-27T15:39:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "DeepSeek APP突然更新账单，网友：要收费了？",
@@ -745,7 +755,7 @@
         "date": "2026-11-27T15:29:10",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
@@ -755,7 +765,7 @@
         "date": "2026-11-27T15:01:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
@@ -765,7 +775,7 @@
         "date": "2026-11-27T12:05:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
@@ -775,7 +785,7 @@
         "date": "2026-11-27T12:05:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
@@ -785,7 +795,7 @@
         "date": "2026-11-27T11:53:49",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
@@ -795,7 +805,7 @@
         "date": "2026-11-27T11:45:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
@@ -805,7 +815,7 @@
         "date": "2026-11-27T11:33:11",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "百亿具身独角兽破壁，玩家集体涌向它的牌桌",
@@ -815,7 +825,7 @@
         "date": "2026-11-27T11:23:25",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "第三批嘉宾来袭！速戳报名MEET2027，驭见AI新共识！",
@@ -825,7 +835,7 @@
         "date": "2026-11-27T10:56:03",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "乾崑共创者计划发布：加入乾崑生态，共创出行未来！",
@@ -835,7 +845,7 @@
         "date": "2026-11-27T10:19:12",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "陶哲轩下场验证黎曼猜想！“AI批量吐证明就像发电厂排核废料”",
@@ -845,7 +855,7 @@
         "date": "2026-11-27T10:03:10",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "AI 3D界的“X光”来了！一图直出巴洛克雕塑，3D打印开箱即用",
@@ -855,7 +865,7 @@
         "date": "2026-11-26T20:39:08",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "90 秒自动换装补能，具微科技“潘多拉”支撑机器人无人化值守",
@@ -865,7 +875,7 @@
         "date": "2026-11-26T18:07:55",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "极客公园创新大会 2027 全议程公布！",
@@ -875,7 +885,7 @@
         "date": "2026-11-26T16:19:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "报名最后2天｜AI浪潮之中，来认识创造未来的人",
@@ -885,7 +895,7 @@
         "date": "2026-11-26T15:36:04",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
@@ -893,16 +903,6 @@
         "desc": "30秒一镜到底，可自动编排镜头",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/11/article-image-12-1.jpg",
         "date": "2026-11-26T14:41:23",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "任少卿带着世界模型3.0来了！蔚来智驾训练提效5倍，座舱也用上强化学习",
-        "url": "https://www.qbitai.com/2026/11/512897.html",
-        "desc": "李斌坦言：不做AI变革可能活不下去",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/11/232a5eedc6c91bf09d482433776bac2a.png",
-        "date": "2026-11-26T11:23:35",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -950,6 +950,26 @@
         "rank": 4
       },
       {
+        "title": "长征六号丙遥三运载火箭发射成功",
+        "url": "https://m.36kr.com/newsflashes/4090348248349313",
+        "desc": "北京时间2026年11月29日11时53分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，将天基云技术验证01星、02星，中科卫星12星、13星共4颗卫星送入预定轨道，飞行试验任务取得圆满成功。此次任务是长征系列运载火箭的第683次飞行。（央视新闻）",
+        "cover": "",
+        "date": 1795928138000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "全国微短剧累计用户规模突破8.5亿 市场迈入千亿量级",
+        "url": "https://m.36kr.com/newsflashes/4090225015748998",
+        "desc": "近年来，我国微短剧发展迅速。数据显示，全国微短剧累计用户规模突破8.5亿，市场迈入千亿量级。与此同时，微短剧也正在成为地方文旅传播与吸引客流的轻量化载体。数据显示，2026年国家广播电视总局“微短剧+”行动计划，两批共281部推荐剧目中，“跟着微短剧去旅行”文旅赛道共入选131部，居各单元之首。多地依托本土资源，把非遗、民俗、自然景观、茶文化等特色元素搬进短剧，通过线上优质内容引流，带动线下景区、商圈消费，让线上流量转化为实实在在的消费增量。（央视财经）",
+        "cover": "",
+        "date": 1795927679000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
         "title": "张朝阳：有点庆幸搜狐没做大模型，集中资源在社交领域",
         "url": "https://m.36kr.com/newsflashes/4090230917855881",
         "desc": "在2026关注流舞蹈盛典上，搜狐创始人、董事局主席兼首席执行官张朝阳回应了搜狐不做大模型的选择。他表示，2022年大模型取得新技术突破之后，所有企业都在进入，我们庆幸当时没有进场。事实证明，这一方向的投入规模太大，必须靠新的创新把算法成本降下来。他表示，如果投入进去，钱很快就烧完了。也正是因此，搜狐将资源集中在社交领域，从产品研发、线下活动、创作者扶持多管齐下打磨“关注流”。（界面新闻）",
@@ -957,7 +977,7 @@
         "date": 1795926029000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 7
       },
       {
         "title": "Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰",
@@ -967,7 +987,7 @@
         "date": 1795924828000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 8
       },
       {
         "title": "A股重要调整 明起实施",
@@ -977,7 +997,7 @@
         "date": 1795923580000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 9
       },
       {
         "title": "谷歌被勒令停止在比利时建设数据中心",
@@ -987,7 +1007,7 @@
         "date": 1795922243000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 10
       },
       {
         "title": "中国物流与采购联合会：物流行业平台化转型意愿较为明显",
@@ -997,7 +1017,7 @@
         "date": 1795921248000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 11
       },
       {
         "title": "江西下达15.2亿元促进高质量发展激励资金",
@@ -1007,7 +1027,7 @@
         "date": 1795920086000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 12
       },
       {
         "title": "韩国金融机构周日磋商股市稳定基金细则 规模有望扩至20万亿韩元",
@@ -1017,7 +1037,7 @@
         "date": 1795919059075,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 13
       },
       {
         "title": "新疆油田天然气日产突破1700万立方米 创历史新高",
@@ -1027,7 +1047,7 @@
         "date": 1795918943000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 14
       },
       {
         "title": "美国大学理事会系统遭网络攻击 部分用户信息泄露",
@@ -1037,7 +1057,7 @@
         "date": 1795917715000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "斯科特·阿伦森：AI实验室可能掌握重大密码分析突破，P≠NP证明或已不再遥远",
@@ -1047,7 +1067,7 @@
         "date": 1795916448000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "河南省首个“量超智融合计算系统”上线国家超算互联网",
@@ -1057,7 +1077,7 @@
         "date": 1795915201000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "国常会定调后，资本市场持续回暖有望获支撑",
@@ -1067,7 +1087,7 @@
         "date": 1795914187017,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "何小鹏：机器人交付后首年预计实现良好盈利",
@@ -1077,7 +1097,7 @@
         "date": 1795859881000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 19
       },
       {
         "title": "中信证券：中资境外融资市场或加速结构重塑，信用定价主线亦将随产业发展重心的转移持续演变",
@@ -1087,7 +1107,7 @@
         "date": 1795857861000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 20
       },
       {
         "title": "鑫科材料：XKC70385产品研发取得关键阶段性突破",
@@ -1097,7 +1117,7 @@
         "date": 1795856389000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 21
       },
       {
         "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
@@ -1107,7 +1127,7 @@
         "date": 1795856027772,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 22
       },
       {
         "title": "神舟二十三号和神舟二十四号航天员在轨交接仪式开始",
@@ -1117,7 +1137,7 @@
         "date": 1795855320315,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 23
       },
       {
         "title": "《AIGC内容生产行业自律公约》发布",
@@ -1127,35 +1147,15 @@
         "date": 1795854207000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "美团：中餐申遗在即，2026年黑珍珠境外榜覆盖7城135家餐厅",
-        "url": "https://m.36kr.com/newsflashes/4089152606435974",
-        "desc": "11月27日，美团官微表示，中餐申遗之际，美团邀请“一带一路”记者团走进黑珍珠餐厅，向各国记者展示中国地方风味与厨师手艺。2026年，黑珍珠境外榜覆盖7城135家餐厅、35个菜系，餐厅数量同比增长18.4%。11月30日至12月5日，联合国教科文组织第21届非遗大会将在福建厦门举办。大会有望见证“中餐——中国人关于食物烹饪及享用的知识和实践”项目首次列入非遗名录。美团黑珍珠餐厅指南表示，将继续支持各地厨师传承非遗美食技艺，为他们创造更多对外交流的机会，助力中国美食走出去。",
-        "cover": "",
-        "date": 1795854068263,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "马斯克：谷歌已表示有兴趣从SpaceX租用更多算力",
-        "url": "https://m.36kr.com/newsflashes/4089093439715968",
-        "desc": "马斯克表示，谷歌已表示有兴趣从SpaceX租用更多算力。用于高带宽训练、大规模连续算力集群的租赁价格正在上涨，部分时段涨幅十分明显；而小规模算力（约 5000 块 GPU 以内）的价格则在走低。整体来看，SpaceX 算力业务的单 GPU 平均租赁价格呈上行趋势。”此前，马斯克近已在SpaceX内部向员工摊牌：公司自家的AI模型开发落后于竞争对手，与其拿GPU训练Grok，不如直接把算力租给对手，赚得更多。这意味着马斯克已经将AI业务的重心转向打造超算中心出租算力，而不是在大模型战线上与OpenAI和Anthropic正面竞争。（新浪财经）",
-        "cover": "",
-        "date": 1795852248000,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 24
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1795927264756,
+    "thepaper": 1795928165492,
     "bilibili": 1795926643876,
-    "qbitai": 1795927280764,
-    "36kr": 1795927281108
+    "qbitai": 1795928181588,
+    "36kr": 1795928181883
   },
   "failures": {}
 }
