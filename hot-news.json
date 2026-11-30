@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:32:07Z",
+  "updatedAt": "2026-11-30T12:41:40Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -126,16 +126,36 @@
     ],
     "bilibili": [
       {
-        "title": "神舟23号载人飞船返回纪实",
-        "url": "https://search.bilibili.com/all?keyword=%E7%A5%9E%E8%88%9F23%E5%8F%B7%E8%BD%BD%E4%BA%BA%E9%A3%9E%E8%88%B9%E8%BF%94%E5%9B%9E%E7%BA%AA%E5%AE%9E",
+        "title": "神舟二十三号载人飞船返回纪实",
+        "url": "https://www.bilibili.com/video/BV1Mj19zcEsS",
         "desc": "",
-        "rank": 1
+        "rank": 1,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1Mj19zcEsS",
+        "author": "央视新闻",
+        "duration": "17:26",
+        "cover": "//i0.hdslb.com/bfs/archive/26a67bd48de01af02f494f39ff9ef93609514d56.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Mj19zcEsS&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "神舟23号载人飞船返回纪实"
       },
       {
-        "title": "高中生用AI攻克82个数学问题",
-        "url": "https://search.bilibili.com/all?keyword=%E9%AB%98%E4%B8%AD%E7%94%9F%E7%94%A8AI%E6%94%BB%E5%85%8B82%E4%B8%AA%E6%95%B0%E5%AD%A6%E9%97%AE%E9%A2%98",
+        "title": "争议绝平！哈兰德破门，恩佐精彩捅射，加布里埃尔肘击，廷贝尔绝平，曼城2比2阿森纳！",
+        "url": "https://www.bilibili.com/video/BV1eu12zQEDh",
         "desc": "",
-        "rank": 2
+        "rank": 2,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "争议绝平！哈兰德破门，恩佐精彩捅射，加布里埃尔肘击，廷贝尔绝平，曼城2比2阿森纳！",
+        "content": "争议绝平！哈兰德破门，恩佐精彩捅射，加布里埃尔肘击，廷贝尔绝平，曼城2比2阿森纳！",
+        "bvid": "BV1eu12zQEDh",
+        "author": "巅峰球迷汇",
+        "duration": "5:42",
+        "cover": "//i0.hdslb.com/bfs/archive/cd5cbe8af96653ab55cc88426a8976e751242a69.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1eu12zQEDh&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "阿森纳VS曼城焦点战争议"
       },
       {
         "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
@@ -154,10 +174,58 @@
         "hotTitle": "金正恩将访华"
       },
       {
+        "title": "16岁高中生，但在AI辅助下攻克82个数学问题",
+        "url": "https://www.bilibili.com/video/BV1sx1yzAETX",
+        "desc": "",
+        "rank": 4,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1sx1yzAETX",
+        "author": "分析学爱好者",
+        "duration": "4:3",
+        "cover": "//i0.hdslb.com/bfs/archive/44d3248b0aa8639be154a19e1744cc33e54a7b77.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1sx1yzAETX&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "高中生用AI攻克82个数学问题"
+      },
+      {
+        "title": "感谢GTA6让大家重新认识并喜爱这首歌",
+        "url": "https://www.bilibili.com/video/BV1Fe19zUErK",
+        "desc": "",
+        "rank": 5,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1Fe19zUErK",
+        "author": "Carly_Rae_Jepsen",
+        "duration": "2:45",
+        "cover": "//i2.hdslb.com/bfs/archive/c9a2c223612bd921ef48ff0907f1d915298b6c13.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Fe19zUErK&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "蹲妹回应GTA6神级转场配乐"
+      },
+      {
+        "title": "继攻克黎曼猜想后，AI又突破更强的拓展黎曼猜想",
+        "url": "https://www.bilibili.com/video/BV13K1QzFEKG",
+        "desc": "",
+        "rank": 6,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV13K1QzFEKG",
+        "author": "分析学爱好者",
+        "duration": "4:22",
+        "cover": "//i1.hdslb.com/bfs/archive/e231e4b5002f2e0b35c48a327d408820822acb22.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV13K1QzFEKG&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "AI再攻克部分拓展黎曼猜想"
+      },
+      {
         "title": "游戏工业天花板！一口气看完《GTA》1-5+罪恶都市+圣安地列斯+8部外传",
         "url": "https://www.bilibili.com/video/BV1H819zHE8Y",
         "desc": "",
-        "rank": 4,
+        "rank": 7,
         "kind": "video",
         "platform": "bilibili",
         "description": "一点关于《GTA》全系列（不包括6，还没通关）的浅显观点...",
@@ -168,44 +236,6 @@
         "cover": "//i1.hdslb.com/bfs/archive/275fdc5e7039d2656f9a9de7f2589fd3761389fd.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1H819zHE8Y&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "5小时回顾GTA发展史"
-      },
-      {
-        "title": "黑龙江的渔业资源有多丰富",
-        "url": "https://search.bilibili.com/all?keyword=%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9A%84%E6%B8%94%E4%B8%9A%E8%B5%84%E6%BA%90%E6%9C%89%E5%A4%9A%E4%B8%B0%E5%AF%8C",
-        "desc": "",
-        "rank": 5
-      },
-      {
-        "title": "《复仇者联盟5》看前只需补这一期！你必须要知道的复联5前史！",
-        "url": "https://www.bilibili.com/video/BV16f11zbEHv",
-        "desc": "",
-        "rank": 6,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "《复仇者联盟5》观影前瞻！你必须要知道的事一口气讲完！",
-        "content": "《复仇者联盟5》观影前瞻！你必须要知道的事一口气讲完！",
-        "bvid": "BV16f11zbEHv",
-        "author": "大聪看电影",
-        "duration": "35:2",
-        "cover": "//i0.hdslb.com/bfs/archive/bd6f47396c3c485be4d8e21dcf303811c16c7288.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV16f11zbEHv&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "一个视频讲完复联5前史"
-      },
-      {
-        "title": "史诗级农村大片！好莱坞看了都落泪了！",
-        "url": "https://www.bilibili.com/video/BV1jwySzcEYf",
-        "desc": "",
-        "rank": 7,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "粉毛村长一声吼，全村农民抖三抖。 你村斑爷开须佐，我村唤耄耋大狗。 弹幕刷屏当箭雨，鬼畜视频做炮楼。",
-        "content": "粉毛村长一声吼，全村农民抖三抖。 你村斑爷开须佐，我村唤耄耋大狗。 弹幕刷屏当箭雨，鬼畜视频做炮楼。",
-        "bvid": "BV1jwySzcEYf",
-        "author": "神奇的老皮",
-        "duration": "5:14",
-        "cover": "//i0.hdslb.com/bfs/archive/0a72768ee638f324499a3e2ac3e89783d1fbb1a3.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1jwySzcEYf&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "农村版好莱坞大片"
       },
       {
         "title": "倒反天罡！12月超级大回暖，影响非常坏",
@@ -224,102 +254,74 @@
         "hotTitle": "12月超级大回暖将至"
       },
       {
-        "title": "AI算力租金大降35%：数据中心融资再遭重创｜显卡日报11月30日",
-        "url": "https://www.bilibili.com/video/BV1AS1CzZEMS",
+        "title": "《复仇者联盟5》看前只需补这一期！你必须要知道的复联5前史！",
+        "url": "https://www.bilibili.com/video/BV16f11zbEHv",
         "desc": "",
         "rank": 9,
         "kind": "video",
         "platform": "bilibili",
-        "description": "日报有用记得关注哦，你的鼓励真的很重要",
-        "content": "日报有用记得关注哦，你的鼓励真的很重要",
-        "bvid": "BV1AS1CzZEMS",
-        "author": "芝士华莱士",
-        "duration": "2:10",
-        "cover": "//i2.hdslb.com/bfs/archive/704954215b541382af269db5762648a726844aeb.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1AS1CzZEMS&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "AI算力租金大降35%"
+        "description": "《复仇者联盟5》观影前瞻！你必须要知道的事一口气讲完！",
+        "content": "《复仇者联盟5》观影前瞻！你必须要知道的事一口气讲完！",
+        "bvid": "BV16f11zbEHv",
+        "author": "大聪看电影",
+        "duration": "35:2",
+        "cover": "//i0.hdslb.com/bfs/archive/bd6f47396c3c485be4d8e21dcf303811c16c7288.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV16f11zbEHv&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "一个视频讲完复联5前史"
       },
       {
-        "title": "半年两人羌塘无人区失踪，一人的车被找到，另一人踪迹全无",
-        "url": "https://www.bilibili.com/video/BV1zt1Kz7EuQ",
+        "title": "成都混团第二场，莎头组合首次亮相，中印战深度复盘",
+        "url": "https://www.bilibili.com/video/BV12D1SznE1Y",
         "desc": "",
         "rank": 10,
         "kind": "video",
         "platform": "bilibili",
-        "description": "短短半年接连两人在羌塘无人区失踪，一人的自行车后来被找到，另一人则在失踪前被车队发现，这两起事件，直接导致羌塘、可可西里，阿尔金山三大保护区，发布了措辞最为严厉的一次穿越禁令。",
-        "content": "短短半年接连两人在羌塘无人区失踪，一人的自行车后来被找到，另一人则在失踪前被车队发现，这两起事件，直接导致羌塘、可可西里，阿尔金山三大保护区，发布了措辞最为严厉的一次穿越禁令。",
-        "bvid": "BV1zt1Kz7EuQ",
-        "author": "神秘园",
-        "duration": "13:46",
-        "cover": "//i1.hdslb.com/bfs/archive/7d4e8c73368c9769ae57ea2ef823805c25c2f856.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1zt1Kz7EuQ&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "神秘园详解羌塘无人区失踪事件"
+        "description": "",
+        "content": "",
+        "bvid": "BV12D1SznE1Y",
+        "author": "劳模秀昕",
+        "duration": "4:42",
+        "cover": "//i2.hdslb.com/bfs/archive/281554da440f20cd48c1ef6122bdb788990f22a1.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV12D1SznE1Y&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "国乒混团首日如何速杀印度"
       },
       {
-        "title": "王者新战士英雄伏鹤爆料",
-        "url": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E8%80%85%E6%96%B0%E6%88%98%E5%A3%AB%E8%8B%B1%E9%9B%84%E4%BC%8F%E9%B9%A4%E7%88%86%E6%96%99",
+        "title": "S46赛季赵怀真将正式迎来玩法升级！",
+        "url": "https://www.bilibili.com/video/BV17d1XzyETm",
         "desc": "",
-        "rank": 11
-      },
-      {
-        "title": "看许飞厉娜互动我的内心belike",
-        "url": "https://search.bilibili.com/all?keyword=%E7%9C%8B%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E4%BA%92%E5%8A%A8%E6%88%91%E7%9A%84%E5%86%85%E5%BF%83belike",
-        "desc": "",
-        "rank": 12
-      },
-      {
-        "title": "继攻克黎曼猜想后，AI又突破更强的拓展黎曼猜想",
-        "url": "https://www.bilibili.com/video/BV13K1QzFEKG",
-        "desc": "",
-        "rank": 13,
+        "rank": 11,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV13K1QzFEKG",
-        "author": "分析学爱好者",
-        "duration": "4:22",
-        "cover": "//i1.hdslb.com/bfs/archive/e231e4b5002f2e0b35c48a327d408820822acb22.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV13K1QzFEKG&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "AI再攻克部分拓展黎曼猜想"
+        "description": "感谢赵怀真玩法共创活动的玩家反馈，S46赛季赵怀真将正式迎来玩法升级！升级后的赵怀真二技能新增阴阳两式，灵活性和控制能力提升，大招气弹新增对低生命值目标的额外伤害，大招索敌和普攻卡手等痛点问题也得到优化，来看看身随意动的赵怀真在峡谷中是如何表现的吧~",
+        "content": "感谢赵怀真玩法共创活动的玩家反馈，S46赛季赵怀真将正式迎来玩法升级！升级后的赵怀真二技能新增阴阳两式，灵活性和控制能力提升，大招气弹新增对低生命值目标的额外伤害，大招索敌和普攻卡手等痛点问题也得到优化，来看看身随意动的赵怀真在峡谷中是如何表现的吧~",
+        "bvid": "BV17d1XzyETm",
+        "author": "王者荣耀",
+        "duration": "0:41",
+        "cover": "//i2.hdslb.com/bfs/archive/c88d702655acf9cd70b7c6c0aa15b9ff8a6733b0.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV17d1XzyETm&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "王者赵怀真玩法升级爆料"
       },
       {
-        "title": "我要把\"蛆\"的天赋带到三角洲【解说全覆盖47期】",
-        "url": "https://www.bilibili.com/video/BV1J41Qz1Ef5",
+        "title": "过日子型霸总第二集，许飞新课件，厉娜新形态。超长七期reaction！",
+        "url": "https://www.bilibili.com/video/BV14t15zJEis",
         "desc": "",
-        "rank": 14,
+        "rank": 12,
         "kind": "video",
         "platform": "bilibili",
-        "description": "哈！久违的三角洲，如果有乐到，万望三三三三三三三三连连连连连连连连连连支持一下谢谢！ 这视频其实是第二版，第一版甚至只有不到20分钟。 原本10月11月没东西做，正好搞到了测试资格寻思水一下，结果做着做着做乐了。为了诱导你们看到视频后半段，我人生中的那两股巨浪，就彻底推翻重做了。 捞人机给我捞美了。",
-        "content": "哈！久违的三角洲，如果有乐到，万望三三三三三三三三连连连连连连连连连连支持一下谢谢！ 这视频其实是第二版，第一版甚至只有不到20分钟。 原本10月11月没东西做，正好搞到了测试资格寻思水一下，结果做着做着做乐了。为了诱导你们看到视频后半段，我人生中的那两股巨浪，就彻底推翻重做了。 捞人机给我捞美了。",
-        "bvid": "BV1J41Qz1Ef5",
-        "author": "南云鸟羽",
-        "duration": "36:40",
-        "cover": "//i1.hdslb.com/bfs/archive/857ef54ed3ac57491034c204eedeb28566abf24b.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1J41Qz1Ef5&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "三角洲天际港最神四人队"
-      },
-      {
-        "title": "《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶",
-        "url": "https://www.bilibili.com/video/BV1Xf1xzoEiG",
-        "desc": "",
-        "rank": 15,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "\"象征生命始源的种子，在虚拟空间里仍能生根发芽。\" ———————————————— 在瞬息万变的模拟战场上，不断交锋并取胜。 于枪火中穿梭，在瓦砾中前行。 每一次胜利，都将成为迈向未来的关键。 直到瑰丽的蓝蝶，从未知的彼岸降临。 ———————————————— 《少女前线:蓝蝶契约》预约已开启，立即前往 >>>https://www.biligame.com/detail/?id=119429&sourceFrom=2000280011 《少女前线:蓝蝶契约》「破茧测试」招募现已开启，点击参与测试招募",
-        "content": "\"象征生命始源的种子，在虚拟空间里仍能生根发芽。\" ———————————————— 在瞬息万变的模拟战场上，不断交锋并取胜。 于枪火中穿梭，在瓦砾中前行。 每一次胜利，都将成为迈向未来的关键。 直到瑰丽的蓝蝶，从未知的彼岸降临。 ———————————————— 《少女前线:蓝蝶契约》预约已开启，立即前往 >>>https://www.biligame.com/detail/?id=119429&sourceFrom=2000280011 《少女前线:蓝蝶契约》「破茧测试」招募现已开启，点击参与测试招募",
-        "bvid": "BV1Xf1xzoEiG",
-        "author": "少女前线蓝蝶契约",
-        "duration": "7:17",
-        "cover": "//i0.hdslb.com/bfs/archive/01f603e2d72c12a3251256e8d9d282f6484b2179.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Xf1xzoEiG&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "少女前线蓝蝶契约测试PV"
+        "description": "是鬼灭新角色-辱柱，是川菜白糖研究大师，是一款高攻高防的成熟霸总。 言论仅代表个人观点，有不同意见，可以发表。",
+        "content": "是鬼灭新角色-辱柱，是川菜白糖研究大师，是一款高攻高防的成熟霸总。 言论仅代表个人观点，有不同意见，可以发表。",
+        "bvid": "BV14t15zJEis",
+        "author": "法令纹女王",
+        "duration": "53:44",
+        "cover": "//i1.hdslb.com/bfs/archive/5805ab8da91e818d746a719b4c52b93971fa9c42.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV14t15zJEis&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "看许飞厉娜互动我的内心belike"
       },
       {
         "title": "《明日方舟》干员「莫菲丝」技能展示PV",
         "url": "https://www.bilibili.com/video/BV1wJ1SzkESP",
         "desc": "",
-        "rank": 16,
+        "rank": 13,
         "kind": "video",
         "platform": "bilibili",
         "description": "《明日方舟》干员「莫菲丝」技能展示PV ———————————— 《明日方舟》SideStory「星星不愿入睡」活动即将开启 更多活动详情内容详见游戏内公告。",
@@ -332,78 +334,138 @@
         "hotTitle": "明日方舟莫菲丝技能展示PV"
       },
       {
-        "title": "王者S46新赛季前瞻",
-        "url": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E8%80%85S46%E6%96%B0%E8%B5%9B%E5%AD%A3%E5%89%8D%E7%9E%BB",
+        "title": "《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶",
+        "url": "https://www.bilibili.com/video/BV1Xf1xzoEiG",
         "desc": "",
-        "rank": 17
+        "rank": 14,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "\"象征生命始源的种子，在虚拟空间里仍能生根发芽。\" ———————————————— 在瞬息万变的模拟战场上，不断交锋并取胜。 于枪火中穿梭，在瓦砾中前行。 每一次胜利，都将成为迈向未来的关键。 直到瑰丽的蓝蝶，从未知的彼岸降临。 ———————————————— 《少女前线:蓝蝶契约》预约已开启，立即前往 >>>https://www.biligame.com/detail/?id=119429&sourceFrom=2000280011 《少女前线:蓝蝶契约》「破茧测试」招募现已开启，点击参与测试招募",
+        "content": "\"象征生命始源的种子，在虚拟空间里仍能生根发芽。\" ———————————————— 在瞬息万变的模拟战场上，不断交锋并取胜。 于枪火中穿梭，在瓦砾中前行。 每一次胜利，都将成为迈向未来的关键。 直到瑰丽的蓝蝶，从未知的彼岸降临。 ———————————————— 《少女前线:蓝蝶契约》预约已开启，立即前往 >>>https://www.biligame.com/detail/?id=119429&sourceFrom=2000280011 《少女前线:蓝蝶契约》「破茧测试」招募现已开启，点击参与测试招募",
+        "bvid": "BV1Xf1xzoEiG",
+        "author": "少女前线蓝蝶契约",
+        "duration": "7:17",
+        "cover": "//i0.hdslb.com/bfs/archive/01f603e2d72c12a3251256e8d9d282f6484b2179.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Xf1xzoEiG&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "少女前线蓝蝶契约测试PV"
       },
       {
-        "title": "我国成功发射遥感五十号04星",
-        "url": "https://www.bilibili.com/video/BV1Mt1tzoEZ3",
+        "title": "【李信巅峰赛挑战5.0】",
+        "url": "https://www.bilibili.com/video/BV13g19zNEeN",
+        "desc": "",
+        "rank": 15,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "点个赞叭求求了，要是三连就更好了！点赞多一些加速up更新！",
+        "content": "点个赞叭求求了，要是三连就更好了！点赞多一些加速up更新！",
+        "bvid": "BV13g19zNEeN",
+        "author": "山渔海",
+        "duration": "4:8",
+        "cover": "//i0.hdslb.com/bfs/archive/57a9a6ea3a7871f2ccb3ccd8e53997099b94e74d.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV13g19zNEeN&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "王者S46新赛季前瞻"
+      },
+      {
+        "title": "新英雄【伏鹤】设计理念公布！八卦洞真，天地可算。",
+        "url": "https://www.bilibili.com/video/BV1n819zHE1M",
+        "desc": "",
+        "rank": 16,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "新英雄【伏鹤】设计理念来袭！ 游戏职业：战士 推荐分路：对抗路/打野 长安街头，哪儿有热闹，哪儿就少不了伏鹤。 这位玄都观天赋极高的小师弟，曾经总把“天塌下来有师兄顶着”挂在嘴边，但在过去的历练中，他已经褪去稚气，逐渐成长为能与伙伴们并肩迎敌的可靠同伴。 近日他潜心悟卦，追循万象生机，对八卦的运用愈发纯熟。以天衡八钱辨四象、化符剑，借剑锋引动卦象流转，将万般变化凝于一剑之间。 纵使卦象千变，前路难测，他仍愿于绝境之中以身入局，为同伴开出一条生路，以赤诚少年之心，走出属于自己的路。 八卦洞真，天地可",
+        "content": "新英雄【伏鹤】设计理念来袭！ 游戏职业：战士 推荐分路：对抗路/打野 长安街头，哪儿有热闹，哪儿就少不了伏鹤。 这位玄都观天赋极高的小师弟，曾经总把“天塌下来有师兄顶着”挂在嘴边，但在过去的历练中，他已经褪去稚气，逐渐成长为能与伙伴们并肩迎敌的可靠同伴。 近日他潜心悟卦，追循万象生机，对八卦的运用愈发纯熟。以天衡八钱辨四象、化符剑，借剑锋引动卦象流转，将万般变化凝于一剑之间。 纵使卦象千变，前路难测，他仍愿于绝境之中以身入局，为同伴开出一条生路，以赤诚少年之心，走出属于自己的路。 八卦洞真，天地可",
+        "bvid": "BV1n819zHE1M",
+        "author": "王者荣耀",
+        "duration": "3:20",
+        "cover": "//i1.hdslb.com/bfs/archive/bd7121864b728638b04e9a30b008c109391d1ff8.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1n819zHE1M&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "王者新战士英雄伏鹤爆料"
+      },
+      {
+        "title": "神舟24发射圆满成功",
+        "url": "https://www.bilibili.com/video/BV1H8yizeEzk",
+        "desc": "",
+        "rank": 17,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "来源：央视新闻 今天，神舟24号发射圆满成功！乘组包括汤洪波、武毅和巴基斯坦航天员穆罕默德·齐尚·阿里，中国空间站首次迎来外籍航天员。航天员朱杨柱将成为我国首位在轨驻留一年的航天员。探索无止境，梦想不止步，为中国航天点赞！",
+        "content": "来源：央视新闻 今天，神舟24号发射圆满成功！乘组包括汤洪波、武毅和巴基斯坦航天员穆罕默德·齐尚·阿里，中国空间站首次迎来外籍航天员。航天员朱杨柱将成为我国首位在轨驻留一年的航天员。探索无止境，梦想不止步，为中国航天点赞！",
+        "bvid": "BV1H8yizeEzk",
+        "author": "CNSA中国航天文化",
+        "duration": "1:4",
+        "cover": "//i1.hdslb.com/bfs/archive/657c6241e113fbd2d736532e09fd49963fec008b.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1H8yizeEzk&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "我国成功发射一箭四星"
+      },
+      {
+        "title": "【梗百科】愤怒的狗是啥梗？",
+        "url": "https://www.bilibili.com/video/BV16Q1Xz7ECQ",
         "desc": "",
         "rank": 18,
         "kind": "video",
         "platform": "bilibili",
-        "description": "来源：央视新闻 北京时间2026年11月27日21时05分，我国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号04星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。该卫星主要用于国土普查、农作物估产和防灾减灾等领域。 此次任务是长征系列运载火箭的第682次飞行。（来源：央视新闻）",
-        "content": "来源：央视新闻 北京时间2026年11月27日21时05分，我国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号04星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。该卫星主要用于国土普查、农作物估产和防灾减灾等领域。 此次任务是长征系列运载火箭的第682次飞行。（来源：央视新闻）",
-        "bvid": "BV1Mt1tzoEZ3",
-        "author": "CNSA中国航天文化",
-        "duration": "0:20",
-        "cover": "//i0.hdslb.com/bfs/archive/a30bf79aba691838bff9bae4eac3ca188a768353.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Mt1tzoEZ3&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "我国成功发射一箭四星"
+        "description": "孔融让梨，弱智脸，兄弟还在输出！ CV：吱毛 文案：灵念卿 后期：Matsukei 若发现视频中存在问题，欢迎附上能证明问题的材料，发邮件到gengwiki@sina.com，一经查实会给予第一位抓虫的朋友纠错辛苦费，希望能和大家一起做出更好更全面的梗科普类节目",
+        "content": "孔融让梨，弱智脸，兄弟还在输出！ CV：吱毛 文案：灵念卿 后期：Matsukei 若发现视频中存在问题，欢迎附上能证明问题的材料，发邮件到gengwiki@sina.com，一经查实会给予第一位抓虫的朋友纠错辛苦费，希望能和大家一起做出更好更全面的梗科普类节目",
+        "bvid": "BV16Q1Xz7ECQ",
+        "author": "梗百科",
+        "duration": "1:51",
+        "cover": "//i2.hdslb.com/bfs/archive/03014c385727ba50eeb9322a8904ca2f0c234d31.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV16Q1Xz7ECQ&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "愤怒的狗是什么梗"
       },
       {
-        "title": "把你的头像做成手办会怎样？恭喜这3个b...站用户",
-        "url": "https://www.bilibili.com/video/BV1Wh1WzuEgh",
+        "title": "你在GTA6拿多少钱，我在现实就给你多少",
+        "url": "https://www.bilibili.com/video/BV1dD1xzAEBf",
         "desc": "",
         "rank": 19,
         "kind": "video",
         "platform": "bilibili",
-        "description": "本期一共三位，如果你也对头像还原成手办感兴趣的话，欢迎点赞关注并留下你的评论，下一期的主角可能就是你！",
-        "content": "本期一共三位，如果你也对头像还原成手办感兴趣的话，欢迎点赞关注并留下你的评论，下一期的主角可能就是你！",
-        "bvid": "BV1Wh1WzuEgh",
-        "author": "坤哥的手工坊",
-        "duration": "5:22",
-        "cover": "//i0.hdslb.com/bfs/archive/e5168030530b1ebcf140246667837bc54566ebd2.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Wh1WzuEgh&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "把你的头像做成手办会怎样"
+        "description": "如果在GTA6里获得的钱都能成为现实中的钱，会发生什么？这次我们就来挑战一下，结局太刺激了！！记得一键三连！！",
+        "content": "如果在GTA6里获得的钱都能成为现实中的钱，会发生什么？这次我们就来挑战一下，结局太刺激了！！记得一键三连！！",
+        "bvid": "BV1dD1xzAEBf",
+        "author": "野兽游戏MrBeast",
+        "duration": "20:55",
+        "cover": "//i0.hdslb.com/bfs/archive/a056fa0b029fdf1561f87d588a264388bceabf39.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1dD1xzAEBf&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "如果在GTA6赚的钱成为真的钱"
       },
       {
-        "title": "绝区零挽昼EP",
-        "url": "https://search.bilibili.com/all?keyword=%E7%BB%9D%E5%8C%BA%E9%9B%B6%E6%8C%BD%E6%98%BCEP",
+        "title": "在辣椒故乡墨西哥，见证辣椒宇宙！",
+        "url": "https://www.bilibili.com/video/BV1Ps19zREpT",
         "desc": "",
-        "rank": 20
+        "rank": 20,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1Ps19zREpT",
+        "author": "-欣小萌-",
+        "duration": "18:16",
+        "cover": "//i1.hdslb.com/bfs/archive/c7494a96a0482ab1a4b9a63638a4ed3a9d9f87cb.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Ps19zREpT&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "欣小萌挑战全世界最辣汉堡"
       },
       {
-        "title": "咕嘎菲比doro穿越到影之刃零",
-        "url": "https://search.bilibili.com/all?keyword=%E5%92%95%E5%98%8E%E8%8F%B2%E6%AF%94doro%E7%A9%BF%E8%B6%8A%E5%88%B0%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6",
+        "title": "【徐静雨】文班40分轻取绿军，交易来哈登，马刺或将建立王朝！",
+        "url": "https://www.bilibili.com/video/BV1Zs1mz8EVT",
         "desc": "",
-        "rank": 21
-      },
-      {
-        "title": "NIP 26年度总结片",
-        "url": "https://search.bilibili.com/all?keyword=NIP%2026%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93%E7%89%87",
-        "desc": "",
-        "rank": 22
-      },
-      {
-        "title": "曼城门将被撞倒进球该算分吗",
-        "url": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E5%9F%8E%E9%97%A8%E5%B0%86%E8%A2%AB%E6%92%9E%E5%80%92%E8%BF%9B%E7%90%83%E8%AF%A5%E7%AE%97%E5%88%86%E5%90%97",
-        "desc": "",
-        "rank": 23
-      },
-      {
-        "title": "本届菲奖会是最后的纯人类得主吗",
-        "url": "https://search.bilibili.com/all?keyword=%E6%9C%AC%E5%B1%8A%E8%8F%B2%E5%A5%96%E4%BC%9A%E6%98%AF%E6%9C%80%E5%90%8E%E7%9A%84%E7%BA%AF%E4%BA%BA%E7%B1%BB%E5%BE%97%E4%B8%BB%E5%90%97",
-        "desc": "",
-        "rank": 24
+        "rank": 21,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "【徐静雨】文班40分轻取绿军，交易来哈登，马刺或将建立王朝！",
+        "content": "【徐静雨】文班40分轻取绿军，交易来哈登，马刺或将建立王朝！",
+        "bvid": "BV1Zs1mz8EVT",
+        "author": "雨说体育徐静雨",
+        "duration": "7:41",
+        "cover": "//i1.hdslb.com/bfs/archive/d8fc026573d24e973d34024d9a5ea0a7f18b6201.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Zs1mz8EVT&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "文班40分轻取凯尔特人"
       },
       {
         "title": "纯手搓！挑战真人还原知更鸟名场面 💜",
         "url": "https://www.bilibili.com/video/BV14E19zfEhq",
         "desc": "",
-        "rank": 25,
+        "rank": 22,
         "kind": "video",
         "platform": "bilibili",
         "description": "快来选出你心中的玛丽莲梦露吧！！！务必在评论里告诉我哦！（˘ω˘）旦 感谢各位老师愿意陪我折腾XD! 知更鸟：@河野华 千夏：@害羞7 耀嘉音：@阿昭Akira 铃：@听霜_ 哲：@张恩恩NNN 橘福福：@阿阿阿扎古 @渡小渡Pro 千夏：@荒木大盗 比利：@石上古琴 塞维里安 ：@门之匙Silve 小中大挽昼：@丝言不吃包子 @坂坂白 @蛋黄mayo_ 蕾米埃尔：@花兮_honoka 大挽昼：@糕哥枣糕DAZE 南宫羽：@冥冥不困zzz 照",
@@ -416,10 +478,122 @@
         "hotTitle": "绝区零fes现场COS梦露蹲"
       },
       {
+        "title": "过日子型霸总，许飞，飞别！六期加更版+浪姐+选秀reaction大放送！",
+        "url": "https://www.bilibili.com/video/BV1R3y6zAEgK",
+        "desc": "",
+        "rank": 23,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "是过日子型霸总，是摇滚老炮儿，是学习版椎名林檎。六期加更+浪姐时期+选秀时期大放送！ 看完基本可以释怀了。",
+        "content": "是过日子型霸总，是摇滚老炮儿，是学习版椎名林檎。六期加更+浪姐时期+选秀时期大放送！ 看完基本可以释怀了。",
+        "bvid": "BV1R3y6zAEgK",
+        "author": "法令纹女王",
+        "duration": "42:55",
+        "cover": "//i1.hdslb.com/bfs/archive/0c4742d8987e2c198cf7d4e52ccf67f8573074e3.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1R3y6zAEgK&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "UP主法令纹女王开拓飞学"
+      },
+      {
+        "title": "对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的",
+        "url": "https://www.bilibili.com/video/BV1V71NzKEJ3",
+        "desc": "",
+        "rank": 24,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "今天这集节目，我在美国芝加哥，访谈了刚刚在2026年获得菲尔兹奖的邓煜。 2026年7月23日，他和王虹等人在美国费城接受菲尔兹奖的颁奖。这是数学界的最高荣誉之一。 但颇具历史意味的是，就在这一年，数学研究本身正在经历一场前所未有的变化：来自硅谷的人工智能公司，开始接连展示AI解决研究级数学难题的能力，甚至触及了过去被认为只有顶尖数学家才能抵达的领域——人们开始问，他们会是最后一届“纯人类”菲尔兹得主吗？ 最近半年，人工智能一直搅动着数学界的命运。邓煜说，很多人误解了他，他从来没有反对过AI，他是积",
+        "content": "今天这集节目，我在美国芝加哥，访谈了刚刚在2026年获得菲尔兹奖的邓煜。 2026年7月23日，他和王虹等人在美国费城接受菲尔兹奖的颁奖。这是数学界的最高荣誉之一。 但颇具历史意味的是，就在这一年，数学研究本身正在经历一场前所未有的变化：来自硅谷的人工智能公司，开始接连展示AI解决研究级数学难题的能力，甚至触及了过去被认为只有顶尖数学家才能抵达的领域——人们开始问，他们会是最后一届“纯人类”菲尔兹得主吗？ 最近半年，人工智能一直搅动着数学界的命运。邓煜说，很多人误解了他，他从来没有反对过AI，他是积",
+        "bvid": "BV1V71NzKEJ3",
+        "author": "张小珺商业访谈录",
+        "duration": "197:29",
+        "cover": "//i2.hdslb.com/bfs/archive/30de86b2fe401f370e39140ab5cf89d1679c6902.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1V71NzKEJ3&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "本届菲奖会是最后的纯人类得主吗"
+      },
+      {
+        "title": "传奇历史人物志——黎曼",
+        "url": "https://www.bilibili.com/video/BV1co1VzrEzu",
+        "desc": "",
+        "rank": 25,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1co1VzrEzu",
+        "author": "抽象历史人物志",
+        "duration": "2:51",
+        "cover": "//i1.hdslb.com/bfs/archive/37dd2f53885a0da3d2aae4a38ef84c4e5295c336.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1co1VzrEzu&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "提出黎曼猜想的黎曼啥来头"
+      },
+      {
+        "title": "即将开始火箭复用!我国可复用火箭有什么新进展？一个视频带你探访蓝箭航天湖州基地【蓝箭航天】",
+        "url": "https://www.bilibili.com/video/BV15a1sztEcw",
+        "desc": "",
+        "rank": 26,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV15a1sztEcw",
+        "author": "新世纪的旅行者",
+        "duration": "3:43",
+        "cover": "//i2.hdslb.com/bfs/archive/cd6891fc1c8ddba63716c5cc182eb178e8593b13.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV15a1sztEcw&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "一个视频带你看蓝箭航天基地"
+      },
+      {
+        "title": "“三花五罗十八子”？“冬季鱼王”来东北都得服“冰”役？！【主播说三农】",
+        "url": "https://www.bilibili.com/video/BV19W1uz2ECy",
+        "desc": "",
+        "rank": 27,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV19W1uz2ECy",
+        "author": "央视农业",
+        "duration": "2:25",
+        "cover": "//i2.hdslb.com/bfs/archive/340a1cd2747709ff9cb8b497962de8eb423357bc.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV19W1uz2ECy&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "黑龙江的渔业资源有多丰富"
+      },
+      {
+        "title": "有没有想过为什么美国好像不反腐？",
+        "url": "https://www.bilibili.com/video/BV16S1uzfEff",
+        "desc": "",
+        "rank": 28,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV16S1uzfEff",
+        "author": "波士顿圆脸",
+        "duration": "14:46",
+        "cover": "//i2.hdslb.com/bfs/archive/fc3dbf20903910037805394c42c06ca47a183c40.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV16S1uzfEff&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "特朗普为何不反腐还卖特赦"
+      },
+      {
+        "title": "为什么明末的江南士绅， 死活不肯给朝廷交税， 一点家国情怀都没有？",
+        "url": "https://www.bilibili.com/video/BV1kH1KzHEYH",
+        "desc": "",
+        "rank": 29,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1kH1KzHEYH",
+        "author": "于远川",
+        "duration": "16:31",
+        "cover": "//i0.hdslb.com/bfs/archive/b7651b6927e7402c19d591002228ff0885b4fca1.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1kH1KzHEYH&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "明末江南士绅为何拒缴税"
+      },
+      {
         "title": "【漫士】所以，到底啥是黎曼猜想？怎么解决的？",
         "url": "https://www.bilibili.com/video/BV1pB15zkET9",
         "desc": "",
-        "rank": 26,
+        "rank": 30,
         "kind": "video",
         "platform": "bilibili",
         "description": "谨以此片献给黎曼诞辰200周年。 真的工作量太大了，给我做自闭了，而且中间一大段推导做到后来感觉也没几个人能听得懂，几乎是上课的级别，我真的是完整把复变函数、傅里叶变换、留数定理、解析数论入门一大堆内容都讲了一遍……希望大家能支持一下 感谢中国科学技术大学的申屠老师对这期视频的帮助！",
@@ -430,40 +604,6 @@
         "cover": "//i0.hdslb.com/bfs/archive/8be1f669c81af6114dfd4f6d205ce5fdb3627e58.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1pB15zkET9&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "悬置百年的黎曼猜想到底有多难"
-      },
-      {
-        "title": "UP主法令纹女王开拓飞学",
-        "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E6%B3%95%E4%BB%A4%E7%BA%B9%E5%A5%B3%E7%8E%8B%E5%BC%80%E6%8B%93%E9%A3%9E%E5%AD%A6",
-        "desc": "",
-        "rank": 27
-      },
-      {
-        "title": "狭路相逢！哈弗茨&哈兰德破门 全场多次争议判罚 阿森纳2比2曼城",
-        "url": "https://www.bilibili.com/video/BV1ko1mzBEDy",
-        "desc": "",
-        "rank": 28,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1ko1mzBEDy",
-        "author": "吉罗很快乐",
-        "duration": "24:57",
-        "cover": "//i2.hdslb.com/bfs/archive/bb0485611df7b00e44f76437005003e59ac79b0a.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ko1mzBEDy&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "阿森纳2-2两度追平曼城"
-      },
-      {
-        "title": "欣小萌挑战全世界最辣汉堡",
-        "url": "https://search.bilibili.com/all?keyword=%E6%AC%A3%E5%B0%8F%E8%90%8C%E6%8C%91%E6%88%98%E5%85%A8%E4%B8%96%E7%95%8C%E6%9C%80%E8%BE%A3%E6%B1%89%E5%A0%A1",
-        "desc": "",
-        "rank": 29
-      },
-      {
-        "title": "沈星回大电影级新日卡PV",
-        "url": "https://search.bilibili.com/all?keyword=%E6%B2%88%E6%98%9F%E5%9B%9E%E5%A4%A7%E7%94%B5%E5%BD%B1%E7%BA%A7%E6%96%B0%E6%97%A5%E5%8D%A1PV",
-        "desc": "",
-        "rank": 30
       }
     ],
     "qbitai": [
@@ -790,6 +930,16 @@
         "rank": 2
       },
       {
+        "title": "顺灏股份：参股公司首颗试验星辰光一号01星转入在轨试验服务阶段",
+        "url": "https://m.36kr.com/newsflashes/4092205433914120",
+        "desc": "36氪获悉，顺灏股份公告，近期资本市场对“算力概念”“商业航天板块”关注度较高，相关板块市场表现活跃。目前公司参股公司北京轨道辰光科技有限公司首颗试验星辰光一号01星在完成既定在轨测试任务后，转入在轨试验服务阶段。相关行业发展仍处于早期，公司目前仅作为投资人参股轨道辰光，上述事项短期内不会对公司产生直接影响。此外，公司目前拟筹划出售控股子公司上海绿馨电子科技有限公司60%的股权及其参股公司深圳美众联科技有限公司35.9999%的股权，相关交易可能对公司净利润造成一定影响，可能触发信息披露标准。具体交易方案仍在论证中，公司尚未与任何交易对方签订正式交易协议，预计不会构成重大资产重组。",
+        "cover": "",
+        "date": 1796042182000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 3
+      },
+      {
         "title": "阿里健康：弘云久康于杭州智循建模科技有限公司权益已由100%调整至30%",
         "url": "https://m.36kr.com/newsflashes/4092184521490948",
         "desc": "36氪获悉，阿里健康在港交所公告，增资协议项下之所有先决条件均已获达成或豁免，而交割已于2026年11月30日根据增资协议之条款及条件完成。交割完成后，弘云久康于目标公司杭州智循建模科技有限公司之权益已由100%调整至30%。因此，目标公司已不再为公司之附属公司，其财务业绩将不再合并计入集团之财务报表。阿里健康在解释增资理由时表示，集团透过可变利益实体合约实际控制弘云久康。作为持有目标公司30%股权之股东，集团将继续参与并受益于“氢离子”持续发展与成长，以及其在医疗健康领域更广泛推进及采用AI应用所带来的价值创造。",
@@ -797,7 +947,7 @@
         "date": 1796041271000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "我国发布伦理指引规范智能机器人研发",
@@ -807,7 +957,7 @@
         "date": 1796041208650,
         "platform": "36kr",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "华锐精密：拟购买江西明和通达精工有限公司100%股权，12月1日起停牌",
@@ -817,7 +967,7 @@
         "date": 1796041022126,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "百川医疗增强大模型接入“山东省医疗健康人工智能服务平台”",
@@ -827,7 +977,7 @@
         "date": 1796040924000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "商务部就对部分腿式机器人相关物项实施出口管制答记者问",
@@ -837,7 +987,7 @@
         "date": 1796040844244,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "康泰纳仕母公司接近达成27亿美元收购邮轮运营商Lindblad的交易",
@@ -847,7 +997,7 @@
         "date": 1796040722000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "天合光能：一致行动人以7.12元/股内部协议转让5%股份",
@@ -857,7 +1007,7 @@
         "date": 1796040540000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "*ST瑞茂：11月24日以来连续5个交易日涨停，12月1日起停牌核查",
@@ -867,7 +1017,7 @@
         "date": 1796040255389,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "商务部、海关总署公布对部分腿式机器人相关物项实施出口管制的决定",
@@ -877,7 +1027,7 @@
         "date": 1796040159533,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "沃格光电：拟定增募资不超15亿元，投建玻璃基Mini LED背光模组项目等",
@@ -887,7 +1037,7 @@
         "date": 1796040012000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "青岛啤酒：拟使用不超152亿元闲置自有资金进行委托理财及证券投资",
@@ -897,7 +1047,7 @@
         "date": 1796039869939,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "比特币势创四年多来最大单月跌幅，市值蒸发逾3500亿美元",
@@ -907,7 +1057,7 @@
         "date": 1796039809612,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "珂玛科技：拟取得艾成科技23.5%股权，后者主营陶瓷基板解决方案",
@@ -917,7 +1067,7 @@
         "date": 1796039695000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "和远气体：拟投资5.3亿元建设宜都园区氟基电子材料及工业气体项目",
@@ -927,7 +1077,7 @@
         "date": 1796039210000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "甬矽电子：控股股东10.08亿元受让子公司20%股权",
@@ -937,7 +1087,7 @@
         "date": 1796038238000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "昆药集团：控股股东华润三九增持至30%股份",
@@ -947,7 +1097,7 @@
         "date": 1796037791000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "中微公司：已耗资3.09亿元累计回购126.2万股，成交价222.768元/股-269元/股",
@@ -957,7 +1107,7 @@
         "date": 1796037503691,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "鼎阳科技：发布SDS2000XP HD系列高分辨率数字示波器新产品",
@@ -967,7 +1117,7 @@
         "date": 1796037077000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "霸王茶姬：第三季度总GMV88.78亿元，净收入同比增长25.1%",
@@ -977,25 +1127,15 @@
         "date": 1796036961458,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "李强签署国务院令，公布《跨境赌博防治条例》",
-        "url": "https://m.36kr.com/newsflashes/4092145999086080",
-        "desc": "国务院总理李强日前签署国务院令，公布《跨境赌博防治条例》（以下简称《条例》），自2027年1月1日起施行。《条例》压实信息治理责任。针对在境内线上参与跨境赌博情形，规定电信、网信、公安等有关部门加强对为跨境赌博提供代理推广、技术运维等行为的监管。压实电信业务经营者、互联网服务提供者涉赌信息监测识别和处置等责任。明确依法采取技术措施阻断境外赌博网站、应用程序传播。（新华社）",
-        "cover": "",
-        "date": 1796036770452,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 22
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796041532794,
-    "bilibili": 1796039850269,
-    "qbitai": 1796041927221,
-    "36kr": 1796041927620
+    "thepaper": 1796042437595,
+    "bilibili": 1796041651182,
+    "qbitai": 1796042499971,
+    "36kr": 1796042500364
   },
   "failures": {}
 }
