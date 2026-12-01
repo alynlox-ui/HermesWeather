@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T10:11:27Z",
+  "updatedAt": "2026-12-01T10:26:35Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -64,14 +64,14 @@
         "rank": 10
       },
       {
-        "title": "力箭一号首次进行海上发射，成功执行“一箭3星”发射任务",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34597698",
+        "title": "上海地铁就“计次票出现状况”致歉：已快速恢复正常，将持续优化软件系统",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34600050",
         "desc": "",
         "rank": 11
       },
       {
-        "title": "上海地铁就“计次票出现状况”致歉：已快速恢复正常，将持续优化软件系统",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34600050",
+        "title": "力箭一号首次进行海上发射，成功执行“一箭3星”发射任务",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34597698",
         "desc": "",
         "rank": 12
       },
@@ -82,38 +82,38 @@
         "rank": 13
       },
       {
+        "title": "中共中央举行纪念朱德同志诞辰140周年座谈会，习近平发表重要讲话",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34600664",
+        "desc": "",
+        "rank": 14
+      },
+      {
         "title": "明天起，2027年度个税专项附加扣除信息确认启动",
         "url": "https://www.thepaper.cn/newsDetail_forward_34593201",
         "desc": "",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "解读丨中国对部分腿式机器人相关物项实施出口管制：闸门落下，航路打开",
         "url": "https://www.thepaper.cn/newsDetail_forward_34594074",
         "desc": "",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "经济增速领跑欧元区，西班牙执政党为什么反而输了大选？｜907编辑部",
         "url": "https://www.thepaper.cn/newsDetail_forward_34593876",
         "desc": "",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "法国拍卖行撤下争议青铜器，疑涉中国两起古墓盗掘案",
         "url": "https://www.thepaper.cn/newsDetail_forward_34592881",
         "desc": "",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "全国多地气温超25℃，为什么大家叫它“坏回暖”？",
         "url": "https://www.thepaper.cn/newsDetail_forward_34598461",
-        "desc": "",
-        "rank": 18
-      },
-      {
-        "title": "国内航线燃油附加费再上涨：12月5日起单程最高150元，800公里及以下航线不变",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34593239",
         "desc": "",
         "rank": 19
       },
@@ -244,8 +244,8 @@
         "rank": 8,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
+        "description": "-",
+        "content": "-",
         "bvid": "BV1FM1XzmEep",
         "author": "ZmJJKK",
         "duration": "5:40",
@@ -940,6 +940,46 @@
         "rank": 3
       },
       {
+        "title": "英伟达与Cerebras合作加速AI智能体推理，采用双阶段计算架构",
+        "url": "https://m.36kr.com/newsflashes/4093521140466440",
+        "desc": "英伟达与人工智能芯片公司Cerebras宣布合作，通过整合英伟达加速计算技术与Cerebras晶圆级引擎（Wafer Scale Engines），加速AI智能体推理，并为不同计算负载提供差异化服务。双方将围绕推理软件及机架级系统开展联合工程合作。初期部署方案将采用英伟达GB300 NVL72机架处理提示词（Prompt）处理阶段，并搭配Cerebras CS-3系统实现高速Token生成，由英伟达Dynamo软件协调两个阶段的计算任务。双方计划于2027年推出下一代方案，纳入英伟达Vera Rubin NVL72以及Cerebras CS-4和CS-5系统，并探索采用英伟达NVLink Fusion互联技术及开放式MGX机架级架构。相关方案将于今年通过Cerebras Cloud提供，客户数据中心的部署工作也已启动。（财联社）",
+        "cover": "",
+        "date": 1796120702421,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 4
+      },
+      {
+        "title": "蔚来：第三季度营收339.5亿元，同比增长55.8%",
+        "url": "https://m.36kr.com/newsflashes/4093512724349704",
+        "desc": "36氪获悉，蔚来发布2026年第三季度财报，第三季度营收339.5亿元，同比增长55.8%；毛利为58.5亿元，同比增长93.6%；净亏损0.328亿元，上年同期净亏损为34.805亿元。预期2026年第四季度收入总额介乎294.05亿元至305.95亿元之间，较2025年同一季度减少约15.1%至11.7%。",
+        "cover": "",
+        "date": 1796120188742,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "英伟达宣布与合作伙伴拟在美国生产最高5000亿美元先进计算基础设施",
+        "url": "https://m.36kr.com/newsflashes/4093510420988424",
+        "desc": "12月1日，英伟达宣布，正与供应链合作伙伴共同扩大计算系统及组件在美国的生产规模，从而创造新的制造业岗位。为了帮助更多美国人做好建设与运营计算基础设施的职业准备，英伟达还宣布将与行业及高校合作伙伴共同推出新的培训计划。英伟达表示，预计到2026年，美国数据中心的投资将支撑超过30万个美国制造业就业岗位。作为这一建设计划的一部分，英伟达及其合作伙伴计划在美国生产价值高达5000亿美元的先进计算基础设施。（界面）",
+        "cover": "",
+        "date": 1796120048156,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
+        "title": "英伟达：AI基础设施建设预计2026年为美国GDP贡献4850亿美元，支持超10万个就业岗位",
+        "url": "https://m.36kr.com/newsflashes/4093509069112065",
+        "desc": "英伟达表示，预计2026年由英伟达带动的AI需求将为美国国内生产总值（GDP）贡献4850亿美元，英伟达芯片支持的AI基础设施将支撑超过10万个就业岗位。相关岗位包括电工、管道工、暖通空调技术人员、建筑工人及供应链从业人员。（财联社）",
+        "cover": "",
+        "date": 1796119965644,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 7
+      },
+      {
         "title": "雪祺电气：拟3000万元—5000万元回购公司股份",
         "url": "https://m.36kr.com/newsflashes/4093506006614528",
         "desc": "36氪获悉，雪祺电气公告，拟3000万元—5000万元回购公司股份，用于股权激励或员工持股计划，回购股份的价格不超过15.5元/股。",
@@ -947,7 +987,7 @@
         "date": 1796119778724,
         "platform": "36kr",
         "kind": "article",
-        "rank": 4
+        "rank": 8
       },
       {
         "title": "英伟达推出Model Risk Bench，联合微软构建AI模型风险评估体系",
@@ -957,7 +997,7 @@
         "date": 1796119660601,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 9
       },
       {
         "title": "英伟达与SpaceX合作，将Vera Rubin NVL72计算平台引入太空",
@@ -967,7 +1007,7 @@
         "date": 1796119631043,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 10
       },
       {
         "title": "吉利新设国际研究院，加快海外车型开发与适配",
@@ -977,7 +1017,7 @@
         "date": 1796118967412,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 11
       },
       {
         "title": "证通电子：目前未与华为公司就昇腾、欧拉业务领域开展合作",
@@ -987,7 +1027,7 @@
         "date": 1796118793004,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 12
       },
       {
         "title": "中芯国际逆势遭南向资金净卖出9.40亿港元",
@@ -997,7 +1037,7 @@
         "date": 1796118263328,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 13
       },
       {
         "title": "蚂蚁旗下OceanBase首轮融资有望超40亿，创中国数据库行业单轮融资纪录",
@@ -1007,7 +1047,7 @@
         "date": 1796118198031,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 14
       },
       {
         "title": "迈威生物：董事长提议公司2500万元—5000万元回购股份",
@@ -1017,7 +1057,7 @@
         "date": 1796118069666,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 15
       },
       {
         "title": "福特计划在2028年前停止其德国科隆工厂的汽车生产",
@@ -1027,7 +1067,7 @@
         "date": 1796117724796,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 16
       },
       {
         "title": "奥海科技：董事长提议公司4000万元—8000万元回购股份",
@@ -1037,7 +1077,7 @@
         "date": 1796117641467,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 17
       },
       {
         "title": "海鸥股份：取得不超2.7亿元股票回购专项贷款承诺函",
@@ -1047,7 +1087,7 @@
         "date": 1796117260373,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 18
       },
       {
         "title": "南凌科技：全资子公司拟5.148亿元购买高性能服务器",
@@ -1057,7 +1097,7 @@
         "date": 1796117012397,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 19
       },
       {
         "title": "和顺电气：拟3000万元—6000万元回购公司股份",
@@ -1067,7 +1107,7 @@
         "date": 1796116726682,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 20
       },
       {
         "title": "长飞光纤：与人工智能数据中心相关光纤光缆供应偏紧，但未来需求存不确定性",
@@ -1077,7 +1117,7 @@
         "date": 1796116604417,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 21
       },
       {
         "title": "欧元区11月制造业PMI为53",
@@ -1087,7 +1127,7 @@
         "date": 1796116511867,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 22
       },
       {
         "title": "中原地产研究院：11月北京新建商品住宅网签套数同比上涨55.9%",
@@ -1097,55 +1137,15 @@
         "date": 1796116401338,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
-      },
-      {
-        "title": "现货白银上涨3%至44.25美元/盎司",
-        "url": "https://m.36kr.com/newsflashes/4093448295825920",
-        "desc": "36氪获悉，现货白银上涨3%，至44.25美元/盎司。",
-        "cover": "",
-        "date": 1796116256337,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 20
-      },
-      {
-        "title": "坤泰股份：取得不超3600万元股票回购专项贷款承诺函",
-        "url": "https://m.36kr.com/newsflashes/4093447799390721",
-        "desc": "36氪获悉，坤泰股份公告，近日，公司取得招商银行烟台分行出具的《贷款承诺函》，同意为公司提供不超过3600万元贷款额度，专项用于股票回购，贷款期限不超过36个月。",
-        "cover": "",
-        "date": 1796116226037,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "赛力斯：11月新能源汽车销量同比下降56.36%",
-        "url": "https://m.36kr.com/newsflashes/4093439746458371",
-        "desc": "36氪获悉，赛力斯公告，2026年11月新能源汽车销量24093辆，同比下降56.36%；本年累计销量30.55万辆，同比下降25.71%。",
-        "cover": "",
-        "date": 1796115734525,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "联诚精密：控股股东提议公司5000万元—1亿元回购股份",
-        "url": "https://m.36kr.com/newsflashes/4093436692546052",
-        "desc": "36氪获悉，联诚精密公告，公司控股股东、实际控制人郭元强提议公司5000万元—1亿元回购股份，用于注销并减少公司注册资本。",
-        "cover": "",
-        "date": 1796115548129,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 23
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796119833903,
+    "thepaper": 1796120734105,
     "bilibili": 1796119046061,
-    "qbitai": 1796119887161,
-    "36kr": 1796119887652
+    "qbitai": 1796120795083,
+    "36kr": 1796120795558
   },
   "failures": {}
 }
