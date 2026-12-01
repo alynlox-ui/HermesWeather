@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:11:26Z",
+  "updatedAt": "2026-12-01T07:26:29Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -28,44 +28,44 @@
         "rank": 4
       },
       {
-        "title": "湖北恩施：两家火锅店共建窝点涉嫌加工回收油，3人已被刑拘",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34594885",
-        "desc": "",
-        "rank": 5
-      },
-      {
         "title": "确诊感染HIV这七年：从受助者到志愿者，我看见更多病友的隐忧与期待",
         "url": "https://www.thepaper.cn/newsDetail_forward_34586635",
         "desc": "",
-        "rank": 6
+        "rank": 5
       },
       {
         "title": "大学应有的模样｜AI时代，理工科会“专业消亡”吗？",
         "url": "https://www.thepaper.cn/newsDetail_forward_34589549",
         "desc": "",
-        "rank": 7
+        "rank": 6
       },
       {
         "title": "新闻蒸馏器｜两巨头同日提出给AI“踩刹车”：Anthropic推迟训练，OpenAI主张设限",
         "url": "https://www.thepaper.cn/newsDetail_forward_34597691",
         "desc": "",
-        "rank": 8
+        "rank": 7
       },
       {
         "title": "上海地铁就“计次票出现状况”致歉：已快速恢复正常，将持续优化软件系统",
         "url": "https://www.thepaper.cn/newsDetail_forward_34600050",
         "desc": "",
-        "rank": 9
+        "rank": 8
       },
       {
         "title": "解读｜从“黎曼猜想被证明”到密码安全的现实风险，AI距离“终极解密”还有多远",
         "url": "https://www.thepaper.cn/newsDetail_forward_34593285",
         "desc": "",
-        "rank": 10
+        "rank": 9
       },
       {
         "title": "一图世界｜欧洲迎来超级选举周期，极右翼撼动四国政治版图",
         "url": "https://www.thepaper.cn/newsDetail_forward_34594335",
+        "desc": "",
+        "rank": 10
+      },
+      {
+        "title": "四川省政府原党组成员、副省长，省公安厅原党委书记、厅长叶寒冰一审被判死缓",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34601071",
         "desc": "",
         "rank": 11
       },
@@ -112,14 +112,14 @@
         "rank": 18
       },
       {
-        "title": "澎湃回声｜云南镇雄回应小学附近现煤矸石堆场：正清运整改",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34600018",
+        "title": "AI已“攻破”密码学？专家：不应道听途说，但需正视大模型正在加速冲击密码学的根基",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34600538",
         "desc": "",
         "rank": 19
       },
       {
-        "title": "澎湃读报丨多家央媒头版聚焦中国记协高质量建设新时代“记者之家”",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34598899",
+        "title": "澎湃回声｜云南镇雄回应小学附近现煤矸石堆场：正清运整改",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34600018",
         "desc": "",
         "rank": 20
       }
@@ -1142,10 +1142,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796137863020,
-    "bilibili": 1796137872112,
-    "qbitai": 1796109086161,
-    "36kr": 1796109086583
+    "thepaper": 1796138764127,
+    "bilibili": 1796137775128,
+    "qbitai": 1796109988979,
+    "36kr": 1796109989407
   },
   "failures": {}
 }
