@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:11:42Z",
+  "updatedAt": "2026-12-01T09:26:35Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -40,74 +40,74 @@
         "rank": 6
       },
       {
-        "title": "马上评｜“信息撮合”成了盗窃帮凶？货拉拉不能装糊涂",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34592503",
-        "desc": "",
-        "rank": 7
-      },
-      {
         "title": "大学应有的模样｜AI时代，理工科会“专业消亡”吗？",
         "url": "https://www.thepaper.cn/newsDetail_forward_34589549",
         "desc": "",
-        "rank": 8
+        "rank": 7
       },
       {
         "title": "新闻蒸馏器｜两巨头同日提出给AI“踩刹车”：Anthropic推迟训练，OpenAI主张设限",
         "url": "https://www.thepaper.cn/newsDetail_forward_34597691",
         "desc": "",
-        "rank": 9
-      },
-      {
-        "title": "云南镇雄一小学附近“冒出”煤矸石堆场，生态环境部门受理举报",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34592728",
-        "desc": "",
-        "rank": 10
+        "rank": 8
       },
       {
         "title": "央媒调查：耗资4.8亿、闲置10年，西安秦王二桥为何长期难通车？",
         "url": "https://www.thepaper.cn/newsDetail_forward_34597887",
         "desc": "",
-        "rank": 11
+        "rank": 9
       },
       {
         "title": "解读｜从“黎曼猜想被证明”到密码安全的现实风险，AI距离“终极解密”还有多远",
         "url": "https://www.thepaper.cn/newsDetail_forward_34593285",
         "desc": "",
-        "rank": 12
+        "rank": 10
       },
       {
         "title": "力箭一号首次进行海上发射，成功执行“一箭3星”发射任务",
         "url": "https://www.thepaper.cn/newsDetail_forward_34597698",
         "desc": "",
-        "rank": 13
+        "rank": 11
+      },
+      {
+        "title": "上海地铁就“计次票出现状况”致歉：已快速恢复正常，将持续优化软件系统",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34600050",
+        "desc": "",
+        "rank": 12
       },
       {
         "title": "“中餐”申遗成功！我国入选联合国教科文组织非遗名录、名册项目总数居世界第一",
         "url": "https://www.thepaper.cn/newsDetail_forward_34600481",
         "desc": "",
-        "rank": 14
+        "rank": 13
       },
       {
         "title": "明天起，2027年度个税专项附加扣除信息确认启动",
         "url": "https://www.thepaper.cn/newsDetail_forward_34593201",
         "desc": "",
-        "rank": 15
+        "rank": 14
       },
       {
         "title": "解读丨中国对部分腿式机器人相关物项实施出口管制：闸门落下，航路打开",
         "url": "https://www.thepaper.cn/newsDetail_forward_34594074",
         "desc": "",
-        "rank": 16
+        "rank": 15
       },
       {
         "title": "经济增速领跑欧元区，西班牙执政党为什么反而输了大选？｜907编辑部",
         "url": "https://www.thepaper.cn/newsDetail_forward_34593876",
         "desc": "",
-        "rank": 17
+        "rank": 16
       },
       {
         "title": "法国拍卖行撤下争议青铜器，疑涉中国两起古墓盗掘案",
         "url": "https://www.thepaper.cn/newsDetail_forward_34592881",
+        "desc": "",
+        "rank": 17
+      },
+      {
+        "title": "全国多地气温超25℃，为什么大家叫它“坏回暖”？",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34598461",
         "desc": "",
         "rank": 18
       },
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+        "url": "https://www.qbitai.com/2026/12/514133.html",
+        "desc": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/232fef93d7949f0596b4d31c0c19c856.png",
+        "date": "2026-12-01T17:25:58",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
         "url": "https://www.qbitai.com/2026/12/514127.html",
         "desc": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
@@ -615,7 +625,7 @@
         "date": "2026-12-01T13:02:59",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
@@ -625,7 +635,7 @@
         "date": "2026-12-01T12:01:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
@@ -635,7 +645,7 @@
         "date": "2026-12-01T11:45:57",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
@@ -645,7 +655,7 @@
         "date": "2026-12-01T08:40:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
@@ -655,7 +665,7 @@
         "date": "2026-12-01T08:33:12",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
@@ -665,7 +675,7 @@
         "date": "2026-11-30T22:43:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
@@ -675,7 +685,7 @@
         "date": "2026-11-30T16:52:41",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
@@ -685,7 +695,7 @@
         "date": "2026-11-30T16:37:57",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
@@ -695,7 +705,7 @@
         "date": "2026-11-30T15:57:12",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
@@ -705,7 +715,7 @@
         "date": "2026-11-30T15:03:30",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
@@ -715,7 +725,7 @@
         "date": "2026-11-30T14:34:16",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "马斯克围观“Claude攻破RSA”，反转了",
@@ -725,7 +735,7 @@
         "date": "2026-11-30T14:06:27",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
@@ -735,7 +745,7 @@
         "date": "2026-11-30T11:49:14",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
@@ -745,7 +755,7 @@
         "date": "2026-11-30T11:41:09",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "3年20倍，自动驾驶卡车开始收「复利」",
@@ -755,7 +765,7 @@
         "date": "2026-11-30T08:41:41",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
@@ -765,7 +775,7 @@
         "date": "2026-11-29T22:27:27",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
@@ -775,7 +785,7 @@
         "date": "2026-11-29T22:27:14",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "腾讯AI赛马：WorkBuddy已立",
@@ -785,7 +795,7 @@
         "date": "2026-11-29T14:48:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
@@ -795,7 +805,7 @@
         "date": "2026-11-29T14:37:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "机器人也有“三折叠”了！明年量产进家庭",
@@ -805,7 +815,7 @@
         "date": "2026-11-29T12:53:48",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
@@ -815,7 +825,7 @@
         "date": "2026-11-29T12:23:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
@@ -825,7 +835,7 @@
         "date": "2026-11-29T12:20:03",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
@@ -835,7 +845,7 @@
         "date": "2026-11-29T11:30:12",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "200亿美元…史上最贵AI自媒体",
@@ -845,7 +855,7 @@
         "date": "2026-11-28T22:38:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
@@ -855,7 +865,7 @@
         "date": "2026-11-28T22:29:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
@@ -865,7 +875,7 @@
         "date": "2026-11-28T22:12:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
@@ -875,7 +885,7 @@
         "date": "2026-11-28T20:53:02",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "最新：黎曼猜想证明通过独立验证！",
@@ -885,7 +895,7 @@
         "date": "2026-11-28T20:42:37",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
@@ -893,16 +903,6 @@
         "desc": "为了证明黎曼猜想，他已经准备了十几年",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/11/640-3.jpeg",
         "date": "2026-11-28T20:25:48",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-        "url": "https://www.qbitai.com/2026/11/513428.html",
-        "desc": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/11/c4c27fdadb9fc3d715d845ac0a79804a.png",
-        "date": "2026-11-28T13:54:46",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -940,6 +940,56 @@
         "rank": 3
       },
       {
+        "title": "南凌科技：全资子公司拟5.148亿元购买高性能服务器",
+        "url": "https://m.36kr.com/newsflashes/4093460683113225",
+        "desc": "36氪获悉，南凌科技公告，全资子公司南凌云计算与某公司签署《设备采购合同》，购买高性能服务器，合同总额5.148亿元。此次购买的高性能服务器拟用于后续开展算力设备供应业务，满足下游客户的设备需求。",
+        "cover": "",
+        "date": 1796117012397,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 4
+      },
+      {
+        "title": "和顺电气：拟3000万元—6000万元回购公司股份",
+        "url": "https://m.36kr.com/newsflashes/4093456001958402",
+        "desc": "36氪获悉，和顺电气公告，拟3000万元—6000万元回购公司股份，用于维护公司价值及股东权益，回购价格不超过12元/股（含本数）。",
+        "cover": "",
+        "date": 1796116726682,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "长飞光纤：与人工智能数据中心相关光纤光缆供应偏紧，但未来需求存不确定性",
+        "url": "https://m.36kr.com/newsflashes/4093453998768896",
+        "desc": "36氪获悉，长飞光纤发布关于股票交易异常波动的公告称，得益于人工智能的不断发展及算力的持续建设，公司主营业务所处行业处于上行周期，与人工智能数据中心相关的新型光纤光缆产品供应偏紧，公司产能利用率维持较高水平。但人工智能数据中心的建设处于发展阶段，其未来资本开支水平及对公司主要产品的需求存在不确定性，可能对公司未来经营业绩产生影响。",
+        "cover": "",
+        "date": 1796116604417,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
+        "title": "欧元区11月制造业PMI为53",
+        "url": "https://m.36kr.com/newsflashes/4093452482429704",
+        "desc": "欧元区11月制造业PMI为53，预期为52.9。（界面）",
+        "cover": "",
+        "date": 1796116511867,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 7
+      },
+      {
+        "title": "中原地产研究院：11月北京新建商品住宅网签套数同比上涨55.9%",
+        "url": "https://m.36kr.com/newsflashes/4093450671522563",
+        "desc": "中原地产研究院统计数据显示，11月北京新建商品住宅网签3690套，环比下降22.4%，同比上涨55.9%。前11个月新房累计网签41629套，已经超过2025年全年的成交量。（证券时报）",
+        "cover": "",
+        "date": 1796116401338,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 8
+      },
+      {
         "title": "现货白银上涨3%至44.25美元/盎司",
         "url": "https://m.36kr.com/newsflashes/4093448295825920",
         "desc": "36氪获悉，现货白银上涨3%，至44.25美元/盎司。",
@@ -947,7 +997,7 @@
         "date": 1796116256337,
         "platform": "36kr",
         "kind": "article",
-        "rank": 4
+        "rank": 9
       },
       {
         "title": "坤泰股份：取得不超3600万元股票回购专项贷款承诺函",
@@ -957,7 +1007,7 @@
         "date": 1796116226037,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 10
       },
       {
         "title": "赛力斯：11月新能源汽车销量同比下降56.36%",
@@ -967,7 +1017,7 @@
         "date": 1796115734525,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 11
       },
       {
         "title": "联诚精密：控股股东提议公司5000万元—1亿元回购股份",
@@ -977,7 +1027,7 @@
         "date": 1796115548129,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 12
       },
       {
         "title": "上海沿浦：公司机器狗业务在开发试样中",
@@ -987,7 +1037,7 @@
         "date": 1796115334719,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 13
       },
       {
         "title": "消息人士称SpaceX被踢出“金穹”天基拦截器项目",
@@ -997,7 +1047,7 @@
         "date": 1796115252559,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 14
       },
       {
         "title": "美国汽油均价降至每加仑3.51美元，创3月以来新低",
@@ -1007,7 +1057,7 @@
         "date": 1796114949609,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 15
       },
       {
         "title": "吉利汽车：11月销量同比增长约1%",
@@ -1017,7 +1067,7 @@
         "date": 1796114596748,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 16
       },
       {
         "title": "迎丰股份：拟6000万元—1.2亿元回购公司股份",
@@ -1027,7 +1077,7 @@
         "date": 1796114316250,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 17
       },
       {
         "title": "现代汽车美国公司11月总销量为66226辆",
@@ -1037,7 +1087,7 @@
         "date": 1796114189099,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 18
       },
       {
         "title": "日本央行官员据悉认为12月加息的可能性很高",
@@ -1047,7 +1097,7 @@
         "date": 1796114122864,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 19
       },
       {
         "title": "韩国公共增长基金拟明年在AI相关领域投入超10万亿韩元",
@@ -1057,7 +1107,7 @@
         "date": 1796113544105,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 20
       },
       {
         "title": "裕兴股份：裕兴转债预计触发转股价格向下修正条件",
@@ -1067,7 +1117,7 @@
         "date": 1796113466233,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 21
       },
       {
         "title": "力生制药：药品非布司他片通过上市许可申请",
@@ -1077,7 +1127,7 @@
         "date": 1796113141875,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 22
       },
       {
         "title": "优艾智合机器人据悉寻求通过香港IPO筹集至多1亿美元",
@@ -1087,65 +1137,15 @@
         "date": 1796112968502,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
-      },
-      {
-        "title": "SK海力士PCIe 6.0 SSD预计明年下半年量产",
-        "url": "https://m.36kr.com/newsflashes/4093393894588937",
-        "desc": "继三星电子和美光之后，SK海力士也在准备生产支持高速数据传输标准PCI Express（PCIe）6.0的企业级固态硬盘（SSD）。据报道，SK海力士将于明年下半年开始量产该产品。业内人士表示，SK海力士正在获取生产PCIe 6.0 SSD所需的检测设备。SK海力士的PCIe 6.0 SSD预计首先将在AI数据中心中使用。（新浪财经）",
-        "cover": "",
-        "date": 1796112935949,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 19
-      },
-      {
-        "title": "恒指收跌0.44%，恒生科技指数跌2.31%",
-        "url": "https://m.36kr.com/newsflashes/4093389256737540",
-        "desc": "36氪获悉，恒指收跌0.44%，恒生科技指数跌2.31%；传媒、硬件设备、半导体板块领跌，东山精密跌超10%，星空华文跌超9%，中芯国际跌超4%；房地产、电气设备、煤炭板块涨幅居前，东北电气涨超16%，万科企业涨超12%，中煤能源涨超2%；南向资金净买入13亿港元。",
-        "cover": "",
-        "date": 1796112652877,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 20
-      },
-      {
-        "title": "印度央行放宽炼油企业紧急购汇规则",
-        "url": "https://m.36kr.com/newsflashes/4093377208615431",
-        "desc": "据一家国有炼油企业官员透露，印度央行放宽针对炼油企业的紧急美元购汇规定，要求相关企业仅需通过石油专项通道兑换一半所需美元。所需美元额度的一半将由印度国家银行及另一家国有银行提供，剩余额度需从公开市场获取。这位不愿具名的官员向记者表示，新规于周二生效。（新浪财经）",
-        "cover": "",
-        "date": 1796111917518,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "两部门：推动虚拟电厂常态化规模化参与电力市场",
-        "url": "https://m.36kr.com/newsflashes/4093373210001925",
-        "desc": "36氪获悉，国家发改委、国家能源局印发《虚拟电厂参与电力市场交易工作指引》。其中提出，推动虚拟电厂常态化规模化参与电力市场。虚拟电厂自主参与电力市场交易。虚拟电厂可根据自身调节能力和技术条件，按照市场规则自主参与省内和跨省跨区交易，促进分散调节资源在更大范围内优化配置。虚拟电厂参与电能量市场，应具备售电公司资质并按规定向相关电力交易机构提交履约保障凭证。在用户与表后资源优先开展内部优化的基础上，鼓励各地积极探索虚拟电厂聚合用户侧表后富余资源参与电力市场新模式，进一步挖掘调节能力。",
-        "cover": "",
-        "date": 1796111673462,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "北汽蓝谷：子公司11月销量48007辆，同比增长48.5%",
-        "url": "https://m.36kr.com/newsflashes/4093370860110597",
-        "desc": "36氪获悉，北汽蓝谷公告，子公司2026年11月份销量48007辆，同比增长48.5%；2026年1—11月份销量243885辆，同比增长39.87%。",
-        "cover": "",
-        "date": 1796111530036,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 23
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796116235017,
-    "bilibili": 1796116251448,
-    "qbitai": 1796116302391,
-    "36kr": 1796116302870
+    "thepaper": 1796117134699,
+    "bilibili": 1796116161478,
+    "qbitai": 1796117195333,
+    "36kr": 1796117195700
   },
   "failures": {}
 }
