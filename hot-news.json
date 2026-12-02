@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:26:31Z",
+  "updatedAt": "2026-12-01T18:41:33Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -126,19 +126,19 @@
     ],
     "bilibili": [
       {
-        "title": "独家视频丨习近平举行仪式欢迎朝鲜劳动党总书记、国务委员长金正恩访华",
-        "url": "https://www.bilibili.com/video/BV1tc1ezzECs",
+        "title": "外交部：习近平总书记将为金正恩总书记举行欢迎仪式 会谈 欢迎宴会",
+        "url": "https://www.bilibili.com/video/BV17q19z2Ewm",
         "desc": "",
         "rank": 1,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
         "content": "",
-        "bvid": "BV1tc1ezzECs",
-        "author": "央视新闻",
-        "duration": "2:48",
-        "cover": "//i2.hdslb.com/bfs/archive/5dc9debcff0ec9bbbf152555c7738436020c2f83.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1tc1ezzECs&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "bvid": "BV17q19z2Ewm",
+        "author": "中新视频",
+        "duration": "0:29",
+        "cover": "//i0.hdslb.com/bfs/archive/16260f8ff57ab68054c6980207d9a9479aeb7c44.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV17q19z2Ewm&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "习近平为金正恩举行欢迎仪式"
       },
       {
@@ -950,6 +950,26 @@
         "rank": 4
       },
       {
+        "title": "Manus创始人在北京成立蝴蝶新生科技公司",
+        "url": "https://m.36kr.com/newsflashes/4094473351119619",
+        "desc": "36氪获悉，天眼查App显示，近日，北京蝴蝶新生科技有限公司成立，法定代表人为Manus创始人肖弘，注册资本0.1万人民币，经营范围包括人工智能应用软件开发、软件开发、计算机系统服务等，由肖弘全资持股。",
+        "cover": "",
+        "date": 1796178820747,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "三大指数冲高回落集体翻绿",
+        "url": "https://m.36kr.com/newsflashes/4094465861190145",
+        "desc": "36氪获悉，三大指数冲高回落集体翻绿，创业板指此前一度涨近2%。",
+        "cover": "",
+        "date": 1796178363598,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
         "title": "韩国将100万亿韩元以上市场稳定计划延长至明年",
         "url": "https://m.36kr.com/newsflashes/4094457000821256",
         "desc": "据报道，韩国金融服务委员会12月2日宣布，将把价值超过100万亿韩元的市场稳定计划延长至明年，以缓解因市场利率上升而给企业再融资带来的潜在负担。扩展计划包括一项37万亿韩元债券和货币市场稳定计划，以及一项67.1万亿韩元房地产项目融资支持计划。（界面）",
@@ -957,7 +977,7 @@
         "date": 1796177822804,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 7
       },
       {
         "title": "阿里云刘伟光：AI Coding在企业中的价值远未释放，还需放大器去扩大空间",
@@ -967,7 +987,7 @@
         "date": 1796177361188,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 8
       },
       {
         "title": "天衢星通（北京）控股有限公司连续完成天使轮、天使+轮两轮融资",
@@ -977,7 +997,7 @@
         "date": 1796177268000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 9
       },
       {
         "title": "小鹏回应机器人出口管制新规，IRON将于2027年下半年开启全球交付",
@@ -987,7 +1007,7 @@
         "date": 1796176905902,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 10
       },
       {
         "title": "韩国将收购存量住房，以扩大租赁房源供应",
@@ -997,7 +1017,7 @@
         "date": 1796176865010,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 11
       },
       {
         "title": "中信建投：国产算力迎来密集利好，建议沿\"国产化+端侧智能体\"双轮驱动布局",
@@ -1007,7 +1027,7 @@
         "date": 1796176682341,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 12
       },
       {
         "title": "AI运动穿戴品牌“苔源MossCode”完成数亿元Pre‑A轮融资",
@@ -1017,7 +1037,7 @@
         "date": 1796176009110,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 13
       },
       {
         "title": "澳大利亚第三季度经济增速逊预期，澳元应声走低",
@@ -1027,7 +1047,7 @@
         "date": 1796175634000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 14
       },
       {
         "title": "OpenAI商谈将其Jalapeño AI芯片部署至SB能源数据中心",
@@ -1037,7 +1057,7 @@
         "date": 1796175394529,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "镭神技术IPO辅导状态变更为“辅导验收”",
@@ -1047,7 +1067,7 @@
         "date": 1796175068014,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "财政部将于12月在香港发行90亿元人民币国债",
@@ -1057,7 +1077,7 @@
         "date": 1796174967388,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "A股三大指数集体高开，新股N傲拓上市首日高开340.04%",
@@ -1067,7 +1087,7 @@
         "date": 1796174801788,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "央行今日开展7060亿元隔夜逆回购操作",
@@ -1077,7 +1097,7 @@
         "date": 1796174690526,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 19
       },
       {
         "title": "恒指开盘跌0.73%，恒生科技指数跌0.56%",
@@ -1087,7 +1107,7 @@
         "date": 1796174550623,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 20
       },
       {
         "title": "人民币兑美元中间价报6.7079，下调10点",
@@ -1097,7 +1117,7 @@
         "date": 1796174237861,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 21
       },
       {
         "title": "中老铁路开通运营满五年，“黄金大通道”效应持续显现",
@@ -1107,7 +1127,7 @@
         "date": 1796173980601,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 22
       },
       {
         "title": "特高压招标创纪录，12只超跌概念股业绩有望持续增长",
@@ -1117,7 +1137,7 @@
         "date": 1796173727000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 23
       },
       {
         "title": "韩国证券金融机构否认有关股市基金启动门槛的报道",
@@ -1127,35 +1147,15 @@
         "date": 1796173551000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "美国众议院通过能源项目审批改革法案，送交特朗普签署",
-        "url": "https://m.36kr.com/newsflashes/4094366154736387",
-        "desc": "美国众议院通过一项旨在大幅简化能源项目审批程序的法案。这标志着历时数年、旨在改革繁琐复杂的联邦审批制度的努力取得突破，也为美国总统唐纳德·特朗普签署法案使其成为法律铺平了道路。众议院以249票赞成、176票反对的结果通过这项具有里程碑意义的法案。法案将使输电线路、管道及其他基础设施更容易获准建设。这些设施对于推动电网现代化、建设数据中心以及重振清洁能源开发至关重要。特朗普已表示支持这项法案，参议院上个月也已通过。（新浪财经）",
-        "cover": "",
-        "date": 1796173349000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "A+H上市持续扩容，港股市场结构性投资机会凸显",
-        "url": "https://m.36kr.com/newsflashes/4094363828978183",
-        "desc": "A股公司赴港上市持续活跃，成为港股市场新增上市资源的重要来源。港交所11月30日发布的《有关首次公开招股申请、除牌和停牌公司之报告（2026年11月）》显示，2026年处理的上市申请中，有164宗按照合资格A股公司快速审批时间表处理。随着A+H上市公司阵容不断扩大，港股市场资产供给进一步丰富，A股与H股的定价差异以及境内外资金对港股市场的影响受到关注。分析人士认为，投资者需要结合企业基本面、估值水平和资金流向等因素，把握港股市场结构性投资机会。（中证报）",
-        "cover": "",
-        "date": 1796173152000,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 24
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796178363917,
+    "thepaper": 1796179263973,
     "bilibili": 1796177650465,
-    "qbitai": 1796149591483,
-    "36kr": 1796149591746
+    "qbitai": 1796150493420,
+    "36kr": 1796150493724
   },
   "failures": {}
 }
