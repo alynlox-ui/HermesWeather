@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:41:28Z",
+  "updatedAt": "2026-12-03T04:56:33Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -126,10 +126,26 @@
     ],
     "bilibili": [
       {
+        "title": "【独家视频】60秒回顾金正恩对中国进行国事访问",
+        "url": "https://www.bilibili.com/video/BV1dZkCz6EiW",
+        "desc": "",
+        "rank": 1,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1dZkCz6EiW",
+        "author": "央视新闻",
+        "duration": "1:1",
+        "cover": "//i1.hdslb.com/bfs/archive/dc31e5ecc67ff38b826e3afc220b363cef71fb8a.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1dZkCz6EiW&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "60秒回顾金正恩对中国进行国事访问"
+      },
+      {
         "title": "【独家视频】金正恩参观天津港",
         "url": "https://www.bilibili.com/video/BV1F2krz3EJZ",
         "desc": "",
-        "rank": 1,
+        "rank": 2,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
@@ -140,22 +156,6 @@
         "cover": "//i2.hdslb.com/bfs/archive/8426cf88ce5f51b781185227b80aa3493cb5510a.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1F2krz3EJZ&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "金正恩参观天津港"
-      },
-      {
-        "title": "☁️的播客｜这辈子干不了什么大事儿 只会打游戏🤓 《来我家吃饭吧》第二期 嘉宾九尾 许鑫蓁",
-        "url": "https://www.bilibili.com/video/BV1jXkrzTEja",
-        "desc": "",
-        "rank": 2,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "《来我家吃饭吧》第二期正式上线！ 这一期我们请来了@LGDNBW-九尾 。坐下来聊到自己，他说：跟别人讲自己不是很奇怪吗？ 大家熟悉的他，有话直说，遇到不想做的事，也能干脆地说不。从一开始只想打好比赛，到慢慢意识到自己说的话也会影响别人，这些年，九尾变了很多，但也还是那个坦率纯粹的自己。 欢迎来吃饭，听许鑫蓁讲讲，他的故事。",
-        "content": "《来我家吃饭吧》第二期正式上线！ 这一期我们请来了@LGDNBW-九尾 。坐下来聊到自己，他说：跟别人讲自己不是很奇怪吗？ 大家熟悉的他，有话直说，遇到不想做的事，也能干脆地说不。从一开始只想打好比赛，到慢慢意识到自己说的话也会影响别人，这些年，九尾变了很多，但也还是那个坦率纯粹的自己。 欢迎来吃饭，听许鑫蓁讲讲，他的故事。",
-        "bvid": "BV1jXkrzTEja",
-        "author": "天云分享一切美好",
-        "duration": "49:3",
-        "cover": "//i2.hdslb.com/bfs/archive/2bd4b6450a4a58763d1d2ef330bd4b254bb82ba9.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1jXkrzTEja&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "九尾选无畏去荒岛因为卡颜"
       },
       {
         "title": "12月：东北30度正常，南方30度习惯了就正常",
@@ -174,20 +174,20 @@
         "hotTitle": "南北方温差接近70度了"
       },
       {
-        "title": "蒙布一掀，新机登场！",
-        "url": "https://www.bilibili.com/video/BV1XwkkzFEyH",
+        "title": "【玩机器】FURIA vs NIP PGL Major Singapore 2026 新加坡Major直播录像（弹幕版）",
+        "url": "https://www.bilibili.com/video/BV1nDkezsEGG",
         "desc": "",
         "rank": 4,
         "kind": "video",
         "platform": "bilibili",
-        "description": "“攻击无人机家族又上新了！”在第16届中国航展布展现场，总台记者发现，在室外静态展区停放攻击无人机的区域，出现了一个“新面孔”，独具未来感的外形之下究竟藏着哪些看家本领和作战利器？（记者：姚伟国 薛冰 吴慧彤 曹笑 高扬 袁佳雯 刘东雪 陈刚 杨志刚 张昕宇）",
-        "content": "“攻击无人机家族又上新了！”在第16届中国航展布展现场，总台记者发现，在室外静态展区停放攻击无人机的区域，出现了一个“新面孔”，独具未来感的外形之下究竟藏着哪些看家本领和作战利器？（记者：姚伟国 薛冰 吴慧彤 曹笑 高扬 袁佳雯 刘东雪 陈刚 杨志刚 张昕宇）",
-        "bvid": "BV1XwkkzFEyH",
-        "author": "央视军事",
-        "duration": "0:42",
-        "cover": "//i2.hdslb.com/bfs/archive/7ff74cf3050a00c37a13acef77448d8f8227b797.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1XwkkzFEyH&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "攻击无人机家族迎来新成员"
+        "description": "欲渡黄河冰塞川 将登太行雪满山。6657upup！",
+        "content": "欲渡黄河冰塞川 将登太行雪满山。6657upup！",
+        "bvid": "BV1nDkezsEGG",
+        "author": "这里是小天啊",
+        "duration": "162:24",
+        "cover": "//i0.hdslb.com/bfs/archive/4bcd541764ad4e7d91fb4471374b324e29694697.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1nDkezsEGG&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "FURIA vs NAVI 新加坡Major"
       },
       {
         "title": "大题步骤详略程度怎么把握？丨来源：武老师答疑",
@@ -206,58 +206,74 @@
         "hotTitle": "考研数学大题步骤分怎么拿"
       },
       {
-        "title": "【玩机器】FURIA vs NIP PGL Major Singapore 2026 新加坡Major直播录像（弹幕版）",
-        "url": "https://www.bilibili.com/video/BV1nDkezsEGG",
+        "title": "华晨宇火星演唱会乐园2.0｜ vlog（上）",
+        "url": "https://www.bilibili.com/video/BV1SQ1kzqEfv",
         "desc": "",
         "rank": 6,
         "kind": "video",
         "platform": "bilibili",
-        "description": "欲渡黄河冰塞川 将登太行雪满山。6657upup！",
-        "content": "欲渡黄河冰塞川 将登太行雪满山。6657upup！",
-        "bvid": "BV1nDkezsEGG",
-        "author": "这里是小天啊",
-        "duration": "162:24",
-        "cover": "//i0.hdslb.com/bfs/archive/4bcd541764ad4e7d91fb4471374b324e29694697.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1nDkezsEGG&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "FURIA vs NAVI 新加坡Major"
+        "description": "中秋国庆，在南京赴七场火星之约。和花花一起云逛火星营地，捕捉台前闪光、幕后鲜活的可爱瞬间，将歌声与欢笑悉数珍藏。华晨宇火星演唱会乐园2.0 vlog（上）新鲜上线，跟着镜头，一同翻开这本火星日记！",
+        "content": "中秋国庆，在南京赴七场火星之约。和花花一起云逛火星营地，捕捉台前闪光、幕后鲜活的可爱瞬间，将歌声与欢笑悉数珍藏。华晨宇火星演唱会乐园2.0 vlog（上）新鲜上线，跟着镜头，一同翻开这本火星日记！",
+        "bvid": "BV1SQ1kzqEfv",
+        "author": "华晨宇工作室",
+        "duration": "12:49",
+        "cover": "//i0.hdslb.com/bfs/archive/41354e604059f9b896d95a0f9b2f415d12b8ba00.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1SQ1kzqEfv&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "华晨宇演唱会VLOG13分钟看不够"
       },
       {
-        "title": "AI到底突破了什么密码学难题？美国国家安全局紧急发声！",
-        "url": "https://www.bilibili.com/video/BV1NJkyz4Efi",
+        "title": "蒙布一掀，新机登场！",
+        "url": "https://www.bilibili.com/video/BV1XwkkzFEyH",
         "desc": "",
         "rank": 7,
         "kind": "video",
         "platform": "bilibili",
-        "description": "1. 白宫、NSA、CISA关于密码学与网络安全的联合声明 https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/ 2. NSA紧急声明：立即向后量子密码学过渡 https://www.nsa.gov/Press-Room",
-        "content": "1. 白宫、NSA、CISA关于密码学与网络安全的联合声明 https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/ 2. NSA紧急声明：立即向后量子密码学过渡 https://www.nsa.gov/Press-Room",
-        "bvid": "BV1NJkyz4Efi",
-        "author": "钰子一",
-        "duration": "4:3",
-        "cover": "//i1.hdslb.com/bfs/archive/f8c9f29f8581a8453eaa1de9d39e47832331b2b7.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1NJkyz4Efi&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "AI到底突破了什么密码学难题"
+        "description": "“攻击无人机家族又上新了！”在第16届中国航展布展现场，总台记者发现，在室外静态展区停放攻击无人机的区域，出现了一个“新面孔”，独具未来感的外形之下究竟藏着哪些看家本领和作战利器？（记者：姚伟国 薛冰 吴慧彤 曹笑 高扬 袁佳雯 刘东雪 陈刚 杨志刚 张昕宇）",
+        "content": "“攻击无人机家族又上新了！”在第16届中国航展布展现场，总台记者发现，在室外静态展区停放攻击无人机的区域，出现了一个“新面孔”，独具未来感的外形之下究竟藏着哪些看家本领和作战利器？（记者：姚伟国 薛冰 吴慧彤 曹笑 高扬 袁佳雯 刘东雪 陈刚 杨志刚 张昕宇）",
+        "bvid": "BV1XwkkzFEyH",
+        "author": "央视军事",
+        "duration": "0:42",
+        "cover": "//i2.hdslb.com/bfs/archive/7ff74cf3050a00c37a13acef77448d8f8227b797.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1XwkkzFEyH&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "攻击无人机家族迎来新成员"
       },
       {
-        "title": "对话《伟大的长征》导演张永新：把信仰走成脚下的路",
-        "url": "https://www.bilibili.com/video/BV1DH15zWEQM",
+        "title": "☁️的播客｜这辈子干不了什么大事儿 只会打游戏🤓 《来我家吃饭吧》第二期 嘉宾九尾 许鑫蓁",
+        "url": "https://www.bilibili.com/video/BV1jXkrzTEja",
         "desc": "",
         "rank": 8,
         "kind": "video",
         "platform": "bilibili",
-        "description": "出品人：农 涛 监 制：闵勤勤 制片人：毕 琼 主 编：胡小清 记 者：张 硕 摄 像：杨小龙 常金光 制 作：王 煜 杨小龙 灯 光：张 博 李广昊",
-        "content": "出品人：农 涛 监 制：闵勤勤 制片人：毕 琼 主 编：胡小清 记 者：张 硕 摄 像：杨小龙 常金光 制 作：王 煜 杨小龙 灯 光：张 博 李广昊",
-        "bvid": "BV1DH15zWEQM",
-        "author": "学习强国",
-        "duration": "21:16",
-        "cover": "//i0.hdslb.com/bfs/archive/0092f9d95d79eb3b264f29cc072f76206dd6b323.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1DH15zWEQM&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "学习强国对话伟大的长征导演"
+        "description": "《来我家吃饭吧》第二期正式上线！ 这一期我们请来了@LGDNBW-九尾 。坐下来聊到自己，他说：跟别人讲自己不是很奇怪吗？ 大家熟悉的他，有话直说，遇到不想做的事，也能干脆地说不。从一开始只想打好比赛，到慢慢意识到自己说的话也会影响别人，这些年，九尾变了很多，但也还是那个坦率纯粹的自己。 欢迎来吃饭，听许鑫蓁讲讲，他的故事。",
+        "content": "《来我家吃饭吧》第二期正式上线！ 这一期我们请来了@LGDNBW-九尾 。坐下来聊到自己，他说：跟别人讲自己不是很奇怪吗？ 大家熟悉的他，有话直说，遇到不想做的事，也能干脆地说不。从一开始只想打好比赛，到慢慢意识到自己说的话也会影响别人，这些年，九尾变了很多，但也还是那个坦率纯粹的自己。 欢迎来吃饭，听许鑫蓁讲讲，他的故事。",
+        "bvid": "BV1jXkrzTEja",
+        "author": "天云分享一切美好",
+        "duration": "49:3",
+        "cover": "//i2.hdslb.com/bfs/archive/2bd4b6450a4a58763d1d2ef330bd4b254bb82ba9.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1jXkrzTEja&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "九尾选无畏去荒岛因为卡颜"
+      },
+      {
+        "title": "【超细拉片】如何只用镜头就把许飞塑造成真凶！拆解芒果台的潜藏杀招！",
+        "url": "https://www.bilibili.com/video/BV1p41kz9EFn",
+        "desc": "",
+        "rank": 9,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "我觉得我好勇敢，我是万丈光芒的阿鱼，我做了我从来不敢做的视频",
+        "content": "我觉得我好勇敢，我是万丈光芒的阿鱼，我做了我从来不敢做的视频",
+        "bvid": "BV1p41kz9EFn",
+        "author": "咸鱼小汉堡",
+        "duration": "14:8",
+        "cover": "//i1.hdslb.com/bfs/archive/5ddae659e3967035174f109f068178e07a1df167.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1p41kz9EFn&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "后会友期镜头语言拆解"
       },
       {
         "title": "055大驱都开新品发布会了？“珠海舰”要来珠海航展了？",
         "url": "https://www.bilibili.com/video/BV1FKkrzzED6",
         "desc": "",
-        "rank": 9,
+        "rank": 10,
         "kind": "video",
         "platform": "bilibili",
         "description": "055万吨大驱都开新品发布会了！ 就问全球谁家能行？哈哈哈",
@@ -268,22 +284,6 @@
         "cover": "//i0.hdslb.com/bfs/archive/991fef2a422a14165d43943f982a8eaa49bad810.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1FKkrzzED6&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "055大驱将首次对公众开放"
-      },
-      {
-        "title": "庆祝中餐申遗成功，用一道《锦绣山河》，让世界见识到中餐的厉害！",
-        "url": "https://www.bilibili.com/video/BV1qakkzzEmC",
-        "desc": "",
-        "rank": 10,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1qakkzzEmC",
-        "author": "老饭骨",
-        "duration": "6:51",
-        "cover": "//i0.hdslb.com/bfs/archive/06c2036fe0807cb1a88c82ced16bddac11d7e48e.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1qakkzzEmC&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "UP主做锦绣山河庆中餐申遗"
       },
       {
         "title": "无障碍电影《我们俩》",
@@ -318,26 +318,10 @@
         "hotTitle": "库洛新游不完全燃烧PV"
       },
       {
-        "title": "异人之下游戏 | 联动PV | 中式异能宇宙",
-        "url": "https://www.bilibili.com/video/BV1pykCznEB7",
-        "desc": "",
-        "rank": 13,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "异人藏于人海，故事行于天地。 有人以刀赴远方，有人因缘而相遇；有人历经磨难，求索大道；也有人以一身武艺，成为无数人心中的传奇。 ﻿有些故事你或许听过，有些故人你或许见过。 这一次，让他们一起走进异人的世界—— ——异人之下游戏正式定档12月17日—— ▶游戏预约里程碑已突破5000万！即刻预约，上线在风起赛季内完成下载并注册角色后，即可获得异人【夏禾】、异人【张楚岚(绛宫雷)】；更有装束福利：【夏禾】装束，【诸葛青】装束等你领取！ ▶12月17日异人之下游戏中式高纯度竞技场相见！ bili",
-        "content": "异人藏于人海，故事行于天地。 有人以刀赴远方，有人因缘而相遇；有人历经磨难，求索大道；也有人以一身武艺，成为无数人心中的传奇。 ﻿有些故事你或许听过，有些故人你或许见过。 这一次，让他们一起走进异人的世界—— ——异人之下游戏正式定档12月17日—— ▶游戏预约里程碑已突破5000万！即刻预约，上线在风起赛季内完成下载并注册角色后，即可获得异人【夏禾】、异人【张楚岚(绛宫雷)】；更有装束福利：【夏禾】装束，【诸葛青】装束等你领取！ ▶12月17日异人之下游戏中式高纯度竞技场相见！ bili",
-        "bvid": "BV1pykCznEB7",
-        "author": "异人之下游戏",
-        "duration": "4:48",
-        "cover": "//i0.hdslb.com/bfs/archive/78962ab0ef2aefe8f7329ba5cf4a4eca41953184.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1pykCznEB7&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "异人之下游戏联动凡人"
-      },
-      {
         "title": "最新消息！【魔方游戏生日四个密令码】魔方16周年感恩有你、魔方16周年生日快乐、来魔方转一转、一起玩才MOREFUN！",
         "url": "https://www.bilibili.com/video/BV1xBkCzsEst",
         "desc": "",
-        "rank": 14,
+        "rank": 13,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
@@ -350,20 +334,36 @@
         "hotTitle": "魔方工作室16周年庆直播"
       },
       {
-        "title": "【短的发布会】日本反智能手机！不能上网的千元机，把手机还给手机",
-        "url": "https://www.bilibili.com/video/BV17j1CznEmv",
+        "title": "庆祝中餐申遗成功，用一道《锦绣山河》，让世界见识到中餐的厉害！",
+        "url": "https://www.bilibili.com/video/BV1qakkzzEmC",
+        "desc": "",
+        "rank": 14,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1qakkzzEmC",
+        "author": "老饭骨",
+        "duration": "6:51",
+        "cover": "//i0.hdslb.com/bfs/archive/06c2036fe0807cb1a88c82ced16bddac11d7e48e.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1qakkzzEmC&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "UP主做锦绣山河庆中餐申遗"
+      },
+      {
+        "title": "AI到底突破了什么密码学难题？美国国家安全局紧急发声！",
+        "url": "https://www.bilibili.com/video/BV1NJkyz4Efi",
         "desc": "",
         "rank": 15,
         "kind": "video",
         "platform": "bilibili",
-        "description": "只能打电话发短信",
-        "content": "只能打电话发短信",
-        "bvid": "BV17j1CznEmv",
-        "author": "短的发布会",
-        "duration": "4:57",
-        "cover": "//i0.hdslb.com/bfs/archive/3b6d244b4de90c5ac9a1eb9a7770422b95ad8218.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV17j1CznEmv&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "日本发布一款反智能手机"
+        "description": "1. 白宫、NSA、CISA关于密码学与网络安全的联合声明 https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/ 2. NSA紧急声明：立即向后量子密码学过渡 https://www.nsa.gov/Press-Room",
+        "content": "1. 白宫、NSA、CISA关于密码学与网络安全的联合声明 https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/ 2. NSA紧急声明：立即向后量子密码学过渡 https://www.nsa.gov/Press-Room",
+        "bvid": "BV1NJkyz4Efi",
+        "author": "钰子一",
+        "duration": "4:3",
+        "cover": "//i1.hdslb.com/bfs/archive/f8c9f29f8581a8453eaa1de9d39e47832331b2b7.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1NJkyz4Efi&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "AI到底突破了什么密码学难题"
       },
       {
         "title": "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！",
@@ -430,20 +430,20 @@
         "hotTitle": "用订书钉演奏雨爱"
       },
       {
-        "title": "【超细拉片】如何只用镜头就把许飞塑造成真凶！拆解芒果台的潜藏杀招！",
-        "url": "https://www.bilibili.com/video/BV1p41kz9EFn",
+        "title": "【短的发布会】日本反智能手机！不能上网的千元机，把手机还给手机",
+        "url": "https://www.bilibili.com/video/BV17j1CznEmv",
         "desc": "",
         "rank": 20,
         "kind": "video",
         "platform": "bilibili",
-        "description": "我觉得我好勇敢，我是万丈光芒的阿鱼，我做了我从来不敢做的视频",
-        "content": "我觉得我好勇敢，我是万丈光芒的阿鱼，我做了我从来不敢做的视频",
-        "bvid": "BV1p41kz9EFn",
-        "author": "咸鱼小汉堡",
-        "duration": "14:8",
-        "cover": "//i1.hdslb.com/bfs/archive/5ddae659e3967035174f109f068178e07a1df167.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1p41kz9EFn&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "后会友期镜头语言拆解"
+        "description": "只能打电话发短信",
+        "content": "只能打电话发短信",
+        "bvid": "BV17j1CznEmv",
+        "author": "短的发布会",
+        "duration": "4:57",
+        "cover": "//i0.hdslb.com/bfs/archive/3b6d244b4de90c5ac9a1eb9a7770422b95ad8218.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV17j1CznEmv&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "日本发布一款反智能手机"
       },
       {
         "title": "女儿被爸爸打扮成了那个年代的“非主流”",
@@ -462,42 +462,26 @@
         "hotTitle": "被爸爸打扮成那个年代非主流"
       },
       {
-        "title": "马天宇你的天亮了！详析李明德马天宇事件始末",
-        "url": "https://www.bilibili.com/video/BV199kzzoEC7",
+        "title": "深度拆解DeepSeek开源Deepinfer！国模配国卡！华为昇腾商业闭环跑通了！",
+        "url": "https://www.bilibili.com/video/BV1ZM1zzuErW",
         "desc": "",
         "rank": 22,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV199kzzoEC7",
-        "author": "momo进击中",
-        "duration": "20:25",
-        "cover": "//i0.hdslb.com/bfs/archive/9ac9470a4fb16ad674e86667e50ba4b8165b6d30.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV199kzzoEC7&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "完整梳理马天宇李明德剧组风波"
-      },
-      {
-        "title": "养虫 VS 养宠：于谦、柯铭神奇宠物大PK，谁才是真正的「御兽宗宗主」？【多新鲜呐ep35｜于谦的视频播客】",
-        "url": "https://www.bilibili.com/video/BV1p1y2zPETd",
-        "desc": "",
-        "rank": 23,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "\"性格各异\"的蝴蝶、\"听话\"的蚊子、\"狗界影帝\"哈尼…… 当“御兽宗宗主”@柯铭和四只熊孩子 ，遇上“动物园园长”@于谦 ，冷门宠物也能聊出满满故事感。 从老北京如何\"养\"虫儿，到年轻人怎么养毛孩子，从养宠的快乐到告别的不舍，笑声之外，是两个爱宠人掏心窝子的陪伴故事。 愿每一段相遇都被温柔以待，陪过我们一程的小生命，都值得被好好记住。",
-        "content": "\"性格各异\"的蝴蝶、\"听话\"的蚊子、\"狗界影帝\"哈尼…… 当“御兽宗宗主”@柯铭和四只熊孩子 ，遇上“动物园园长”@于谦 ，冷门宠物也能聊出满满故事感。 从老北京如何\"养\"虫儿，到年轻人怎么养毛孩子，从养宠的快乐到告别的不舍，笑声之外，是两个爱宠人掏心窝子的陪伴故事。 愿每一段相遇都被温柔以待，陪过我们一程的小生命，都值得被好好记住。",
-        "bvid": "BV1p1y2zPETd",
-        "author": "于谦",
-        "duration": "50:37",
-        "cover": "//i2.hdslb.com/bfs/archive/5c9c686708b89f54977c0d78f7b3ae287040c278.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1p1y2zPETd&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "带蚊子看病震惊于谦"
+        "description": "DeepSeek 开源了新版推理引擎且附带真实运行数据 来很少追这种版本更新 但这次对国产 AI 意义太大 通宵拉齐数据肝出了这期拆解！ \"Scheming Weasel (faster version)\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+        "content": "DeepSeek 开源了新版推理引擎且附带真实运行数据 来很少追这种版本更新 但这次对国产 AI 意义太大 通宵拉齐数据肝出了这期拆解！ \"Scheming Weasel (faster version)\" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+        "bvid": "BV1ZM1zzuErW",
+        "author": "喵工智能KONG",
+        "duration": "10:15",
+        "cover": "//i2.hdslb.com/bfs/archive/cbbb6568d7bdd6f06867870d8aab3f04fd84e0f5.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ZM1zzuErW&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "DeepSeek为什么坚持国产化"
       },
       {
         "title": "我要不要过可以存档的人生 | 2026bilibili老友赛",
         "url": "https://www.bilibili.com/video/BV1uP1LzREi3",
         "desc": "",
-        "rank": 24,
+        "rank": 23,
         "kind": "video",
         "platform": "bilibili",
         "description": "题目：我要不要过可以存档的人生 正方：稷下山人 辩手：殷烁 / 郑博文 / 王肇麟 / 张子睿 反方：恐龙新生 辩手：李翔 / 黄思晗 / 罗淼 / 席瑞 评委：詹青云 杨亚晨 主席：崔磊",
@@ -508,6 +492,22 @@
         "cover": "//i0.hdslb.com/bfs/archive/b2fe7cfed3375a2fad39e76214a01698b330b9ed.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1uP1LzREi3&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "饼叔联动两岸青年聊生活与选择"
+      },
+      {
+        "title": "多 动 症 王 子",
+        "url": "https://www.bilibili.com/video/BV1uQ1kzqESx",
+        "desc": "",
+        "rank": 24,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1uQ1kzqESx",
+        "author": "這麽熊",
+        "duration": "1:54",
+        "cover": "//i1.hdslb.com/bfs/archive/81837589962917bafe3624a70c29f266160708dd.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1uQ1kzqESx&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "巴啦啦小魔仙多动症王子"
       },
       {
         "title": "【徐静雨】76人替补中锋博纳打爆约基奇，数据刷子败走费城！",
@@ -526,52 +526,52 @@
         "hotTitle": "徐静雨评76人替补中锋压制约基奇"
       },
       {
-        "title": "多 动 症 王 子",
-        "url": "https://www.bilibili.com/video/BV1uQ1kzqESx",
+        "title": "AI攻克泛函分析百年未解难题：不变子空间问题",
+        "url": "https://www.bilibili.com/video/BV1gwk6zpELT",
         "desc": "",
         "rank": 26,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1uQ1kzqESx",
-        "author": "這麽熊",
-        "duration": "1:54",
-        "cover": "//i1.hdslb.com/bfs/archive/81837589962917bafe3624a70c29f266160708dd.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1uQ1kzqESx&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "巴啦啦小魔仙多动症王子"
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1gwk6zpELT",
+        "author": "分析学爱好者",
+        "duration": "3:28",
+        "cover": "//i1.hdslb.com/bfs/archive/315fc1d31e7ed073ba5e13b3356fbacddcddff9a.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1gwk6zpELT&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "AI攻克泛函分析百年未解难题"
       },
       {
-        "title": "【纯稚｜白小纯×青稚】双星 · BINARY STARS",
-        "url": "https://www.bilibili.com/video/BV1BA12zdEF7",
+        "title": "世界上最遥远的距离，我终于抵达了！",
+        "url": "https://www.bilibili.com/video/BV1Xu1Yz5Eqb",
         "desc": "",
         "rank": 27,
         "kind": "video",
         "platform": "bilibili",
-        "description": "五年为卷，万帧为证，还原2021—2026 完整时间线。 本片部分对话采用左右双声道设计，建议佩戴耳机观看，以获得更完整的听觉体验。 资料搜集、时间线考据、叙事编排、视频剪辑、音频处理及字幕制作均由本人完成，总计耗时180+小时。歌词排版感谢@言希盐 ，封面设计感谢@功夫狗勾 。 影像及音乐素材来源详见片尾。非商业性粉丝二次创作，相关素材权利归原权利人所有。 禁一切。 祝白小纯和青稚此后坦荡并肩，心愿得偿。 #纯稚 #白小纯 #青稚 #后会友期",
-        "content": "五年为卷，万帧为证，还原2021—2026 完整时间线。 本片部分对话采用左右双声道设计，建议佩戴耳机观看，以获得更完整的听觉体验。 资料搜集、时间线考据、叙事编排、视频剪辑、音频处理及字幕制作均由本人完成，总计耗时180+小时。歌词排版感谢@言希盐 ，封面设计感谢@功夫狗勾 。 影像及音乐素材来源详见片尾。非商业性粉丝二次创作，相关素材权利归原权利人所有。 禁一切。 祝白小纯和青稚此后坦荡并肩，心愿得偿。 #纯稚 #白小纯 #青稚 #后会友期",
-        "bvid": "BV1BA12zdEF7",
-        "author": "Aurita丶",
-        "duration": "19:3",
-        "cover": "//i1.hdslb.com/bfs/archive/93df719ea8145318855eb0065da737800d103c95.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1BA12zdEF7&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "白小纯青稚双星羁绊"
+        "description": "本期视频是一部属于我个人的纪录片，希望大家可以多多发表个人意见给东子一些评价！弹幕评论都可以！谢谢大家啦！生活中的挫折本就多，人生就是如此的多娇！只要翻过这座山就能看到最美的风景！",
+        "content": "本期视频是一部属于我个人的纪录片，希望大家可以多多发表个人意见给东子一些评价！弹幕评论都可以！谢谢大家啦！生活中的挫折本就多，人生就是如此的多娇！只要翻过这座山就能看到最美的风景！",
+        "bvid": "BV1Xu1Yz5Eqb",
+        "author": "东尼ookii",
+        "duration": "38:44",
+        "cover": "//i0.hdslb.com/bfs/archive/c0b8b48c797759dcfca6d127ed8c9695432bb552.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Xu1Yz5Eqb&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "东尼挑战攀登技术型雪山"
       },
       {
-        "title": "被嫌弃的巴西土嗨，连名字都是错的，可今天却风靡全球",
-        "url": "https://www.bilibili.com/video/BV1QT1kzqEtA",
+        "title": "任务已下达：摧毁乐高桥",
+        "url": "https://www.bilibili.com/video/BV1jZ1XzVEBL",
         "desc": "",
         "rank": 28,
         "kind": "video",
         "platform": "bilibili",
-        "description": "每当我说“曲风就是狗屁”的时候，总有人会说“知道曲风才会真正了解音乐”，但其实曲风其实是非常狭隘、甚至无法描述任何音乐的存在，连它的含义都是错的，就像我们今天的视频主角“巴西放克“，它经历了这样一条路：美国放克——电子放克——迈阿密低音——巴西舞厅——东欧电音——巴西放克。。。。这样的曲风名字，意义是什么呢？",
-        "content": "每当我说“曲风就是狗屁”的时候，总有人会说“知道曲风才会真正了解音乐”，但其实曲风其实是非常狭隘、甚至无法描述任何音乐的存在，连它的含义都是错的，就像我们今天的视频主角“巴西放克“，它经历了这样一条路：美国放克——电子放克——迈阿密低音——巴西舞厅——东欧电音——巴西放克。。。。这样的曲风名字，意义是什么呢？",
-        "bvid": "BV1QT1kzqEtA",
-        "author": "具象波",
-        "duration": "11:20",
-        "cover": "//i0.hdslb.com/bfs/archive/d2a11bf7b3350f4ce9429d253094c627f2b51d17.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1QT1kzqEtA&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "巴西土嗨放克为何风靡全球"
+        "description": "制作乐高（LEGO）车辆和机械，旨在摧毁结构日益坚固的乐高桥梁。每座桥梁都经过加固以承受更大的作用力，因此需要全新的设计和工程方案才能将其拆解或破坏。 桥梁支撑结构使用 Shapr3D 软件进行设计，并通过 Bambu Lab H2D 3D 打印机制作而成。 3D 打印与设计 Bambu Lab H2D： https://tidd.ly/4zzyzSc Shapr3D： https://www.shapr3d.com/ 乐高金属零件：https://metal-technic-parts.com",
+        "content": "制作乐高（LEGO）车辆和机械，旨在摧毁结构日益坚固的乐高桥梁。每座桥梁都经过加固以承受更大的作用力，因此需要全新的设计和工程方案才能将其拆解或破坏。 桥梁支撑结构使用 Shapr3D 软件进行设计，并通过 Bambu Lab H2D 3D 打印机制作而成。 3D 打印与设计 Bambu Lab H2D： https://tidd.ly/4zzyzSc Shapr3D： https://www.shapr3d.com/ 乐高金属零件：https://metal-technic-parts.com",
+        "bvid": "BV1jZ1XzVEBL",
+        "author": "疯狂玩乐高",
+        "duration": "14:23",
+        "cover": "//i1.hdslb.com/bfs/archive/a092a08761213833c9389f43610779a0cf77a439.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1jZ1XzVEBL&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "如何完美摧毁一道乐高桥"
       },
       {
         "title": "伏地魔：不要再天下第一好啦",
@@ -590,20 +590,20 @@
         "hotTitle": "伏地魔和谁天下第一好"
       },
       {
-        "title": "南京大屠杀幸存者阮定东去世 在册在世幸存者仅剩19人",
-        "url": "https://www.bilibili.com/video/BV1oXkrzKE5p",
+        "title": "马天宇你的天亮了！详析李明德马天宇事件始末",
+        "url": "https://www.bilibili.com/video/BV199kzzoEC7",
         "desc": "",
         "rank": 30,
         "kind": "video",
         "platform": "bilibili",
-        "description": "新华社南京12月3日电（记者邱冰清）记者从侵华日军南京大屠杀遇难同胞纪念馆获悉，南京大屠杀幸存者阮定东于12月3日去世，享年89岁。 1937年12月，南京被日军侵占时，阮定东才几个月大。爷爷阮家田带着全家逃难至燕子矶的江边时，被日本兵刺伤了大腿及腹部，因伤势过重，不幸离世。死里逃生的阮定东，长大后选择从军报国。 老人生前说：“有我们这些幸存者在，侵略历史想赖是赖不掉的。我们回忆这段历史，是要让侵略者承认这段历史、反省这段历史。” 截至目前，由南京市侵华日军受害者援助与南京大屠杀历史记忆传承协会登记",
-        "content": "新华社南京12月3日电（记者邱冰清）记者从侵华日军南京大屠杀遇难同胞纪念馆获悉，南京大屠杀幸存者阮定东于12月3日去世，享年89岁。 1937年12月，南京被日军侵占时，阮定东才几个月大。爷爷阮家田带着全家逃难至燕子矶的江边时，被日本兵刺伤了大腿及腹部，因伤势过重，不幸离世。死里逃生的阮定东，长大后选择从军报国。 老人生前说：“有我们这些幸存者在，侵略历史想赖是赖不掉的。我们回忆这段历史，是要让侵略者承认这段历史、反省这段历史。” 截至目前，由南京市侵华日军受害者援助与南京大屠杀历史记忆传承协会登记",
-        "bvid": "BV1oXkrzKE5p",
-        "author": "新华社",
-        "duration": "0:29",
-        "cover": "//i1.hdslb.com/bfs/archive/7fca3f570bb0a6aa5051f6ef1c4834ed8f7835f5.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1oXkrzKE5p&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "南京大屠杀幸存者阮定东去世"
+        "description": "",
+        "content": "",
+        "bvid": "BV199kzzoEC7",
+        "author": "momo进击中",
+        "duration": "20:25",
+        "cover": "//i0.hdslb.com/bfs/archive/9ac9470a4fb16ad674e86667e50ba4b8165b6d30.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV199kzzoEC7&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "完整梳理马天宇李明德剧组风波"
       }
     ],
     "qbitai": [
@@ -940,6 +940,36 @@
         "rank": 3
       },
       {
+        "title": "热门中概股美股盘前集体走弱，哔哩哔哩跌超2%",
+        "url": "https://m.36kr.com/newsflashes/4096499552077064",
+        "desc": "36氪获悉，热门中概股美股盘前集体走弱，截至发稿，哔哩哔哩、百度、理想汽车跌超2%，阿里巴巴、京东、拼多多、小鹏集团跌超1%，蔚来跌0.79%。",
+        "cover": "",
+        "date": 1796302490239,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 4
+      },
+      {
+        "title": "美股大型科技股盘前普跌，英伟达跌超4%",
+        "url": "https://m.36kr.com/newsflashes/4096497364632582",
+        "desc": "36氪获悉，美股大型科技股盘前普跌，截至发稿，英伟达跌超4%，Meta、亚马逊、微软跌超2%，特斯拉、谷歌跌超1%，苹果跌0.84%，Anthropic涨超2%。",
+        "cover": "",
+        "date": 1796302356728,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "美国11月企业公布裁员计划增多，但裁员规模仍低于去年同期",
+        "url": "https://m.36kr.com/newsflashes/4096478979310849",
+        "desc": "职业转型咨询机构挑战者・格雷・克里斯马斯（Challenger，Gray&Christmas）的数据显示，美国雇主上月公布裁员超75000人，同比去年增长6%；公布裁员人数同样环比走高。不过今年1‑11月累计公布裁员达692510人，远低于2025年同期的117万人。11月公布裁员的企业中，有三分之一将原因归于经济环境，28%提到了人工智能带来的影响。（新浪财经）",
+        "cover": "",
+        "date": 1796301947000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
         "title": "Anthropic计划明年初在印度设前沿AI应用实验室",
         "url": "https://m.36kr.com/newsflashes/4096474069746688",
         "desc": "Anthropic当地时间12月3日表示，计划明年年初在印度设立“前沿AI应用实验室”，加强公司与印度政府机构、研究机构及非营利组织的合作。（界面）",
@@ -947,7 +977,7 @@
         "date": 1796301581000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 4
+        "rank": 7
       },
       {
         "title": "微亿智造：香港公开发售获2543.07倍认购，最终发售价12.07港元",
@@ -957,7 +987,7 @@
         "date": 1796301250000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 8
       },
       {
         "title": "漳州发展：子公司拟设合资公司投建漳州核电5、6号机组",
@@ -967,7 +997,7 @@
         "date": 1796300984000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 9
       },
       {
         "title": "得物亮相2026上海体博会：户外品牌营收复合年增长82%",
@@ -977,7 +1007,7 @@
         "date": 1796300876129,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 10
       },
       {
         "title": "先导基电：子公司签署9.72亿元SOFC金属连接体采购订单",
@@ -987,7 +1017,7 @@
         "date": 1796300659000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 11
       },
       {
         "title": "5天3板直真科技：股票交易异常波动，公司无国产GPU芯片销售收入",
@@ -997,7 +1027,7 @@
         "date": 1796300401000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 12
       },
       {
         "title": "比特币24小时跌幅扩大至13.65%，跌破5.2万美元",
@@ -1007,7 +1037,7 @@
         "date": 1796300376583,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 13
       },
       {
         "title": "Rapidus推迟部分尖端芯片量产时间表",
@@ -1017,7 +1047,7 @@
         "date": 1796300124000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 14
       },
       {
         "title": "美元对冲成本升至八个月新高，市场警惕重磅数据及美联储决议引发剧烈波动",
@@ -1027,7 +1057,7 @@
         "date": 1796299733000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 15
       },
       {
         "title": "欧洲央行管委斯图纳拉斯：12月很可能加息25个基点，明年利率路径尚不明朗",
@@ -1037,7 +1067,7 @@
         "date": 1796299462580,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 16
       },
       {
         "title": "天孚通信：完成董事会换届选举，选举邹支农为董事长",
@@ -1047,7 +1077,7 @@
         "date": 1796298843000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 17
       },
       {
         "title": "永鼎股份：拟15.2亿元转让苏州鼎芯20%股权，预计将增加本年度净利润约33亿元",
@@ -1057,7 +1087,7 @@
         "date": 1796298637000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 18
       },
       {
         "title": "剑桥科技：拟15.2亿元受让苏州鼎芯20%股权",
@@ -1067,7 +1097,7 @@
         "date": 1796298354000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 19
       },
       {
         "title": "上海：在芯片设计制造、创新药研发、通用人工智能等产业链核心环节，开展专利挖掘、全球布局与侵权风险预警",
@@ -1077,7 +1107,7 @@
         "date": 1796298285143,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 20
       },
       {
         "title": "微信推送8.0.81版本更新，正式完成iPhone Duo适配",
@@ -1087,7 +1117,7 @@
         "date": 1796298073046,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 21
       },
       {
         "title": "启明星辰：公司AI安全业务仍处于早期发展阶段 相关业务产生的收入占营收比例较小",
@@ -1097,7 +1127,7 @@
         "date": 1796298062000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 22
       },
       {
         "title": "亚马逊将购买120次蓝色起源火箭发射服务，用于部署互联网卫星",
@@ -1107,45 +1137,15 @@
         "date": 1796297873000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
-      },
-      {
-        "title": "2连板山石网科：公司抗量子密码能力未作为单独产品销售 未形成直接收入",
-        "url": "https://m.36kr.com/newsflashes/4096395653547015",
-        "desc": "36氪获悉，山石网科发布风险提示公告，公司注意到近期抗量子密码相关媒体报道引发了大量关注和讨论，目前，因国内抗量子算法标准尚未正式发布，国内客户尚未出现规模化抗量子密码改造需求，公司抗量子密码能力未作为单独产品销售，未形成直接收入。",
-        "cover": "",
-        "date": 1796297530000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "消息称奈雪的茶创始人夫妇已申报缴纳个税，奈雪：生产运营未受创始人缴纳离岸信托个税影响",
-        "url": "https://m.36kr.com/newsflashes/4096414245553411",
-        "desc": "近日，有消息称，奈雪的茶创始人赵林、彭心夫妇按2020年底将股权装入离岸信托时的百亿估值计算，目前已“资不抵税”。据报道，针对这一情况，深圳市南山区税务部门透露，奈雪的茶创始人夫妇离岸信托相关业务，已申报缴纳个人所得税。奈雪的茶表示，其生产运营未受创始人缴纳离岸信托个税影响。（新浪财经）",
-        "cover": "",
-        "date": 1796297283543,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "中国核电：拟设合资公司，推动漳州核电5、6号机组项目落地",
-        "url": "https://m.36kr.com/newsflashes/4096394169074689",
-        "desc": "36氪获悉，中国核电公告，为推动漳州核电5、6号机组项目顺利落地，公司拟通过控股子公司漳州能源、核能开发公司，与三宝钢铁、漳发圣城核能共同出资设立合资公司。合资公司注册资本1亿元，公司通过控股子公司漳州能源与核能开发公司合计出资8000万元，持股比例80%，合资公司将纳入公司合并报表范围。",
-        "cover": "",
-        "date": 1796297251000,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 23
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796301665477,
-    "bilibili": 1796299995525,
-    "qbitai": 1796272887877,
-    "36kr": 1796272888254
+    "thepaper": 1796302564954,
+    "bilibili": 1796301848677,
+    "qbitai": 1796273793398,
+    "36kr": 1796273793742
   },
   "failures": {}
 }
