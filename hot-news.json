@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:11:27Z",
+  "updatedAt": "2026-12-05T00:26:30Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -142,20 +142,20 @@
         "hotTitle": "韩立获得庚精"
       },
       {
-        "title": "摇 滚 王 子",
-        "url": "https://www.bilibili.com/video/BV1c3kpzpEFx",
+        "title": "大黄蜂杀入八强 淘汰赛或许又将上演龙蜂大战",
+        "url": "https://www.bilibili.com/video/BV1iJkez1E8i",
         "desc": "",
         "rank": 2,
         "kind": "video",
         "platform": "bilibili",
-        "description": "bgm：巴啦啦小魔仙",
-        "content": "bgm：巴啦啦小魔仙",
-        "bvid": "BV1c3kpzpEFx",
-        "author": "核动力路灯",
-        "duration": "1:44",
-        "cover": "//i0.hdslb.com/bfs/archive/2499a73ba731adfb3c0f2e69adedafe80938a8e2.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1c3kpzpEFx&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "巴啦啦小魔仙摇滚王子"
+        "description": "",
+        "content": "",
+        "bvid": "BV1iJkez1E8i",
+        "author": "CSGO赛事Jun",
+        "duration": "4:4",
+        "cover": "//i2.hdslb.com/bfs/archive/5f18b94f326c516a2b8447859fbeec6c12f7162f.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1iJkez1E8i&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "Vitality晋级Major淘汰赛"
       },
       {
         "title": "全球怎么同时陷入国债危机了？",
@@ -222,10 +222,42 @@
         "hotTitle": "中国航展新装备亮相"
       },
       {
+        "title": "国行FSD V14.3 夜闯智驾纽北，首测就拿下最速！？",
+        "url": "https://www.bilibili.com/video/BV1phkxzKEJN",
+        "desc": "",
+        "rank": 7,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "国行 FSD V14.3.8 到手，我们没等天亮，开着焕新 Model 3 就去跑「智驾纽北」2.1 。这趟首测能不能刷新用时纪录，我们一镜到底开给大家看。除了夜闯，这次还有白天版「智驾纽北」，以及特斯拉 FSD 对上地平线 HSD 的「智驾羊城」。先看夜场，去片～ 大家日常使用辅助驾驶，请留意路况，随时准备接管～ 测试车型：23款特斯拉Model 3 后轮驱动焕新版 辅助驾驶版本：V 14.3.8 测试路线：「智驾纽北」2.1",
+        "content": "国行 FSD V14.3.8 到手，我们没等天亮，开着焕新 Model 3 就去跑「智驾纽北」2.1 。这趟首测能不能刷新用时纪录，我们一镜到底开给大家看。除了夜闯，这次还有白天版「智驾纽北」，以及特斯拉 FSD 对上地平线 HSD 的「智驾羊城」。先看夜场，去片～ 大家日常使用辅助驾驶，请留意路况，随时准备接管～ 测试车型：23款特斯拉Model 3 后轮驱动焕新版 辅助驾驶版本：V 14.3.8 测试路线：「智驾纽北」2.1",
+        "bvid": "BV1phkxzKEJN",
+        "author": "智能车研究所",
+        "duration": "41:53",
+        "cover": "//i2.hdslb.com/bfs/archive/e00444aa67d6cddd9f677de2db5c6115ddd0c893.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1phkxzKEJN&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "国行特斯拉FSD夜闯纽北首测"
+      },
+      {
+        "title": "开兰博基尼绕地球一周，成功完成车送你",
+        "url": "https://www.bilibili.com/video/BV1bV1kzeEaF",
+        "desc": "",
+        "rank": 8,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "这次我准备了一场疯狂的环球挑战，只要开着这辆兰博基尼绕地球一圈，就能成为它的主人！如果是你，你有信心完成这场挑战吗？看完记得一键三连！",
+        "content": "这次我准备了一场疯狂的环球挑战，只要开着这辆兰博基尼绕地球一圈，就能成为它的主人！如果是你，你有信心完成这场挑战吗？看完记得一键三连！",
+        "bvid": "BV1bV1kzeEaF",
+        "author": "野兽先生MrBeast",
+        "duration": "48:4",
+        "cover": "//i0.hdslb.com/bfs/archive/bbae37fd9fc4b1670a781522aac105dedfe1d7a3.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1bV1kzeEaF&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "开兰博基尼绕地球一周挑战"
+      },
+      {
         "title": "AI攻克四维光滑庞加莱猜想：千禧年难题的额外拼图",
         "url": "https://www.bilibili.com/video/BV1b8kazcEmV",
         "desc": "",
-        "rank": 7,
+        "rank": 9,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
@@ -241,7 +273,7 @@
         "title": "郑渊洁给00后的一封信",
         "url": "https://www.bilibili.com/video/BV1jdkazVELa",
         "desc": "",
-        "rank": 8,
+        "rank": 10,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
@@ -252,38 +284,6 @@
         "cover": "//i1.hdslb.com/bfs/archive/6a7fe6b76077fa691ada7229602dd8abc6f1ce74.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1jdkazVELa&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "郑渊洁给00后的一封信"
-      },
-      {
-        "title": "Welcome XLG.d4v41",
-        "url": "https://www.bilibili.com/video/BV1Zxk4ztEMA",
-        "desc": "",
-        "rank": 9,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "在双方友好协商与沟通后，我们很高兴地向大家宣布：即日起，选手Khalish Rusyaidee（ID：d4v41）正式加入XLG电竞俱乐部。 他曾在多伦多大师赛登顶，荣光加身；四夺赛区桂冠，五次踏上国际赛事总决赛舞台。无数硬仗淬炼出他独当一面的游戏风格。从锋芒初露的先锋，到稳守防线的哨卫，身份流转之间，实力始终经得起赛场检验：年度先锋与年度哨卫两项荣誉，正是联赛授予他的勋章。 曾在太平洋掀起浪涌，今朝站上VCT CN的赛场。愿你带着丰富的大赛经验、冷静的防守思路与多变的战术理解，与XLG一同向前。",
-        "content": "在双方友好协商与沟通后，我们很高兴地向大家宣布：即日起，选手Khalish Rusyaidee（ID：d4v41）正式加入XLG电竞俱乐部。 他曾在多伦多大师赛登顶，荣光加身；四夺赛区桂冠，五次踏上国际赛事总决赛舞台。无数硬仗淬炼出他独当一面的游戏风格。从锋芒初露的先锋，到稳守防线的哨卫，身份流转之间，实力始终经得起赛场检验：年度先锋与年度哨卫两项荣誉，正是联赛授予他的勋章。 曾在太平洋掀起浪涌，今朝站上VCT CN的赛场。愿你带着丰富的大赛经验、冷静的防守思路与多变的战术理解，与XLG一同向前。",
-        "bvid": "BV1Zxk4ztEMA",
-        "author": "XLG电竞俱乐部",
-        "duration": "8:12",
-        "cover": "//i0.hdslb.com/bfs/archive/d2b7b7e9e2ff485b7528013ac8cc6f1140654309.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Zxk4ztEMA&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "XLG官宣d4v41加入"
-      },
-      {
-        "title": "开兰博基尼绕地球一周，成功完成车送你",
-        "url": "https://www.bilibili.com/video/BV1bV1kzeEaF",
-        "desc": "",
-        "rank": 10,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "这次我准备了一场疯狂的环球挑战，只要开着这辆兰博基尼绕地球一圈，就能成为它的主人！如果是你，你有信心完成这场挑战吗？看完记得一键三连！",
-        "content": "这次我准备了一场疯狂的环球挑战，只要开着这辆兰博基尼绕地球一圈，就能成为它的主人！如果是你，你有信心完成这场挑战吗？看完记得一键三连！",
-        "bvid": "BV1bV1kzeEaF",
-        "author": "野兽先生MrBeast",
-        "duration": "48:4",
-        "cover": "//i0.hdslb.com/bfs/archive/bbae37fd9fc4b1670a781522aac105dedfe1d7a3.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1bV1kzeEaF&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "开兰博基尼绕地球一周挑战"
       },
       {
         "title": "【逐帧解析】《罗小黑战记》46集-长达15年的暑假结束了！",
@@ -302,26 +302,42 @@
         "hotTitle": "罗小黑战记学前篇完结"
       },
       {
-        "title": "《星布谷地》公测PV | 欢迎你，种星人！",
-        "url": "https://www.bilibili.com/video/BV11AkizNEpy",
+        "title": "到假美国了？这不中国县城吗？探秘全美最大华人区！",
+        "url": "https://www.bilibili.com/video/BV1y6kpzaES6",
         "desc": "",
         "rank": 12,
         "kind": "video",
         "platform": "bilibili",
-        "description": "当满怀期待的忙碌，换来一切就绪的圆满， 当拖着长长尾巴的流星向你而来， 快快许下心愿—— 愿种下一颗星球，看见生活原本可爱， 愿还未萌芽的奇遇，恰逢其时地发生， 愿以整片星海的拥抱和欢笑， 告诉你： 欢迎来到星布谷地！ ⚝──✧─居谷地，见繁星─✧──⚝ ➤今日正式上线！bilibili搜索《星布谷地》>>立即下载，期待与你相聚在繁星盛开处~",
-        "content": "当满怀期待的忙碌，换来一切就绪的圆满， 当拖着长长尾巴的流星向你而来， 快快许下心愿—— 愿种下一颗星球，看见生活原本可爱， 愿还未萌芽的奇遇，恰逢其时地发生， 愿以整片星海的拥抱和欢笑， 告诉你： 欢迎来到星布谷地！ ⚝──✧─居谷地，见繁星─✧──⚝ ➤今日正式上线！bilibili搜索《星布谷地》>>立即下载，期待与你相聚在繁星盛开处~",
-        "bvid": "BV11AkizNEpy",
-        "author": "星布谷地",
-        "duration": "1:25",
-        "cover": "//i2.hdslb.com/bfs/archive/745a26d27993f80672ec5e74ddcf57b32edb5dcc.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV11AkizNEpy&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "星布谷地公测PV"
+        "description": "法拉盛真的是个很神奇的地方，在这里逛总有一种时空穿越的感觉。纽约之旅还剩最后一期！如果你喜欢《看着也好玩》这个系列，记得给我一个一键三连啊！！！！拜托啦这对我真的很重要！！！！！！",
+        "content": "法拉盛真的是个很神奇的地方，在这里逛总有一种时空穿越的感觉。纽约之旅还剩最后一期！如果你喜欢《看着也好玩》这个系列，记得给我一个一键三连啊！！！！拜托啦这对我真的很重要！！！！！！",
+        "bvid": "BV1y6kpzaES6",
+        "author": "Super也好君",
+        "duration": "22:1",
+        "cover": "//i2.hdslb.com/bfs/archive/3addf74a06dde0a5713c694dcb812d3262b1bc98.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1y6kpzaES6&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "探秘藏在纽约的中国县城"
+      },
+      {
+        "title": "277W粉丝出行区UP主，柴西爱车首曝！",
+        "url": "https://www.bilibili.com/video/BV1kkknzpEWP",
+        "desc": "",
+        "rank": 13,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1kkknzpEWP",
+        "author": "Upspeed盛嘉成",
+        "duration": "31:58",
+        "cover": "//i1.hdslb.com/bfs/archive/92e1bf2b7f10034ad6f1dd5e9bceebb0650ec27e.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1kkknzpEWP&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "互联网脚替的脚替独家首曝"
       },
       {
         "title": "觉醒了前世记忆",
         "url": "https://www.bilibili.com/video/BV1hJ1vzjEs9",
         "desc": "",
-        "rank": 13,
+        "rank": 14,
         "kind": "video",
         "platform": "bilibili",
         "description": "有时候爱好好像真的可以做成点事",
@@ -334,52 +350,36 @@
         "hotTitle": "当灭霸觉醒了前世记忆"
       },
       {
-        "title": "香港蔡天凤碎尸案：从案发到宣判，来龙去脉全解析",
-        "url": "https://www.bilibili.com/video/BV1RukxznE3s",
-        "desc": "",
-        "rank": 14,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "2023年，28岁香港名媛蔡天凤在接女儿途中失联，警方循线来到大埔龙尾村一间看似寻常的村屋。一套千万豪宅、她对前夫一家的帮扶，与这场悲剧有何关联？从失踪调查到法庭交锋，本期串起人物关系、财产纠纷与关键证据，完整梳理案件的来龙去脉...",
-        "content": "2023年，28岁香港名媛蔡天凤在接女儿途中失联，警方循线来到大埔龙尾村一间看似寻常的村屋。一套千万豪宅、她对前夫一家的帮扶，与这场悲剧有何关联？从失踪调查到法庭交锋，本期串起人物关系、财产纠纷与关键证据，完整梳理案件的来龙去脉...",
-        "bvid": "BV1RukxznE3s",
-        "author": "X调查",
-        "duration": "87:49",
-        "cover": "//i1.hdslb.com/bfs/archive/31342359ba5341f79dfb85a432a71957bdcc9f29.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1RukxznE3s&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "80分钟讲解蔡天凤案来龙去脉"
-      },
-      {
-        "title": "买瓜剧组的日常",
-        "url": "https://www.bilibili.com/video/BV1czkzzMEip",
+        "title": "把NPC引到警局搞事",
+        "url": "https://www.bilibili.com/video/BV1qAkxzsEHu",
         "desc": "",
         "rank": 15,
         "kind": "video",
         "platform": "bilibili",
-        "description": "视频中出现的形象以及创意分别来自： 《郝哥不在》@岩罗Crv 《郝啦B梦》@Raymondsese 《唱戏买瓜》@新世纪咖啡战士v 《瓜有点甜》﻿@兰斯的画室LanceStudio 《瓜剑士》 @蔚蓝丶羽翼 《韩剧 朴华强买瓜》﻿@神威-狗剩 《无能的郝哥》﻿﻿@增殖的发呆 ﻿ 《萨日朗》@夜雨星繁y 感谢各位大佬的支持~",
-        "content": "视频中出现的形象以及创意分别来自： 《郝哥不在》@岩罗Crv 《郝啦B梦》@Raymondsese 《唱戏买瓜》@新世纪咖啡战士v 《瓜有点甜》﻿@兰斯的画室LanceStudio 《瓜剑士》 @蔚蓝丶羽翼 《韩剧 朴华强买瓜》﻿@神威-狗剩 《无能的郝哥》﻿﻿@增殖的发呆 ﻿ 《萨日朗》@夜雨星繁y 感谢各位大佬的支持~",
-        "bvid": "BV1czkzzMEip",
-        "author": "猫屎花生",
-        "duration": "4:13",
-        "cover": "//i0.hdslb.com/bfs/archive/5c3bbd60d637fb50c486074aa007fe87dd559f83.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1czkzzMEip&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "华强买瓜剧组的日常"
+        "description": "6",
+        "content": "6",
+        "bvid": "BV1qAkxzsEHu",
+        "author": "叶猫Gamer",
+        "duration": "13:52",
+        "cover": "//i1.hdslb.com/bfs/archive/41f561e4b72111eacc9b81750ee913d9e819e0fd.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1qAkxzsEHu&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "挑战把GTA6 NPC引到警局"
       },
       {
-        "title": "277W粉丝出行区UP主，柴西爱车首曝！",
-        "url": "https://www.bilibili.com/video/BV1kkknzpEWP",
+        "title": "【大东彦】聊FNC和DRG新阵容！kaajak和马丁两个id放一起太吓人！DRG终于不用每个图都选出保安了，NathanD的科研可以烹饪出新的美食了",
+        "url": "https://www.bilibili.com/video/BV1ijkezmEQq",
         "desc": "",
         "rank": 16,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1kkknzpEWP",
-        "author": "Upspeed盛嘉成",
-        "duration": "31:58",
-        "cover": "//i1.hdslb.com/bfs/archive/92e1bf2b7f10034ad6f1dd5e9bceebb0650ec27e.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1kkknzpEWP&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "互联网脚替的脚替独家首曝"
+        "description": "如果你觉得视频还不错的话希望能收到你的点赞投币和关注嘿嘿！谢谢啦！ 大东彦： https://space.bilibili.com/179877838 https://live.bilibili.com/5236391",
+        "content": "如果你觉得视频还不错的话希望能收到你的点赞投币和关注嘿嘿！谢谢啦！ 大东彦： https://space.bilibili.com/179877838 https://live.bilibili.com/5236391",
+        "bvid": "BV1ijkezmEQq",
+        "author": "anno大笨蛋",
+        "duration": "2:20",
+        "cover": "//i2.hdslb.com/bfs/archive/ff8ae41e2250d6964aebb4111e1c6663e30f53b4.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ijkezmEQq&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "DRG vs FNC 上海大师赛"
       },
       {
         "title": "今天吃梵高的蛋炒饭~~",
@@ -398,186 +398,10 @@
         "hotTitle": "把蛋炒饭做成梵高画作"
       },
       {
-        "title": "国行FSD V14.3 夜闯智驾纽北，首测就拿下最速！？",
-        "url": "https://www.bilibili.com/video/BV1phkxzKEJN",
-        "desc": "",
-        "rank": 18,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "国行 FSD V14.3.8 到手，我们没等天亮，开着焕新 Model 3 就去跑「智驾纽北」2.1 。这趟首测能不能刷新用时纪录，我们一镜到底开给大家看。除了夜闯，这次还有白天版「智驾纽北」，以及特斯拉 FSD 对上地平线 HSD 的「智驾羊城」。先看夜场，去片～ 大家日常使用辅助驾驶，请留意路况，随时准备接管～ 测试车型：23款特斯拉Model 3 后轮驱动焕新版 辅助驾驶版本：V 14.3.8 测试路线：「智驾纽北」2.1",
-        "content": "国行 FSD V14.3.8 到手，我们没等天亮，开着焕新 Model 3 就去跑「智驾纽北」2.1 。这趟首测能不能刷新用时纪录，我们一镜到底开给大家看。除了夜闯，这次还有白天版「智驾纽北」，以及特斯拉 FSD 对上地平线 HSD 的「智驾羊城」。先看夜场，去片～ 大家日常使用辅助驾驶，请留意路况，随时准备接管～ 测试车型：23款特斯拉Model 3 后轮驱动焕新版 辅助驾驶版本：V 14.3.8 测试路线：「智驾纽北」2.1",
-        "bvid": "BV1phkxzKEJN",
-        "author": "智能车研究所",
-        "duration": "41:53",
-        "cover": "//i2.hdslb.com/bfs/archive/e00444aa67d6cddd9f677de2db5c6115ddd0c893.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1phkxzKEJN&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "国行特斯拉FSD夜闯纽北首测"
-      },
-      {
-        "title": "【虎纹章鱼】哈基米音乐官方实录来啦！！",
-        "url": "https://www.bilibili.com/video/BV1mVkyz8EvQ",
-        "desc": "",
-        "rank": 19,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "既然你们都在全网找表情包，我们放弃了，直接开源了，大家一块乐呵吧 本视频为「十年之期已到」音乐会现场返场片段 再次感谢@虎纹章鱼 老师的精彩演唱，不仅是让观众，也是让我们这个团在第十年的同好乐团认识到了：我们这个靠“整活”起家的乐团还能够让大家一起快快乐乐的坚持这条路线继续奔赴下一个十年。",
-        "content": "既然你们都在全网找表情包，我们放弃了，直接开源了，大家一块乐呵吧 本视频为「十年之期已到」音乐会现场返场片段 再次感谢@虎纹章鱼 老师的精彩演唱，不仅是让观众，也是让我们这个团在第十年的同好乐团认识到了：我们这个靠“整活”起家的乐团还能够让大家一起快快乐乐的坚持这条路线继续奔赴下一个十年。",
-        "bvid": "BV1mVkyz8EvQ",
-        "author": "星玖交响管乐团",
-        "duration": "4:4",
-        "cover": "//i0.hdslb.com/bfs/archive/af455041cd4e2bf8bb62fb2cf958c8c960d4ce9a.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1mVkyz8EvQ&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "哈基米音乐会官方实录"
-      },
-      {
-        "title": "【徐静雨】76人不敌老鹰，恩比德颓废无比，马克西21中5拖累球队",
-        "url": "https://www.bilibili.com/video/BV1P6kazsEmi",
-        "desc": "",
-        "rank": 20,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "【徐静雨】76人不敌老鹰，恩比德颓废无比，马克西21中5拖累球队",
-        "content": "【徐静雨】76人不敌老鹰，恩比德颓废无比，马克西21中5拖累球队",
-        "bvid": "BV1P6kazsEmi",
-        "author": "雨说体育徐静雨",
-        "duration": "5:45",
-        "cover": "//i1.hdslb.com/bfs/archive/b011c2738ba95c3868fc10a753faf732469a8126.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1P6kazsEmi&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "徐静雨评詹姆斯28分难挽败局"
-      },
-      {
-        "title": "两次成为背景板！加福德弗拉格先后隔扣文班",
-        "url": "https://www.bilibili.com/video/BV1TdkhzsEuN",
-        "desc": "",
-        "rank": 21,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1TdkhzsEuN",
-        "author": "NBA",
-        "duration": "0:32",
-        "cover": "//i0.hdslb.com/bfs/archive/84b3cb7e511acb29c3976b5682c7fd227c89a36e.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1TdkhzsEuN&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "文班遭隔扣成背景板"
-      },
-      {
-        "title": "女儿被爸爸打扮成了那个年代的“非主流”",
-        "url": "https://www.bilibili.com/video/BV1XP1kzzE8q",
-        "desc": "",
-        "rank": 22,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1XP1kzzE8q",
-        "author": "饭饭麻麻菜菜",
-        "duration": "0:29",
-        "cover": "//i2.hdslb.com/bfs/archive/35f19fe67b744620265f639b9b631c2ed7a7029f.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1XP1kzzE8q&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "被爸爸打扮成那个年代非主流"
-      },
-      {
-        "title": "韩国第一深情尹锡悦，迎来了他的戒严两周年纪念日",
-        "url": "https://www.bilibili.com/video/BV1xekaztER3",
-        "desc": "",
-        "rank": 23,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "本期视频提及的事件以及信息来源如下： 《韩国前第一夫人金建希涉嫌“卖官鬻爵”案终审被判5年》，，新华网，2026-12-03 《韩国加码高考作弊举报悬赏 赏金最高5亿韩元》，新华网，2026-11-24 《李在明回忆两年前的紧急戒严事件：妻子抽泣着开车、他赶往国会，做好遭逮捕乃至暗杀的准备。当年一边赶路一边直播，爬墙进入国会》，东西问公众号，2026-12-03 《韩国前总统尹锡悦涉嫌作伪证案终审被判无罪》，新华网，2026-11-26 《韩国前第一夫人金建希首案终审被判有期徒刑4年》，新华网，2026-",
-        "content": "本期视频提及的事件以及信息来源如下： 《韩国前第一夫人金建希涉嫌“卖官鬻爵”案终审被判5年》，，新华网，2026-12-03 《韩国加码高考作弊举报悬赏 赏金最高5亿韩元》，新华网，2026-11-24 《李在明回忆两年前的紧急戒严事件：妻子抽泣着开车、他赶往国会，做好遭逮捕乃至暗杀的准备。当年一边赶路一边直播，爬墙进入国会》，东西问公众号，2026-12-03 《韩国前总统尹锡悦涉嫌作伪证案终审被判无罪》，新华网，2026-11-26 《韩国前第一夫人金建希首案终审被判有期徒刑4年》，新华网，2026-",
-        "bvid": "BV1xekaztER3",
-        "author": "麻薯波比呀",
-        "duration": "15:10",
-        "cover": "//i1.hdslb.com/bfs/archive/bebe6872548753808893e536be5a239c889befe6.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1xekaztER3&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "韩国的国民主权日是什么"
-      },
-      {
-        "title": "到假美国了？这不中国县城吗？探秘全美最大华人区！",
-        "url": "https://www.bilibili.com/video/BV1y6kpzaES6",
-        "desc": "",
-        "rank": 24,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "法拉盛真的是个很神奇的地方，在这里逛总有一种时空穿越的感觉。纽约之旅还剩最后一期！如果你喜欢《看着也好玩》这个系列，记得给我一个一键三连啊！！！！拜托啦这对我真的很重要！！！！！！",
-        "content": "法拉盛真的是个很神奇的地方，在这里逛总有一种时空穿越的感觉。纽约之旅还剩最后一期！如果你喜欢《看着也好玩》这个系列，记得给我一个一键三连啊！！！！拜托啦这对我真的很重要！！！！！！",
-        "bvid": "BV1y6kpzaES6",
-        "author": "Super也好君",
-        "duration": "22:1",
-        "cover": "//i2.hdslb.com/bfs/archive/3addf74a06dde0a5713c694dcb812d3262b1bc98.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1y6kpzaES6&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "探秘藏在纽约的中国县城"
-      },
-      {
-        "title": "【没啥用科技】全新UPhone18，天赐良机！",
-        "url": "https://www.bilibili.com/video/BV1m6kszgEZc",
-        "desc": "",
-        "rank": 25,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "没啥用科技最新发布：全球首款葫面屏手机 UPhone 18，欢迎大家投币预定哦~ 导演:郭毅 文案: 郭毅 秦子旭 拍摄:窦家浩 产品设计:韩伯宇 范佳元 画面制作&三维动画:韩伯宇 王朗 张晓明 姚紫藤",
-        "content": "没啥用科技最新发布：全球首款葫面屏手机 UPhone 18，欢迎大家投币预定哦~ 导演:郭毅 文案: 郭毅 秦子旭 拍摄:窦家浩 产品设计:韩伯宇 范佳元 画面制作&三维动画:韩伯宇 王朗 张晓明 姚紫藤",
-        "bvid": "BV1m6kszgEZc",
-        "author": "没啥用科技",
-        "duration": "9:43",
-        "cover": "//i2.hdslb.com/bfs/archive/d15c48cdd0bdf5b6b9867a51e0b1f8366ff5c52a.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1m6kszgEZc&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "首款葫面屏手机UPhone18发布"
-      },
-      {
-        "title": "【周深｜舞台】《音乐缘计划》第三季EP05带来《万物灵》舞台",
-        "url": "https://www.bilibili.com/video/BV1kRk4zBERW",
-        "desc": "",
-        "rank": 26,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "跟着自己的心，不要等不要停！",
-        "content": "跟着自己的心，不要等不要停！",
-        "bvid": "BV1kRk4zBERW",
-        "author": "周深工作室",
-        "duration": "3:21",
-        "cover": "//i2.hdslb.com/bfs/archive/8432e39fa9fb293b91801ba2ce1f55e786d5627c.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1kRk4zBERW&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "周深万物灵完全洗脑神曲"
-      },
-      {
-        "title": "GTA6正在经历游戏史上最疯狂的一次“民间移植”【差评君】",
-        "url": "https://www.bilibili.com/video/BV1rFktzNEF5",
-        "desc": "",
-        "rank": 27,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "R星还没公布GTA6的PC版的发售时间，全世界的程序员已经以前所未有的速度开启破解之路。这场由一款游戏引发的技术狂欢，究竟还能走多远？",
-        "content": "R星还没公布GTA6的PC版的发售时间，全世界的程序员已经以前所未有的速度开启破解之路。这场由一款游戏引发的技术狂欢，究竟还能走多远？",
-        "bvid": "BV1rFktzNEF5",
-        "author": "差评君",
-        "duration": "8:44",
-        "cover": "//i1.hdslb.com/bfs/archive/57215a1bfa59015f20fad30724f42e774b9358b7.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1rFktzNEF5&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "技术视角看GTA6的移植浪潮"
-      },
-      {
-        "title": "【曾沛慈×毛不易】《好不容易》舞台｜声生不息天涯共此时",
-        "url": "https://www.bilibili.com/video/BV17vkWzREf3",
-        "desc": "",
-        "rank": 28,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV17vkWzREf3",
-        "author": "曾沛慈_TsengPets",
-        "duration": "4:46",
-        "cover": "//i0.hdslb.com/bfs/archive/a7c3b0b0b8638d0722d9fa32e5852dbceb050a35.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV17vkWzREf3&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "曾沛慈毛不易合唱好不容易"
-      },
-      {
         "title": "《重返未来：1999》爱丝琳PV：仙灵漫游指南 A Fairy in Stranger Lands",
         "url": "https://www.bilibili.com/video/BV14SynzvEFp",
         "desc": "",
-        "rank": 29,
+        "rank": 18,
         "kind": "video",
         "platform": "bilibili",
         "description": "人们的情感如鲜活而美丽的谜团， 吸引着他们缠绕、闯入、学习。 人间向往神秘的仙境； 而于她而言，人间亦是她的仙境。 bilibili服下载：https://www.biligame.com/detail/?id=107530",
@@ -590,20 +414,196 @@
         "hotTitle": "重返未来1999爱丝琳PV"
       },
       {
-        "title": "折叠屏=手机+小平板？iPhone Duo对比iPhone18Pro+iPadmini8使用体验+选购建议",
-        "url": "https://www.bilibili.com/video/BV1DVkxzmEiJ",
+        "title": "针锋相对！老鹰主场回应詹姆斯庆祝动作",
+        "url": "https://www.bilibili.com/video/BV12vkazoEXu",
+        "desc": "",
+        "rank": 19,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV12vkazoEXu",
+        "author": "NBA",
+        "duration": "0:43",
+        "cover": "//i1.hdslb.com/bfs/archive/6f4f449baa5a3cd12accdd4247ae74668fd760b7.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV12vkazoEXu&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "老鹰全场回应詹姆斯庆祝动作"
+      },
+      {
+        "title": "买瓜剧组的日常",
+        "url": "https://www.bilibili.com/video/BV1czkzzMEip",
+        "desc": "",
+        "rank": 20,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "视频中出现的形象以及创意分别来自： 《郝哥不在》@岩罗Crv 《郝啦B梦》@Raymondsese 《唱戏买瓜》@新世纪咖啡战士v 《瓜有点甜》﻿@兰斯的画室LanceStudio 《瓜剑士》 @蔚蓝丶羽翼 《韩剧 朴华强买瓜》﻿@神威-狗剩 《无能的郝哥》﻿﻿@增殖的发呆 ﻿ 《萨日朗》@夜雨星繁y 感谢各位大佬的支持~",
+        "content": "视频中出现的形象以及创意分别来自： 《郝哥不在》@岩罗Crv 《郝啦B梦》@Raymondsese 《唱戏买瓜》@新世纪咖啡战士v 《瓜有点甜》﻿@兰斯的画室LanceStudio 《瓜剑士》 @蔚蓝丶羽翼 《韩剧 朴华强买瓜》﻿@神威-狗剩 《无能的郝哥》﻿﻿@增殖的发呆 ﻿ 《萨日朗》@夜雨星繁y 感谢各位大佬的支持~",
+        "bvid": "BV1czkzzMEip",
+        "author": "猫屎花生",
+        "duration": "4:13",
+        "cover": "//i0.hdslb.com/bfs/archive/5c3bbd60d637fb50c486074aa007fe87dd559f83.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1czkzzMEip&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "华强买瓜剧组的日常"
+      },
+      {
+        "title": "女儿被爸爸打扮成了那个年代的“非主流”",
+        "url": "https://www.bilibili.com/video/BV1XP1kzzE8q",
+        "desc": "",
+        "rank": 21,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1XP1kzzE8q",
+        "author": "饭饭麻麻菜菜",
+        "duration": "0:29",
+        "cover": "//i2.hdslb.com/bfs/archive/35f19fe67b744620265f639b9b631c2ed7a7029f.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1XP1kzzE8q&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "被爸爸打扮成那个年代非主流"
+      },
+      {
+        "title": "Welcome XLG.d4v41",
+        "url": "https://www.bilibili.com/video/BV1Zxk4ztEMA",
+        "desc": "",
+        "rank": 22,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "在双方友好协商与沟通后，我们很高兴地向大家宣布：即日起，选手Khalish Rusyaidee（ID：d4v41）正式加入XLG电竞俱乐部。 他曾在多伦多大师赛登顶，荣光加身；四夺赛区桂冠，五次踏上国际赛事总决赛舞台。无数硬仗淬炼出他独当一面的游戏风格。从锋芒初露的先锋，到稳守防线的哨卫，身份流转之间，实力始终经得起赛场检验：年度先锋与年度哨卫两项荣誉，正是联赛授予他的勋章。 曾在太平洋掀起浪涌，今朝站上VCT CN的赛场。愿你带着丰富的大赛经验、冷静的防守思路与多变的战术理解，与XLG一同向前。",
+        "content": "在双方友好协商与沟通后，我们很高兴地向大家宣布：即日起，选手Khalish Rusyaidee（ID：d4v41）正式加入XLG电竞俱乐部。 他曾在多伦多大师赛登顶，荣光加身；四夺赛区桂冠，五次踏上国际赛事总决赛舞台。无数硬仗淬炼出他独当一面的游戏风格。从锋芒初露的先锋，到稳守防线的哨卫，身份流转之间，实力始终经得起赛场检验：年度先锋与年度哨卫两项荣誉，正是联赛授予他的勋章。 曾在太平洋掀起浪涌，今朝站上VCT CN的赛场。愿你带着丰富的大赛经验、冷静的防守思路与多变的战术理解，与XLG一同向前。",
+        "bvid": "BV1Zxk4ztEMA",
+        "author": "XLG电竞俱乐部",
+        "duration": "8:12",
+        "cover": "//i0.hdslb.com/bfs/archive/d2b7b7e9e2ff485b7528013ac8cc6f1140654309.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Zxk4ztEMA&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "XLG官宣d4v41加入"
+      },
+      {
+        "title": "香港蔡天凤碎尸案：从案发到宣判，来龙去脉全解析",
+        "url": "https://www.bilibili.com/video/BV1RukxznE3s",
+        "desc": "",
+        "rank": 23,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "2023年，28岁香港名媛蔡天凤在接女儿途中失联，警方循线来到大埔龙尾村一间看似寻常的村屋。一套千万豪宅、她对前夫一家的帮扶，与这场悲剧有何关联？从失踪调查到法庭交锋，本期串起人物关系、财产纠纷与关键证据，完整梳理案件的来龙去脉...",
+        "content": "2023年，28岁香港名媛蔡天凤在接女儿途中失联，警方循线来到大埔龙尾村一间看似寻常的村屋。一套千万豪宅、她对前夫一家的帮扶，与这场悲剧有何关联？从失踪调查到法庭交锋，本期串起人物关系、财产纠纷与关键证据，完整梳理案件的来龙去脉...",
+        "bvid": "BV1RukxznE3s",
+        "author": "X调查",
+        "duration": "87:49",
+        "cover": "//i1.hdslb.com/bfs/archive/31342359ba5341f79dfb85a432a71957bdcc9f29.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1RukxznE3s&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "80分钟讲解蔡天凤案来龙去脉"
+      },
+      {
+        "title": "摇 滚 王 子",
+        "url": "https://www.bilibili.com/video/BV1c3kpzpEFx",
+        "desc": "",
+        "rank": 24,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "bgm：巴啦啦小魔仙",
+        "content": "bgm：巴啦啦小魔仙",
+        "bvid": "BV1c3kpzpEFx",
+        "author": "核动力路灯",
+        "duration": "1:44",
+        "cover": "//i0.hdslb.com/bfs/archive/2499a73ba731adfb3c0f2e69adedafe80938a8e2.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1c3kpzpEFx&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "巴啦啦小魔仙摇滚王子"
+      },
+      {
+        "title": "GTA6正在经历游戏史上最疯狂的一次“民间移植”【差评君】",
+        "url": "https://www.bilibili.com/video/BV1rFktzNEF5",
+        "desc": "",
+        "rank": 25,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "R星还没公布GTA6的PC版的发售时间，全世界的程序员已经以前所未有的速度开启破解之路。这场由一款游戏引发的技术狂欢，究竟还能走多远？",
+        "content": "R星还没公布GTA6的PC版的发售时间，全世界的程序员已经以前所未有的速度开启破解之路。这场由一款游戏引发的技术狂欢，究竟还能走多远？",
+        "bvid": "BV1rFktzNEF5",
+        "author": "差评君",
+        "duration": "8:44",
+        "cover": "//i1.hdslb.com/bfs/archive/57215a1bfa59015f20fad30724f42e774b9358b7.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1rFktzNEF5&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "技术视角看GTA6的移植浪潮"
+      },
+      {
+        "title": "震惊瘫坐！国行版FSD全国首测",
+        "url": "https://www.bilibili.com/video/BV1QBk4zJEJ1",
+        "desc": "",
+        "rank": 26,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "测完了，国行版 FSD V14.3.8 基础泛化能力很强，也很礼貌，就是会有罚单。",
+        "content": "测完了，国行版 FSD V14.3.8 基础泛化能力很强，也很礼貌，就是会有罚单。",
+        "bvid": "BV1QBk4zJEJ1",
+        "author": "小黑的车库",
+        "duration": "23:35",
+        "cover": "//i0.hdslb.com/bfs/archive/e4ecdf13960bfa255eb8eea068ef2cf446f50114.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1QBk4zJEJ1&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "特斯拉FSD多版本实测体验"
+      },
+      {
+        "title": "韩国第一深情尹锡悦，迎来了他的戒严两周年纪念日",
+        "url": "https://www.bilibili.com/video/BV1xekaztER3",
+        "desc": "",
+        "rank": 27,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "本期视频提及的事件以及信息来源如下： 《韩国前第一夫人金建希涉嫌“卖官鬻爵”案终审被判5年》，，新华网，2026-12-03 《韩国加码高考作弊举报悬赏 赏金最高5亿韩元》，新华网，2026-11-24 《李在明回忆两年前的紧急戒严事件：妻子抽泣着开车、他赶往国会，做好遭逮捕乃至暗杀的准备。当年一边赶路一边直播，爬墙进入国会》，东西问公众号，2026-12-03 《韩国前总统尹锡悦涉嫌作伪证案终审被判无罪》，新华网，2026-11-26 《韩国前第一夫人金建希首案终审被判有期徒刑4年》，新华网，2026-",
+        "content": "本期视频提及的事件以及信息来源如下： 《韩国前第一夫人金建希涉嫌“卖官鬻爵”案终审被判5年》，，新华网，2026-12-03 《韩国加码高考作弊举报悬赏 赏金最高5亿韩元》，新华网，2026-11-24 《李在明回忆两年前的紧急戒严事件：妻子抽泣着开车、他赶往国会，做好遭逮捕乃至暗杀的准备。当年一边赶路一边直播，爬墙进入国会》，东西问公众号，2026-12-03 《韩国前总统尹锡悦涉嫌作伪证案终审被判无罪》，新华网，2026-11-26 《韩国前第一夫人金建希首案终审被判有期徒刑4年》，新华网，2026-",
+        "bvid": "BV1xekaztER3",
+        "author": "麻薯波比呀",
+        "duration": "15:10",
+        "cover": "//i1.hdslb.com/bfs/archive/bebe6872548753808893e536be5a239c889befe6.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1xekaztER3&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "韩国的国民主权日是什么"
+      },
+      {
+        "title": "澳洲熊猫外卖：杀死那个47岁中国外卖员！【乌鸦校尉】",
+        "url": "https://www.bilibili.com/video/BV1KiknztEBN",
+        "desc": "",
+        "rank": 28,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "在澳洲送外卖的他，死在取餐那晚8点20",
+        "content": "在澳洲送外卖的他，死在取餐那晚8点20",
+        "bvid": "BV1KiknztEBN",
+        "author": "乌鸦校尉CaptainWuya",
+        "duration": "14:14",
+        "cover": "//i0.hdslb.com/bfs/archive/3171ec226edc672458f32ed62a4bdcbc290e2046.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1KiknztEBN&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "47岁中国外卖员海外遇害始末"
+      },
+      {
+        "title": "【徐静雨】76人不敌老鹰，恩比德颓废无比，马克西21中5拖累球队",
+        "url": "https://www.bilibili.com/video/BV1P6kazsEmi",
+        "desc": "",
+        "rank": 29,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "【徐静雨】76人不敌老鹰，恩比德颓废无比，马克西21中5拖累球队",
+        "content": "【徐静雨】76人不敌老鹰，恩比德颓废无比，马克西21中5拖累球队",
+        "bvid": "BV1P6kazsEmi",
+        "author": "雨说体育徐静雨",
+        "duration": "5:45",
+        "cover": "//i1.hdslb.com/bfs/archive/b011c2738ba95c3868fc10a753faf732469a8126.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1P6kazsEmi&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "徐静雨评詹姆斯28分难挽败局"
+      },
+      {
+        "title": "【曾沛慈×毛不易】《好不容易》舞台｜声生不息天涯共此时",
+        "url": "https://www.bilibili.com/video/BV17vkWzREf3",
         "desc": "",
         "rank": 30,
         "kind": "video",
         "platform": "bilibili",
-        "description": "*本期视频手机均为自费购买，视频内容不含任何广告赞助 纯个人主观体验不是评测 也没有进行任何专业测试 出镜设备：iPhone Duo+iPhone 18 Pro+iPad mini8 拍摄设备：索尼FX5+索尼A7R6+2870GM+50150GM+100GM 制作协力：@只有当 @哇咔samua @夕沢yuusawa",
-        "content": "*本期视频手机均为自费购买，视频内容不含任何广告赞助 纯个人主观体验不是评测 也没有进行任何专业测试 出镜设备：iPhone Duo+iPhone 18 Pro+iPad mini8 拍摄设备：索尼FX5+索尼A7R6+2870GM+50150GM+100GM 制作协力：@只有当 @哇咔samua @夕沢yuusawa",
-        "bvid": "BV1DVkxzmEiJ",
-        "author": "箱庭计划",
-        "duration": "8:44",
-        "cover": "//i0.hdslb.com/bfs/archive/5fe596fca3b7f8e6e7c32b201aaf09b87bce29d9.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1DVkxzmEiJ&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "折叠屏能替代手机加平板吗"
+        "description": "",
+        "content": "",
+        "bvid": "BV17vkWzREf3",
+        "author": "曾沛慈_TsengPets",
+        "duration": "4:46",
+        "cover": "//i0.hdslb.com/bfs/archive/a7c3b0b0b8638d0722d9fa32e5852dbceb050a35.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV17vkWzREf3&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "曾沛慈毛不易合唱好不容易"
       }
     ],
     "qbitai": [
@@ -950,6 +950,16 @@
         "rank": 4
       },
       {
+        "title": "SK海力士将在日本新设AI研发中心",
+        "url": "https://m.36kr.com/newsflashes/4098967181051142",
+        "desc": "据报道，韩国半导体巨头SK海力士宣布将在日本新设人工智能（AI）相关研发中心。具体时间、规模等细节尚未公布。SK海力士表示，此举旨在“加强与日本半导体供应链的合作”。作为2027年组织架构调整的一部分，SK海力士将在日本、美国新设研发中心。（财联社）",
+        "cover": "",
+        "date": 1796458795000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
         "title": "中信证券：预计头部科创企业仍将维持较大规模的本、外币双轨债券融资趋势",
         "url": "https://m.36kr.com/newsflashes/4098966651995401",
         "desc": "36氪获悉，中信证券发布研报称，境内产业动能转换与境外基准利率演变共振，推动中资企业境外融资格局重塑：在美债利率上行、境内新兴产业加速成长一同驱动下，中资美元债与点心债市场呈现“此消彼长”之势。其间，以互联网为代表的中资科创企业融资需求加速释放，币种选择向人民币倾斜。相较于供给放量，其差异化的行业敞口与特殊的红筹融资架构更值得关注，二者共同拓宽了点心债市场的产业边界与融资功能。展望未来，伴随集团跨境本外币资金统筹机制不断完善，叠加周期开支压力及负债结构优化需求，预计头部科创企业仍将维持较大规模的本、外币双轨债券融资趋势。",
@@ -957,7 +967,7 @@
         "date": 1796457864000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "吉品隆拿下美股SKYC控制权，布局全球化资本路径",
@@ -967,7 +977,7 @@
         "date": 1796457409541,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "三星电子正推进收购美国数据中心冷却设备企业Modexus Solutions",
@@ -977,7 +987,7 @@
         "date": 1796457006000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "AI热潮催生“登月型富豪”，全球亿万富豪首次突破3000人",
@@ -987,7 +997,7 @@
         "date": 1796456230000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "鲸鸿动能生态联盟亮相鸿蒙商业增长峰会，构筑一站式流量服务增长底座",
@@ -997,7 +1007,7 @@
         "date": 1796455251000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "成渝地区双城经济圈六年来外贸进出口规模近12万亿",
@@ -1007,7 +1017,7 @@
         "date": 1796455039958,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "中信证券：叠加年末节点临近及权益市场有所反弹，配置上宜聚焦高等级品种",
@@ -1017,7 +1027,7 @@
         "date": 1796454617000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "鸿蒙商业增长论坛召开，鲸鸿动能助力品牌开启商业化增长新局",
@@ -1027,7 +1037,7 @@
         "date": 1796454000000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "张雪机车新工厂正式动工",
@@ -1037,7 +1047,7 @@
         "date": 1796453303592,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "“易中天”本周失血近200亿元",
@@ -1047,7 +1057,7 @@
         "date": 1796453220568,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "近70部影片定档 2026年电影贺岁档票房已超3亿元",
@@ -1057,7 +1067,7 @@
         "date": 1796452963093,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "国内金饰克价涨至1137元",
@@ -1067,7 +1077,7 @@
         "date": 1796452838000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "瑞典首相：将评估是否使用欧元作为本国货币",
@@ -1077,7 +1087,7 @@
         "date": 1796451657000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "美股将开启23小时交易：韩国券商加紧改造系统，市场担忧资金外流",
@@ -1087,7 +1097,7 @@
         "date": 1796450725000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "中信证券：当前南向资金持有银行板块仓位已处于高位",
@@ -1097,7 +1107,7 @@
         "date": 1796449964000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "期货业上演“合”聚变，行业格局加速重塑",
@@ -1107,7 +1117,7 @@
         "date": 1796449255000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "监管对违法违规的惩戒力度持续加码，补救重在合规整改",
@@ -1117,7 +1127,7 @@
         "date": 1796448211000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "AI、量子计算发展速度超预期，渣打将2027至2030年比特币价格预期砍半",
@@ -1127,7 +1137,7 @@
         "date": 1796447440000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "美国货币基金净流入创六年半新高",
@@ -1137,25 +1147,15 @@
         "date": 1796446446000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "特朗普宣布美国常驻联合国代表出任白宫新闻秘书",
-        "url": "https://m.36kr.com/newsflashes/4098853621384451",
-        "desc": "美国总统特朗普12月4日宣布，美国常驻联合国代表迈克尔·华尔兹将出任白宫新闻秘书。（新华社）",
-        "cover": "",
-        "date": 1796446171227,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 24
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796458265896,
-    "bilibili": 1796456949476,
-    "qbitai": 1796429487096,
-    "36kr": 1796429487420
+    "thepaper": 1796459166069,
+    "bilibili": 1796459174860,
+    "qbitai": 1796430389767,
+    "36kr": 1796430390101
   },
   "failures": {}
 }
