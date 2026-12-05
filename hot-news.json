@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:56:37Z",
+  "updatedAt": "2026-12-05T06:11:30Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -158,19 +158,19 @@
         "hotTitle": "黑夜版百人躲猫猫"
       },
       {
-        "title": "新加坡Major，当G2 2-0 Spirit，虎扑评分",
-        "url": "https://www.bilibili.com/video/BV1rrCwzNEnj",
+        "title": "G2战胜绿龙！PGL新加坡Major第三阶段G2 2比0 Spirit，虎扑评分",
+        "url": "https://www.bilibili.com/video/BV15RCwzxEB5",
         "desc": "",
         "rank": 3,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
         "content": "-",
-        "bvid": "BV1rrCwzNEnj",
-        "author": "吹乌云_",
-        "duration": "0:41",
-        "cover": "//i2.hdslb.com/bfs/archive/0c185e8478588580ce6f3f337768c40360d7b941.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1rrCwzNEnj&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "bvid": "BV15RCwzxEB5",
+        "author": "饿了裤子",
+        "duration": "1:18",
+        "cover": "//i2.hdslb.com/bfs/archive/f994ced56109bb70a80a8a3eac3e28fc266766d9.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV15RCwzxEB5&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "G2 vs Spirit 新加坡Major"
       },
       {
@@ -190,19 +190,19 @@
         "hotTitle": "全国首款机器虎来了"
       },
       {
-        "title": "【CSBOY-Mo录播】NAVI-BB丨猎鹰-Aurora丨新加坡Major第三阶段DAY4 2026年12月05日",
-        "url": "https://www.bilibili.com/video/BV1mdkYzwENs",
+        "title": "【PGL新加坡Major】Aurora vs Falcons 12月5日 第三阶段",
+        "url": "https://www.bilibili.com/video/BV1tGkYzaECD",
         "desc": "",
         "rank": 5,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1mdkYzwENs",
-        "author": "MTC君",
-        "duration": "461:18",
-        "cover": "//i0.hdslb.com/bfs/archive/9629a89ebd45ae718e48ea358a1a6ee517061ba3.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1mdkYzwENs&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "【PGL新加坡Major】Aurora vs Falcons 12月5日 第三阶段",
+        "content": "【PGL新加坡Major】Aurora vs Falcons 12月5日 第三阶段",
+        "bvid": "BV1tGkYzaECD",
+        "author": "CSGO官方赛事",
+        "duration": "150:2",
+        "cover": "//i1.hdslb.com/bfs/archive/70156b75c0f9bc995891690df68f17d99940a44d.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1tGkYzaECD&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "Falcons vs Aurora 新加坡Major"
       },
       {
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796478967873,
-    "bilibili": 1796478976652,
-    "qbitai": 1796450196342,
-    "36kr": 1796450197107
+    "thepaper": 1796479867874,
+    "bilibili": 1796478588869,
+    "qbitai": 1796451090345,
+    "36kr": 1796451090829
   },
   "failures": {}
 }
