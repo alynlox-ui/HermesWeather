@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:11:24Z",
+  "updatedAt": "2026-12-05T07:26:34Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -286,19 +286,19 @@
         "hotTitle": "BLG零封EDG 上海电竞大师赛"
       },
       {
-        "title": "全是细节！学前篇完结！《罗小黑》46集剧情解析！【年度动画巡礼】",
-        "url": "https://www.bilibili.com/video/BV18pCwz7Epr",
+        "title": "冷知识：别的动画公司经费涨了加更加集数，寒木春华的经费涨了只是一味加细节！【罗小黑战记】",
+        "url": "https://www.bilibili.com/video/BV1SnCwzmESZ",
         "desc": "",
         "rank": 11,
         "kind": "video",
         "platform": "bilibili",
-        "description": "这期没有三连我真要哭啦！",
-        "content": "这期没有三连我真要哭啦！",
-        "bvid": "BV18pCwz7Epr",
-        "author": "奇思Cheers",
-        "duration": "21:23",
-        "cover": "//i2.hdslb.com/bfs/archive/e217c9ecdf52b713c760592ea7a8025f98fddfad.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV18pCwz7Epr&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "",
+        "content": "",
+        "bvid": "BV1SnCwzmESZ",
+        "author": "加菲猫漫剪",
+        "duration": "8:15",
+        "cover": "//i1.hdslb.com/bfs/archive/cf45cb8e8758a167de9188d4e348d844f9b9c4e5.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1SnCwzmESZ&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "罗小黑战记学前篇完结"
       },
       {
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796483468150,
-    "bilibili": 1796483471106,
-    "qbitai": 1796454683953,
-    "36kr": 1796454684321
+    "thepaper": 1796484367729,
+    "bilibili": 1796483344670,
+    "qbitai": 1796455594136,
+    "36kr": 1796455594524
   },
   "failures": {}
 }
