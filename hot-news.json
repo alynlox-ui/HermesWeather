@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:11:40Z",
+  "updatedAt": "2026-12-06T01:26:37Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -542,19 +542,19 @@
         "hotTitle": "杭州热到破纪录"
       },
       {
-        "title": "NBA杯赛制你看得懂吗？",
-        "url": "https://www.bilibili.com/video/BV1ty1VzSESM",
+        "title": "结束连败！灰熊战胜开拓者晋级NBA杯半决赛",
+        "url": "https://www.bilibili.com/video/BV1WyCKzUE3Z",
         "desc": "",
         "rank": 27,
         "kind": "video",
         "platform": "bilibili",
-        "description": "常规赛15胜4负的湖人直接回家，净胜+67全联盟第一的凯尔特人只排东部第4，森林狼+34反被+23的灰熊淘汰！三分钟拆穿NBA杯三条最反直觉的魔鬼规则，以及萧华背后的真实商业算盘。",
-        "content": "常规赛15胜4负的湖人直接回家，净胜+67全联盟第一的凯尔特人只排东部第4，森林狼+34反被+23的灰熊淘汰！三分钟拆穿NBA杯三条最反直觉的魔鬼规则，以及萧华背后的真实商业算盘。",
-        "bvid": "BV1ty1VzSESM",
-        "author": "篮球播报家",
-        "duration": "3:39",
-        "cover": "//i2.hdslb.com/bfs/archive/10d8d6ebe31f656034d36585428e8419cdf048d0.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ty1VzSESM&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1WyCKzUE3Z",
+        "author": "NBA",
+        "duration": "3:33",
+        "cover": "//i2.hdslb.com/bfs/archive/35229265474251b26560944c2c37002e01d7f422.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1WyCKzUE3Z&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "NBA杯四强诞生"
       },
       {
@@ -960,6 +960,26 @@
         "rank": 5
       },
       {
+        "title": "摩尔线程：面向大模型训练的20000卡全功能GPU产品交付",
+        "url": "https://m.36kr.com/newsflashes/4100539372061957",
+        "desc": "36氪获悉，摩尔线程公告，公司全功能GPU产品MTT S5000首次在单体智算集群层面实现20000卡交付。近期，公司收到终端客户反馈，由上述产品搭建的GPU智算集群已全部成功上架、点亮，系公司相关产品在大规模训练智算集群场景下取得的重要应用进展。",
+        "cover": "",
+        "date": 1796549061283,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
+        "title": "Stellantis三大股东罕见集体表态支持CEO，重申对公司复苏战略的信心",
+        "url": "https://m.36kr.com/newsflashes/4100431570519043",
+        "desc": "12月5日，据报道，全球汽车制造商Stellantis的三大股东Exor、标致家族及法国国家投资银行（Bpifrance）重申对首席执行官安东尼奥·菲洛萨（Antonio Filosa）及其管理团队的支持。此次罕见的集体表态正值Stellantis面临日益加剧的投资者质疑之际。市场担忧，原材料及半导体价格上涨可能阻碍公司的财务复苏，使其难以实现2027年工业自由现金流转正的目标。（新浪财经）",
+        "cover": "",
+        "date": 1796548444000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 7
+      },
+      {
         "title": "日本拟推出每年最高3万亿日元家庭补助计划，约3400万劳动者将受益",
         "url": "https://m.36kr.com/newsflashes/4100430961427462",
         "desc": "12月5日，据报道，日本政府正在研究一项与收入水平挂钩的长期财政补助计划，旨在减轻生活成本上涨给中低收入家庭带来的经济压力，并提振国内消费。该计划拟于2029年正式实施，预计每年财政支出介于2.5万亿至近3万亿日元之间（最高约188亿美元），覆盖约3400万名劳动者，占日本劳动力总数的60%。（新浪财经）",
@@ -967,7 +987,7 @@
         "date": 1796547626000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 8
       },
       {
         "title": "SK海力士明年将暂停生产24GB LPDDR5X，客户转向12GB至16GB规格",
@@ -977,7 +997,7 @@
         "date": 1796547085879,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 9
       },
       {
         "title": "滴滴自动驾驶将获得MUTUA战略投资",
@@ -987,7 +1007,7 @@
         "date": 1796546644879,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 10
       },
       {
         "title": "法拉第未来收到纳斯达克退市决定",
@@ -997,7 +1017,7 @@
         "date": 1796546439000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 11
       },
       {
         "title": "美国监管机构驳回涉及220万辆特斯拉汽车的召回申请，认为异常加速更可能源于驾驶员操作失误",
@@ -1007,7 +1027,7 @@
         "date": 1796545557000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 12
       },
       {
         "title": "CoreWeave敲定43亿美元GPU抵押贷款，为AI基础设施扩张提供资金",
@@ -1017,7 +1037,7 @@
         "date": 1796542934000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 13
       },
       {
         "title": "聚焦“人工智能+”脑机接口，国家知识产权局发布专利申请指引",
@@ -1027,7 +1047,7 @@
         "date": 1796541675000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 14
       },
       {
         "title": "科创板ETF近期净流入超120亿元",
@@ -1037,7 +1057,7 @@
         "date": 1796540409000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "摩尔线程限售股解禁窗口临近，多家央国资股东表态继续持有",
@@ -1047,7 +1067,7 @@
         "date": 1796539126000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "德国经济研究所：2027年德预算赤字将超千亿欧元",
@@ -1057,7 +1077,7 @@
         "date": 1796538413000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "日本央行计划在下一次货币政策会议上将政策利率提高至1.5%",
@@ -1067,7 +1087,7 @@
         "date": 1796538192586,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "MiniMax创始人闫俊杰：H3开源四个月下载量破2亿，近30天约26次/秒",
@@ -1077,7 +1097,7 @@
         "date": 1796538100008,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 19
       },
       {
         "title": "AI有望辅助肾癌早期筛查",
@@ -1087,7 +1107,7 @@
         "date": 1796536220000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 20
       },
       {
         "title": "珠海航展明天开幕，近50个国家和地区超3000件装备参展",
@@ -1097,7 +1117,7 @@
         "date": 1796534464000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 21
       },
       {
         "title": "韩国贸易协会预测：2027年韩国出口规模将达1.4万亿美元",
@@ -1107,7 +1127,7 @@
         "date": 1796533220000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 22
       },
       {
         "title": "“鹿明机器人”完成数亿元A+轮融资",
@@ -1117,7 +1137,7 @@
         "date": 1796531487000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 23
       },
       {
         "title": "“蓝戒科技”完成千万级别天使轮融资",
@@ -1127,7 +1147,7 @@
         "date": 1796530678000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
+        "rank": 24
       },
       {
         "title": "德国天然气储备率跌破50%，明显低于往年同期水平",
@@ -1137,35 +1157,15 @@
         "date": 1796529747392,
         "platform": "36kr",
         "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "广西印发平陆运河经济带建设“十五五”实施方案",
-        "url": "https://m.36kr.com/newsflashes/4100191963383040",
-        "desc": "近日，自治区政府印发《平陆运河经济带建设“十五五”实施方案》，预计到2030年，平陆运河经济带现代化交通物流体系基本建成，实现货畅其流、高效集散、要素支撑、链式集聚、陆海协同的产业生态加快形成，平陆运河综合效益有效发挥，辐射带动能力显著增强，重点实施区域地区生产总值年均增速6.5%以上、总量占全区比重54%，进出口贸易总额年均增速8%左右，支撑引领向海经济发展的“主脉”作用不断显现。（广西日报）",
-        "cover": "",
-        "date": 1796527857140,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 24
-      },
-      {
-        "title": "凯迪拉克：已对“虚假召回”诈骗行为取证，将追责",
-        "url": "https://m.36kr.com/newsflashes/4100180698023172",
-        "desc": "36氪获悉，凯迪拉克发布声明称，近日有不法分子冒用\"上汽通用\"\"凯迪拉克\"等看似官方的名义，向凯迪拉克车主发送虚假短信，谎称车辆涉及召回，\"以逾期召回将取消质保服务\"等理由相要挟，将不明链接谎称为上汽通用或凯迪拉克官网地址，诱导车主提供个人信息、办理所谓召回手续。上述虚假短信中提及的产品召回纯属虚构。凯迪拉克官方已对该侵权行为取证，将追究相关主体法律责任，并提醒广大车主提高警惕，切勿点击可疑链接、回复相关信息或向不明来源提供个人及车辆信息，谨防上当受骗。",
-        "cover": "",
-        "date": 1796527169557,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 25
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796548267833,
-    "bilibili": 1796548276931,
-    "qbitai": 1796519500450,
-    "36kr": 1796519500796
+    "thepaper": 1796549168441,
+    "bilibili": 1796548138686,
+    "qbitai": 1796520397259,
+    "36kr": 1796520397618
   },
   "failures": {}
 }
