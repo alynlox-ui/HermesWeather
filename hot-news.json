@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:41:33Z",
+  "updatedAt": "2026-12-06T04:56:30Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -446,19 +446,19 @@
         "hotTitle": "珠海航展国产枪支实测"
       },
       {
-        "title": "众主播看smoggy幻象神准连爆4枪头！大东彦：smoggy你真把幻象练出来了！BLG vs FNC",
-        "url": "https://www.bilibili.com/video/BV1pYC3zaEmw",
+        "title": "众主播看whzy暴力扫转拿下四杀！BLG连追7分比分反超！BLG vs FNC",
+        "url": "https://www.bilibili.com/video/BV15gC3z7ENk",
         "desc": "",
         "rank": 21,
         "kind": "video",
         "platform": "bilibili",
-        "description": "如果你觉得视频还不错的话希望能收到你的点赞投币和关注嘿嘿！谢谢啦！ 大东彦： https://space.bilibili.com/179877838 https://live.bilibili.com/5236391 KMD_： https://space.bilibili.com/9645651 https://live.bilibili.com/1508259 Levius： https://live.bilibili.com/23155482 https://space.bilibili.com",
-        "content": "如果你觉得视频还不错的话希望能收到你的点赞投币和关注嘿嘿！谢谢啦！ 大东彦： https://space.bilibili.com/179877838 https://live.bilibili.com/5236391 KMD_： https://space.bilibili.com/9645651 https://live.bilibili.com/1508259 Levius： https://live.bilibili.com/23155482 https://space.bilibili.com",
-        "bvid": "BV1pYC3zaEmw",
+        "description": "如果你觉得视频还不错的话希望能收到你的点赞投币和关注嘿嘿！谢谢啦！",
+        "content": "如果你觉得视频还不错的话希望能收到你的点赞投币和关注嘿嘿！谢谢啦！",
+        "bvid": "BV15gC3z7ENk",
         "author": "anno大笨蛋",
-        "duration": "2:47",
-        "cover": "//i2.hdslb.com/bfs/archive/bb0d26bfcda29e7115775442ce3c321438cce510.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1pYC3zaEmw&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "duration": "3:13",
+        "cover": "//i1.hdslb.com/bfs/archive/99337d329e8ce01523205fd15643bc72acb71650.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV15gC3z7ENk&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "FNC vs BLG 上海大师赛"
       },
       {
@@ -542,19 +542,19 @@
         "hotTitle": "许飞哭真是因为心疼厉娜吗"
       },
       {
-        "title": "【2026IVL秋季赛】 Week10 Day3 成都GG vs FPX.ZQ",
-        "url": "https://www.bilibili.com/video/BV1V3C3z2EcA",
+        "title": "【2026IVL秋季赛】 Week10 Day2 TE vs ACT",
+        "url": "https://www.bilibili.com/video/BV1w7CAz6Emc",
         "desc": "",
         "rank": 27,
         "kind": "video",
         "platform": "bilibili",
         "description": "第五人格职业联赛，简称IVL（Identity V League）。是中国大陆地区最高级别的第五人格职业比赛，是每年中国大陆赛区通往第五人格深渊的呼唤COA（Call of the Abyss）全球赛的重要通道之一。同时，IVL还是国内首个非对称对抗竞技职业联赛。",
         "content": "第五人格职业联赛，简称IVL（Identity V League）。是中国大陆地区最高级别的第五人格职业比赛，是每年中国大陆赛区通往第五人格深渊的呼唤COA（Call of the Abyss）全球赛的重要通道之一。同时，IVL还是国内首个非对称对抗竞技职业联赛。",
-        "bvid": "BV1V3C3z2EcA",
+        "bvid": "BV1w7CAz6Emc",
         "author": "第五人格赛事",
-        "duration": "123:23",
-        "cover": "//i2.hdslb.com/bfs/archive/564cfeed8360be8002a11fbdc295ece722cb69fa.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1V3C3z2EcA&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "duration": "132:9",
+        "cover": "//i1.hdslb.com/bfs/archive/fa839a7879bdaf3618b44457d97432600e23db1e.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1w7CAz6Emc&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "GR vs Wolves IVL秋季赛"
       },
       {
@@ -1162,10 +1162,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796560869067,
-    "bilibili": 1796560878202,
-    "qbitai": 1796532093400,
-    "36kr": 1796532093804
+    "thepaper": 1796561769079,
+    "bilibili": 1796560750385,
+    "qbitai": 1796532990555,
+    "36kr": 1796532990974
   },
   "failures": {}
 }
