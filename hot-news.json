@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:11:48Z",
+  "updatedAt": "2026-12-06T03:26:33Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -206,19 +206,19 @@
         "hotTitle": "UP主采访笔记本电脑为何涨价"
       },
       {
-        "title": "【2026IVL秋季赛】 Week10 Day2 GR vs 北京WBG",
-        "url": "https://www.bilibili.com/video/BV1gukYzeEgS",
+        "title": "【2026IVL秋季赛】 Week10 Day2 TE vs ACT",
+        "url": "https://www.bilibili.com/video/BV1w7CAz6Emc",
         "desc": "",
         "rank": 6,
         "kind": "video",
         "platform": "bilibili",
         "description": "第五人格职业联赛，简称IVL（Identity V League）。是中国大陆地区最高级别的第五人格职业比赛，是每年中国大陆赛区通往第五人格深渊的呼唤COA（Call of the Abyss）全球赛的重要通道之一。同时，IVL还是国内首个非对称对抗竞技职业联赛。",
         "content": "第五人格职业联赛，简称IVL（Identity V League）。是中国大陆地区最高级别的第五人格职业比赛，是每年中国大陆赛区通往第五人格深渊的呼唤COA（Call of the Abyss）全球赛的重要通道之一。同时，IVL还是国内首个非对称对抗竞技职业联赛。",
-        "bvid": "BV1gukYzeEgS",
+        "bvid": "BV1w7CAz6Emc",
         "author": "第五人格赛事",
-        "duration": "115:17",
-        "cover": "//i1.hdslb.com/bfs/archive/92586e57cbedfce7a3c99230dd742d65b1bc1f23.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1gukYzeEgS&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "duration": "132:9",
+        "cover": "//i1.hdslb.com/bfs/archive/fa839a7879bdaf3618b44457d97432600e23db1e.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1w7CAz6Emc&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "GR vs Wolves IVL秋季赛"
       },
       {
@@ -446,19 +446,19 @@
         "hotTitle": "哈基米音乐会官方实录"
       },
       {
-        "title": "【浩东 Levius】smoggy上来就暴力五杀！五枪头拿下手枪局！BLG vs FNC",
-        "url": "https://www.bilibili.com/video/BV146CMzFETM",
+        "title": "【levius/kmd】难绷DRG10：2被FNC翻盘，BLG名宿在线看BLG VS EDG了！",
+        "url": "https://www.bilibili.com/video/BV1nbkYzDESp",
         "desc": "",
         "rank": 21,
         "kind": "video",
         "platform": "bilibili",
-        "description": "如果你觉得视频还不错的话希望能收到你的点赞投币和关注嘿嘿！谢谢啦！ Levius： https://live.bilibili.com/23155482 https://space.bilibili.com/199609455",
-        "content": "如果你觉得视频还不错的话希望能收到你的点赞投币和关注嘿嘿！谢谢啦！ Levius： https://live.bilibili.com/23155482 https://space.bilibili.com/199609455",
-        "bvid": "BV146CMzFETM",
-        "author": "anno大笨蛋",
-        "duration": "1:46",
-        "cover": "//i2.hdslb.com/bfs/archive/cce32eb1eb14716f304284197a8745cf3a49511e.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV146CMzFETM&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "2026 12 4 20 定期更新瓦碧（前队友/好兄弟）精彩有趣的对局和切片 求点点免费的赞 谢谢喵 Levius:https://space.bilibili.com/199609455 露露直播间：https://live.bilibili.com/23155482",
+        "content": "2026 12 4 20 定期更新瓦碧（前队友/好兄弟）精彩有趣的对局和切片 求点点免费的赞 谢谢喵 Levius:https://space.bilibili.com/199609455 露露直播间：https://live.bilibili.com/23155482",
+        "bvid": "BV1nbkYzDESp",
+        "author": "雪山上的香蕉树",
+        "duration": "1:40",
+        "cover": "//i1.hdslb.com/bfs/archive/b20db58e350df679800f9a5e6b0ad8e90475b1ee.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1nbkYzDESp&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "FNC vs BLG 上海大师赛"
       },
       {
@@ -1162,10 +1162,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796555469074,
-    "bilibili": 1796555477991,
-    "qbitai": 1796526708154,
-    "36kr": 1796526708538
+    "thepaper": 1796556368309,
+    "bilibili": 1796555345350,
+    "qbitai": 1796527592752,
+    "36kr": 1796527593214
   },
   "failures": {}
 }
