@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:41:35Z",
+  "updatedAt": "2026-12-07T06:56:34Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -222,19 +222,19 @@
         "hotTitle": "华语乐坛四大神级舞台REACTION"
       },
       {
-        "title": "【老e】2026 EGN年度游戏颁奖 弹幕完整版（特邀嘉宾陆夫人/鹿头）",
-        "url": "https://www.bilibili.com/video/BV1Pfk9zDEK5",
+        "title": "EGN2026年度游戏——B站最不草台班子，最欢乐的实力奖项【完整典藏版录制】",
+        "url": "https://www.bilibili.com/video/BV1hckQzQEnP",
         "desc": "",
         "rank": 7,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1Pfk9zDEK5",
-        "author": "喜怒哀乐魏子涵",
-        "duration": "58:11",
-        "cover": "//i2.hdslb.com/bfs/archive/5fba8c9feddd96de55f653a9214d93429f969958.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Pfk9zDEK5&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "EdmundDZhang 的直播回放 标题：20:00 EGN年度游戏评选 时间：2026年12月07日 直播地址：https://live.bilibili.com/5050 有兴趣可以去直播间，关注张哥，张e德哈",
+        "content": "EdmundDZhang 的直播回放 标题：20:00 EGN年度游戏评选 时间：2026年12月07日 直播地址：https://live.bilibili.com/5050 有兴趣可以去直播间，关注张哥，张e德哈",
+        "bvid": "BV1hckQzQEnP",
+        "author": "醉梦bug",
+        "duration": "59:0",
+        "cover": "//i2.hdslb.com/bfs/archive/633aa73cc5309a73f867e38272578ad23e2ee100.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1hckQzQEnP&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "老E年度游戏评选"
       },
       {
@@ -1162,10 +1162,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796654469951,
+    "thepaper": 1796655369289,
     "bilibili": 1796653687988,
-    "qbitai": 1796625695281,
-    "36kr": 1796625695695
+    "qbitai": 1796626594150,
+    "36kr": 1796626594480
   },
   "failures": {}
 }
