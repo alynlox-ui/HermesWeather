@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:11:40Z",
+  "updatedAt": "2026-12-07T02:26:22Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+        "url": "https://www.qbitai.com/2026/12/515849.html",
+        "desc": "20万用户验证、覆盖29省招录库",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/03476a75c0b14d1044cd7d937f7f6fb2.webp",
+        "date": "2026-12-07T18:21:18",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
         "url": "https://www.qbitai.com/2026/12/515845.html",
         "desc": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
@@ -615,7 +625,7 @@
         "date": "2026-12-07T17:22:45",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "评测，正在成为端侧AI的“最后一公里”",
@@ -625,7 +635,7 @@
         "date": "2026-12-07T16:03:39",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
@@ -635,7 +645,7 @@
         "date": "2026-12-07T15:47:59",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "就在周三！MEET2027就要来了！",
@@ -645,7 +655,7 @@
         "date": "2026-12-07T15:26:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
@@ -655,7 +665,7 @@
         "date": "2026-12-07T15:21:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
@@ -665,7 +675,7 @@
         "date": "2026-12-07T14:21:22",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
@@ -675,7 +685,7 @@
         "date": "2026-12-07T12:55:49",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
@@ -685,7 +695,7 @@
         "date": "2026-12-07T11:48:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
@@ -695,7 +705,7 @@
         "date": "2026-12-07T11:47:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
@@ -705,7 +715,7 @@
         "date": "2026-12-07T11:25:08",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
@@ -715,7 +725,7 @@
         "date": "2026-12-06T12:13:24",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
@@ -725,7 +735,7 @@
         "date": "2026-12-06T12:01:42",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
@@ -735,7 +745,7 @@
         "date": "2026-12-06T00:56:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
@@ -745,7 +755,7 @@
         "date": "2026-12-05T17:22:59",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
@@ -755,7 +765,7 @@
         "date": "2026-12-05T17:19:34",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
@@ -765,7 +775,7 @@
         "date": "2026-12-05T17:13:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
@@ -775,7 +785,7 @@
         "date": "2026-12-05T17:05:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
@@ -785,7 +795,7 @@
         "date": "2026-12-05T15:43:14",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "最新研究：失眠怕不是缺维D了",
@@ -795,7 +805,7 @@
         "date": "2026-12-05T13:18:55",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "Claude之父：黄仁勋是个贪婪的人",
@@ -805,7 +815,7 @@
         "date": "2026-12-05T13:16:43",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
@@ -815,7 +825,7 @@
         "date": "2026-12-05T13:13:53",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
@@ -825,7 +835,7 @@
         "date": "2026-12-05T10:55:22",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
@@ -835,7 +845,7 @@
         "date": "2026-12-05T10:22:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向",
@@ -845,7 +855,7 @@
         "date": "2026-12-04T18:29:44",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
@@ -855,7 +865,7 @@
         "date": "2026-12-04T16:56:51",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "坏了，现在连OpenAI也融不到钱了。。。",
@@ -865,7 +875,7 @@
         "date": "2026-12-04T15:51:25",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
@@ -875,7 +885,7 @@
         "date": "2026-12-04T14:37:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
@@ -885,7 +895,7 @@
         "date": "2026-12-04T14:30:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
@@ -893,16 +903,6 @@
         "desc": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/66d967a269b733514b3f4ee4f89627ff.jpeg",
         "date": "2026-12-04T14:29:50",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
-        "url": "https://www.qbitai.com/2026/12/514935.html",
-        "desc": "2026企业家博鳌论坛系列活动在海南博鳌举行",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/4f7135293f2cdbf1aebd1f75e0b11d1e.jpeg",
-        "date": "2026-12-04T14:24:02",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -960,6 +960,26 @@
         "rank": 5
       },
       {
+        "title": "*ST正平：实际控制人之一金生光被留置",
+        "url": "https://m.36kr.com/newsflashes/4102010420462857",
+        "desc": "36氪获悉，*ST正平公告，公司收到实际控制人家属通知，其收到西宁市监察委员会的《立案通知书》和《留置通知书》，实际控制人之一金生光被实施留置措施。截至公告披露日，公司控制权未发生变化，金生光不在公司担任职务，不参与日常经营管理，公司及子公司生产经营正常，该事项不会对公司生产经营产生重大影响。",
+        "cover": "",
+        "date": 1796638846952,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
+        "title": "青岛港：拟参与竞买董家口矿石码头70%股权",
+        "url": "https://m.36kr.com/newsflashes/4102000541418503",
+        "desc": "36氪获悉，青岛港国际股份有限公司公告称，公司拟参与北京产权交易所公开挂牌竞价，购买青岛港董家口矿石码头有限公司70%股权，转让底价为19.18亿元，资金来源为自有资金。公司作为标的公司原股东享有优先购买权，若成功中标，标的公司将成为公司全资附属公司。此外，公司拟与山东省港口集团、中远海运集团等订立2027年度产品及服务、金融服务等持续关连交易协议，间接控股股东山东省港口集团拟延期履行避免同业竞争承诺。上述事项将提交2026年第一次临时股东大会审议。",
+        "cover": "",
+        "date": 1796638722000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 7
+      },
+      {
         "title": "杰普特：与北美AI数据通信客户签订5亿美金战略框架协议",
         "url": "https://m.36kr.com/newsflashes/4101991421412613",
         "desc": "36氪获悉，杰普特公告，公司与北美AI数据通信领域某客户签订《战略合作协议》。2027年度，客户预计向公司采购高密度光纤连接器相关产品，总需求预测目标金额为5亿美金。该协议为意向性约定，无强制约束力，最终供货、结算及交付计划以客户正式订单为准。",
@@ -967,7 +987,7 @@
         "date": 1796638159000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 8
       },
       {
         "title": "ST人福：控股股东拟增持0.85%-1.69%公司股份",
@@ -977,7 +997,7 @@
         "date": 1796637957000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 9
       },
       {
         "title": "22万科MTN005将自2026年12月8日开市起停牌",
@@ -987,7 +1007,7 @@
         "date": 1796637931863,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 10
       },
       {
         "title": "华立股份：公司不具备量子芯片、光量子整机或底层量子算法的设计及自主研发能力",
@@ -997,7 +1017,7 @@
         "date": 1796637724000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 11
       },
       {
         "title": "英伟达美股盘前跌超3%",
@@ -1007,7 +1027,7 @@
         "date": 1796637594755,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 12
       },
       {
         "title": "财政部有关负责人：根据金融市场发展情况稳妥扩大全国社会保障基金投资范围，进一步提高投资灵活度",
@@ -1017,7 +1037,7 @@
         "date": 1796637521778,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 13
       },
       {
         "title": "欧盟委员会通过新版《欧盟并购指南》，将支持企业扩大规模与创新纳入审查框架",
@@ -1027,7 +1047,7 @@
         "date": 1796637470116,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 14
       },
       {
         "title": "两部门：应当建立健全对全国社会保障基金投资运营的长周期考核机制",
@@ -1037,7 +1057,7 @@
         "date": 1796636833373,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "两部门：社保基金单个委托投资合同中，股票类产品管理费年费不得高于委托资产净值的0.8%",
@@ -1047,7 +1067,7 @@
         "date": 1796636796724,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "两部门：社保基金直接股权投资、非上市公司优先股合计不得高于20%",
@@ -1057,7 +1077,7 @@
         "date": 1796636777185,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "“九天创智”完成近亿元A轮融资，加速万平米级室外具身智能规模化落地",
@@ -1067,7 +1087,7 @@
         "date": 1796636706201,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "振江股份：控股子公司上海底特已提交北交所上市辅导备案材料",
@@ -1077,7 +1097,7 @@
         "date": 1796636697000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 19
       },
       {
         "title": "两部门：社保基金投资股票、股票型证券投资基金等合计不得高于40%",
@@ -1087,7 +1107,7 @@
         "date": 1796636536882,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 20
       },
       {
         "title": "银邦股份：拟7604.68万元转让银邦光伏100%股权及债权",
@@ -1097,7 +1117,7 @@
         "date": 1796636426000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 21
       },
       {
         "title": "财政部等两部门发布全国社会保障基金境内投资管理办法",
@@ -1107,7 +1127,7 @@
         "date": 1796636246356,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 22
       },
       {
         "title": "华鲁恒升：2026年前三季度净利同比增超30%",
@@ -1117,7 +1137,7 @@
         "date": 1796636206000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 23
       },
       {
         "title": "龙芯中科：公司目标是龙芯6600系列CPU通过二进制翻译流畅运行X86/Windows及其应用",
@@ -1127,7 +1147,7 @@
         "date": 1796636008000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
+        "rank": 24
       },
       {
         "title": "韩国ETF市场半年蒸发近100万亿韩元，KOSPI较6月高点跌超40%",
@@ -1137,35 +1157,15 @@
         "date": 1796635830000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "Meta将在英国推出防网络诱骗措施 关闭青少年账号社交关系扩展推荐",
-        "url": "https://m.36kr.com/newsflashes/4101947474576390",
-        "desc": "英国通信管理局（Ofcom）表示，Meta已承诺在英国推出一系列防范网络诱骗（Grooming）的安全措施。其中，Meta将对英国13至17岁青少年用户隐藏社交关系列表，首批措施计划于12月中旬推出；同时，Facebook和Instagram将关闭面向该年龄段用户的社交关系扩展推荐功能，预计于2027年2月中旬前完成。Ofcom称，相关措施旨在降低青少年遭受陌生人网络诱骗的风险。（财联社）",
-        "cover": "",
-        "date": 1796635544000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 24
-      },
-      {
-        "title": "摩根士丹利看好特斯拉与SpaceX战略整合，给予SpaceX 300美元目标价",
-        "url": "https://m.36kr.com/newsflashes/4101941727314949",
-        "desc": "12月7日消息，摩根士丹利最新研究认为，投资者正开始评估特斯拉与SpaceX走向更紧密战略整合的可能性，并维持对SpaceX的“增持”评级，目标价为300美元。报告认为，两家公司的业务交集在于通过机器人和物理AI，将能源转化为智能，相关布局涉及能源、太空、通信基础设施及大规模机器人制造能力。摩根士丹利还将SpaceX 2027年和2028年每股收益预测分别上调80%和60%。（界面）",
-        "cover": "",
-        "date": 1796635311000,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 25
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796638269327,
-    "bilibili": 1796638271220,
-    "qbitai": 1796609500512,
-    "36kr": 1796609500856
+    "thepaper": 1796639169291,
+    "bilibili": 1796638062301,
+    "qbitai": 1796610381755,
+    "36kr": 1796610382151
   },
   "failures": {}
 }
