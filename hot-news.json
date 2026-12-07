@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:41:34Z",
+  "updatedAt": "2026-12-07T05:56:35Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -1162,10 +1162,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796650869527,
+    "thepaper": 1796651769440,
     "bilibili": 1796650079364,
-    "qbitai": 1796622094638,
-    "36kr": 1796622094943
+    "qbitai": 1796622995109,
+    "36kr": 1796622995469
   },
   "failures": {}
 }
