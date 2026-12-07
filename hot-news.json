@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:41:37Z",
+  "updatedAt": "2026-12-06T22:56:42Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -126,10 +126,42 @@
     ],
     "bilibili": [
       {
+        "title": "450万行代码，终结了菲奖得主思考终生的难题",
+        "url": "https://www.bilibili.com/video/BV1YRkDzdEzM",
+        "desc": "",
+        "rank": 1,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1YRkDzdEzM",
+        "author": "分析学爱好者",
+        "duration": "4:26",
+        "cover": "//i0.hdslb.com/bfs/archive/e9550c0d977214b63fdde6309e877dd88cc109c7.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1YRkDzdEzM&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "450万行匿名代码证明了什么难题"
+      },
+      {
+        "title": "《异环》角色实机战斗丨妮夏",
+        "url": "https://www.bilibili.com/video/BV15r1kz5Eod",
+        "desc": "",
+        "rank": 2,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795 「我已经能控制好我的异能，不会再伤害到身边的人了……如果你不相信，要摸摸看吗？」",
+        "content": "超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795 「我已经能控制好我的异能，不会再伤害到身边的人了……如果你不相信，要摸摸看吗？」",
+        "bvid": "BV15r1kz5Eod",
+        "author": "异环",
+        "duration": "6:7",
+        "cover": "//i1.hdslb.com/bfs/archive/ba25878d698a98e0e6b6185a40e6be148ef70c1c.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV15r1kz5Eod&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "异环妮夏实机PV"
+      },
+      {
         "title": "7日开幕第1场“空军八一飞行表演队”珠海航展精彩亮点报道。飞行表演，中国第十六届国际航展珠海博览会。2026年12月7日。",
         "url": "https://www.bilibili.com/video/BV13LkUz1Ew5",
         "desc": "",
-        "rank": 1,
+        "rank": 3,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
@@ -140,38 +172,6 @@
         "cover": "//i2.hdslb.com/bfs/archive/52f8a601d67c656829e19f0faf22a61878c72142.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV13LkUz1Ew5&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "第16届珠海航展飞行表演"
-      },
-      {
-        "title": "【8K实拍】全网首发！歼35A起飞全要素纪实！",
-        "url": "https://www.bilibili.com/video/BV1kmCKz2EPi",
-        "desc": "",
-        "rank": 2,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "摄影师：张博添 高新宇 吴紫磨 彭弈策",
-        "content": "摄影师：张博添 高新宇 吴紫磨 彭弈策",
-        "bvid": "BV1kmCKz2EPi",
-        "author": "摸鱼的白鼠同学",
-        "duration": "2:57",
-        "cover": "//i2.hdslb.com/bfs/archive/7bb066f95371d5d0e9cccf3987f0271a0a4d2e0e.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1kmCKz2EPi&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "歼35A起飞全要素纪实"
-      },
-      {
-        "title": "本以为证明黎曼猜想是瘫坐眩晕的终章，结果是序幕",
-        "url": "https://www.bilibili.com/video/BV1fPCVzFEvy",
-        "desc": "",
-        "rank": 3,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1fPCVzFEvy",
-        "author": "分析学爱好者",
-        "duration": "5:14",
-        "cover": "//i1.hdslb.com/bfs/archive/43e79b9f92b7d2eefe8a95eefccc1a99e082a760.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1fPCVzFEvy&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "AI研究数学的上限究竟在哪"
       },
       {
         "title": "如何看待黑人“孩子”虐杀踩死华人厨师？",
@@ -190,20 +190,20 @@
         "hotTitle": "华人厨师纽约遇害事件梳理"
       },
       {
-        "title": "《无限速》首曝PV&实机演示 | 飞驰！极光坠落之前",
-        "url": "https://www.bilibili.com/video/BV1eh1oz7ETt",
+        "title": "【8K实拍】全网首发！歼35A起飞全要素纪实！",
+        "url": "https://www.bilibili.com/video/BV1kmCKz2EPi",
         "desc": "",
         "rank": 5,
         "kind": "video",
         "platform": "bilibili",
-        "description": "《无限速》是一款由虹吸工作室研发的引擎少女竞速冒险RPG 现已开启预约>>https://www.biligame.com/detail/?id=122025 作为「无限速」车队的领队，你将率领引擎少女们出战 GTM，在赛道上争夺荣耀，也驶入侵蚀区狩猎机骸，重走「大远征」之路。 *游戏仍处于开发阶段，所展示内容不代表最终品质",
-        "content": "《无限速》是一款由虹吸工作室研发的引擎少女竞速冒险RPG 现已开启预约>>https://www.biligame.com/detail/?id=122025 作为「无限速」车队的领队，你将率领引擎少女们出战 GTM，在赛道上争夺荣耀，也驶入侵蚀区狩猎机骸，重走「大远征」之路。 *游戏仍处于开发阶段，所展示内容不代表最终品质",
-        "bvid": "BV1eh1oz7ETt",
-        "author": "无限速官方",
-        "duration": "21:44",
-        "cover": "//i0.hdslb.com/bfs/archive/74c8fe39c72e4e79426e2e2c33127c6f9b07c5eb.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1eh1oz7ETt&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "无限速首曝PV"
+        "description": "摄影师：张博添 高新宇 吴紫磨 彭弈策",
+        "content": "摄影师：张博添 高新宇 吴紫磨 彭弈策",
+        "bvid": "BV1kmCKz2EPi",
+        "author": "摸鱼的白鼠同学",
+        "duration": "2:57",
+        "cover": "//i2.hdslb.com/bfs/archive/7bb066f95371d5d0e9cccf3987f0271a0a4d2e0e.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1kmCKz2EPi&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "歼35A起飞全要素纪实"
       },
       {
         "title": "甲亢哥学了三个月中文，再次开启中国行，刚到中国就遇到抽象粉丝",
@@ -222,58 +222,42 @@
         "hotTitle": "甲亢哥中国行"
       },
       {
-        "title": "《异环》角色实机战斗丨妮夏",
-        "url": "https://www.bilibili.com/video/BV15r1kz5Eod",
+        "title": "《无限速》首曝PV&实机演示 | 飞驰！极光坠落之前",
+        "url": "https://www.bilibili.com/video/BV1eh1oz7ETt",
         "desc": "",
         "rank": 7,
         "kind": "video",
         "platform": "bilibili",
-        "description": "超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795 「我已经能控制好我的异能，不会再伤害到身边的人了……如果你不相信，要摸摸看吗？」",
-        "content": "超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795 「我已经能控制好我的异能，不会再伤害到身边的人了……如果你不相信，要摸摸看吗？」",
-        "bvid": "BV15r1kz5Eod",
-        "author": "异环",
-        "duration": "6:7",
-        "cover": "//i1.hdslb.com/bfs/archive/ba25878d698a98e0e6b6185a40e6be148ef70c1c.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV15r1kz5Eod&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "异环妮夏实机PV"
+        "description": "《无限速》是一款由虹吸工作室研发的引擎少女竞速冒险RPG 现已开启预约>>https://www.biligame.com/detail/?id=122025 作为「无限速」车队的领队，你将率领引擎少女们出战 GTM，在赛道上争夺荣耀，也驶入侵蚀区狩猎机骸，重走「大远征」之路。 *游戏仍处于开发阶段，所展示内容不代表最终品质",
+        "content": "《无限速》是一款由虹吸工作室研发的引擎少女竞速冒险RPG 现已开启预约>>https://www.biligame.com/detail/?id=122025 作为「无限速」车队的领队，你将率领引擎少女们出战 GTM，在赛道上争夺荣耀，也驶入侵蚀区狩猎机骸，重走「大远征」之路。 *游戏仍处于开发阶段，所展示内容不代表最终品质",
+        "bvid": "BV1eh1oz7ETt",
+        "author": "无限速官方",
+        "duration": "21:44",
+        "cover": "//i0.hdslb.com/bfs/archive/74c8fe39c72e4e79426e2e2c33127c6f9b07c5eb.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1eh1oz7ETt&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "无限速首曝PV"
       },
       {
-        "title": "GPT拉跨、财务暴雷，OpenAI到了最危险的时刻？",
-        "url": "https://www.bilibili.com/video/BV1UBCMzhEnF",
+        "title": "华人厨师遭少年围殴致死，特朗普：纽约当局若求助，我们就会立即行动，让纽约摆脱犯罪。",
+        "url": "https://www.bilibili.com/video/BV1NtkUzqEXr",
         "desc": "",
         "rank": 8,
         "kind": "video",
         "platform": "bilibili",
-        "description": "GPT 6.2差评一片，营收增长不及预期、融资困难 你得支楞起来啊OpenAI",
-        "content": "GPT 6.2差评一片，营收增长不及预期、融资困难 你得支楞起来啊OpenAI",
-        "bvid": "BV1UBCMzhEnF",
-        "author": "柏拉图梦见电子羊",
-        "duration": "2:30",
-        "cover": "//i0.hdslb.com/bfs/archive/f439959f3f8f09f54c368fc66ccc4a25a25ed34e.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1UBCMzhEnF&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "OpenAI的危机时刻来了吗"
-      },
-      {
-        "title": "第十六届中国航展亮点抢先看",
-        "url": "https://www.bilibili.com/video/BV1FYJe67Eij",
-        "desc": "",
-        "rank": 9,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "今年，第十六届中国国际航空航天博览会将于12月7日至13日在广东珠海举办。本届航展不管是展会规模、参展体系还是新装备成果，都将创下历史新高。",
-        "content": "今年，第十六届中国国际航空航天博览会将于12月7日至13日在广东珠海举办。本届航展不管是展会规模、参展体系还是新装备成果，都将创下历史新高。",
-        "bvid": "BV1FYJe67Eij",
-        "author": "央视网快看",
-        "duration": "22:7",
-        "cover": "//i0.hdslb.com/bfs/archive/e1ea18b46c1e364652129a8f58a1510b402ee467.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1FYJe67Eij&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "中国航展精彩亮点抢先看"
+        "description": "",
+        "content": "",
+        "bvid": "BV1NtkUzqEXr",
+        "author": "贵州2频道百姓关注",
+        "duration": "1:11",
+        "cover": "//i1.hdslb.com/bfs/archive/a7f51379174b608179ac11540e14525479ca3f60.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1NtkUzqEXr&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "特朗普回应华人厨师被殴身亡"
       },
       {
         "title": "走错片场了哥们儿！卡鲁索面对大好空篮绝平机会...愣是送出一记大脚解围⚽️",
         "url": "https://www.bilibili.com/video/BV1XGkUz2EBN",
         "desc": "",
-        "rank": 10,
+        "rank": 9,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
@@ -286,52 +270,68 @@
         "hotTitle": "雷霆队卡鲁索失误空篮不进"
       },
       {
-        "title": "亮个相吧！全球首款弹链供弹的霰弹机枪",
-        "url": "https://www.bilibili.com/video/BV1GmCTziEkE",
+        "title": "锐评尖叫之夜：忘词文盲，p图摔倒，假唱垫音，红毯比丑，惨叫之夜全是笑料！",
+        "url": "https://www.bilibili.com/video/BV1WQCgz8EKW",
+        "desc": "",
+        "rank": 10,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1WQCgz8EKW",
+        "author": "啄残鹦鹉粒",
+        "duration": "10:25",
+        "cover": "//i1.hdslb.com/bfs/archive/d0041e799cc36869f66955652f543fc1ef42bd46.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1WQCgz8EKW&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "锐评尖叫之夜抓马现场"
+      },
+      {
+        "title": "我去了趟琉球，怎么到处都是汉字啊？？",
+        "url": "https://www.bilibili.com/video/BV1ezkhzKECA",
         "desc": "",
         "rank": 11,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1GmCTziEkE",
-        "author": "央视新闻",
-        "duration": "0:27",
-        "cover": "//i2.hdslb.com/bfs/archive/2dcc1832100e0c17e93343a0d0bca7172baf6f48.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1GmCTziEkE&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "全球首款弹链供弹机枪亮相"
+        "description": "琉球篇剪完了。汉字文化圈本算小众，琉球就更冷门了，我对这期视频数据不抱很大希望。但一年半前既然夸下海口要做这个完全没有自媒体涉猎的系列——于是再困难(哪怕几乎接不到商单），也竭尽所能把视频拍好。回顾这段漫长的旅途，从越南到韩国，从日本到琉球，我足矣讲对得起观众，亦无愧于良心。诸君可以奖励我两个不要钱的硬币吗？ 今年好累啊，真是做了好多内容呀！鉴赏了《种树郭橐驼传》《病梅馆记》朝鲜汉诗、日本汉诗、琉球汉诗，也原创了《冲天歌》《过广岛咏怀》《没有记忆的海屿》等拙作。或许都不赖吧？ 上个月我27岁了，我已经比王",
+        "content": "琉球篇剪完了。汉字文化圈本算小众，琉球就更冷门了，我对这期视频数据不抱很大希望。但一年半前既然夸下海口要做这个完全没有自媒体涉猎的系列——于是再困难(哪怕几乎接不到商单），也竭尽所能把视频拍好。回顾这段漫长的旅途，从越南到韩国，从日本到琉球，我足矣讲对得起观众，亦无愧于良心。诸君可以奖励我两个不要钱的硬币吗？ 今年好累啊，真是做了好多内容呀！鉴赏了《种树郭橐驼传》《病梅馆记》朝鲜汉诗、日本汉诗、琉球汉诗，也原创了《冲天歌》《过广岛咏怀》《没有记忆的海屿》等拙作。或许都不赖吧？ 上个月我27岁了，我已经比王",
+        "bvid": "BV1ezkhzKECA",
+        "author": "有山先生",
+        "duration": "31:52",
+        "cover": "//i2.hdslb.com/bfs/archive/9f097084a5af3086616599ca4d3f17a237b4c06d.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ezkhzKECA&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "琉球为什么到处都是汉字"
       },
       {
-        "title": "根本没有这样的考古...",
-        "url": "https://www.bilibili.com/video/BV1iRknz5EHr",
+        "title": "一定是特别的缘分，好好的缘分 永远会记得我们战无不胜的这几年",
+        "url": "https://www.bilibili.com/video/BV124C3ziEby",
         "desc": "",
         "rank": 12,
         "kind": "video",
         "platform": "bilibili",
-        "description": "什么时候能挖到人类啊...",
-        "content": "什么时候能挖到人类啊...",
-        "bvid": "BV1iRknz5EHr",
-        "author": "人类观察所",
-        "duration": "1:48",
-        "cover": "//i2.hdslb.com/bfs/archive/a81a0e46f25cf4a88c0716b790ea87c7be1bf071.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1iRknz5EHr&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "假如热梗都变成出土文物"
+        "description": "",
+        "content": "",
+        "bvid": "BV124C3ziEby",
+        "author": "AG超玩会官方账号",
+        "duration": "4:0",
+        "cover": "//i2.hdslb.com/bfs/archive/6068f19b69f669734d1a61e3c91aa7671ebefef6.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV124C3ziEby&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "AG一起好好走过的那些年"
       },
       {
-        "title": "【F1阿布扎比战报】正赛 | 迈凯伦一停极妙，维斯塔潘绝地反击夺冠，诺里斯赛后被罚5秒，红牛1分逆转！",
-        "url": "https://www.bilibili.com/video/BV1dDCVzoEzf",
+        "title": "⚡ 数 学 王 子 ⚡",
+        "url": "https://www.bilibili.com/video/BV1HCCPzrEpo",
         "desc": "",
         "rank": 13,
         "kind": "video",
         "platform": "bilibili",
-        "description": "【F1阿布扎比战报】正赛 | 迈凯伦一停极妙，维斯塔潘绝地反击夺冠，诺里斯赛后被罚5秒，红牛1分逆转！",
-        "content": "【F1阿布扎比战报】正赛 | 迈凯伦一停极妙，维斯塔潘绝地反击夺冠，诺里斯赛后被罚5秒，红牛1分逆转！",
-        "bvid": "BV1dDCVzoEzf",
-        "author": "F1赛事资讯",
-        "duration": "19:47",
-        "cover": "//i2.hdslb.com/bfs/archive/226e5e913548475cad1bcbe35d4ce445ca4a2ebe.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1dDCVzoEzf&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "F1阿布扎比战报"
+        "description": "",
+        "content": "",
+        "bvid": "BV1HCCPzrEpo",
+        "author": "黄花大长虫",
+        "duration": "1:54",
+        "cover": "//i2.hdslb.com/bfs/archive/8237bcc602441fa4fcece80515032d894dd0bbbd.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1HCCPzrEpo&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "巴啦啦小魔仙数学王子"
       },
       {
         "title": "笔记本电脑为何涨价？我找了四位不同身份的人聊了聊，看看他们怎么说【笔吧采访5】",
@@ -350,10 +350,26 @@
         "hotTitle": "UP主采访笔记本电脑为何涨价"
       },
       {
+        "title": "亮个相吧！全球首款弹链供弹的霰弹机枪",
+        "url": "https://www.bilibili.com/video/BV1GmCTziEkE",
+        "desc": "",
+        "rank": 15,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1GmCTziEkE",
+        "author": "央视新闻",
+        "duration": "0:27",
+        "cover": "//i2.hdslb.com/bfs/archive/2dcc1832100e0c17e93343a0d0bca7172baf6f48.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1GmCTziEkE&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "全球首款弹链供弹机枪亮相"
+      },
+      {
         "title": "“南天门计划”上新！“寒光”乙型战机登场",
         "url": "https://www.bilibili.com/video/BV1DmCNzoEh6",
         "desc": "",
-        "rank": 15,
+        "rank": 16,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
@@ -366,10 +382,106 @@
         "hotTitle": "南天门计划科幻战机亮相航展"
       },
       {
+        "title": "对话爱情公寓导演：UP主用AI拍关谷悠悠婚礼 韦正认出了当年的每一个细节丨娱乐深一度",
+        "url": "https://www.bilibili.com/video/BV144CwzyEJC",
+        "desc": "",
+        "rank": 17,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "AI时代，人人都是导演？和韦正导演一起探寻影视创作的新可能",
+        "content": "AI时代，人人都是导演？和韦正导演一起探寻影视创作的新可能",
+        "bvid": "BV144CwzyEJC",
+        "author": "方山厨子Rex",
+        "duration": "101:28",
+        "cover": "//i2.hdslb.com/bfs/archive/c6ff32a2060aae4831c5733e7155728b6aff4ded.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV144CwzyEJC&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "AI关谷悠悠婚礼创作者对话韦正"
+      },
+      {
+        "title": "“多美的童话” ：维斯塔潘与GP最后的TR📻",
+        "url": "https://www.bilibili.com/video/BV1JPCVzFEez",
+        "desc": "",
+        "rank": 18,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1JPCVzFEez",
+        "author": "F1世界锦标赛",
+        "duration": "0:36",
+        "cover": "//i2.hdslb.com/bfs/archive/b8e7bb823e573d2395cd2194dc223e47cfb9b879.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1JPCVzFEez&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "维斯塔潘与工程师最后的车队通话"
+      },
+      {
+        "title": "GPT拉跨、财务暴雷，OpenAI到了最危险的时刻？",
+        "url": "https://www.bilibili.com/video/BV1UBCMzhEnF",
+        "desc": "",
+        "rank": 19,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "GPT 6.2差评一片，营收增长不及预期、融资困难 你得支楞起来啊OpenAI",
+        "content": "GPT 6.2差评一片，营收增长不及预期、融资困难 你得支楞起来啊OpenAI",
+        "bvid": "BV1UBCMzhEnF",
+        "author": "柏拉图梦见电子羊",
+        "duration": "2:30",
+        "cover": "//i0.hdslb.com/bfs/archive/f439959f3f8f09f54c368fc66ccc4a25a25ed34e.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1UBCMzhEnF&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "OpenAI的危机时刻来了吗"
+      },
+      {
+        "title": "本以为证明黎曼猜想是瘫坐眩晕的终章，结果是序幕",
+        "url": "https://www.bilibili.com/video/BV1fPCVzFEvy",
+        "desc": "",
+        "rank": 20,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1fPCVzFEvy",
+        "author": "分析学爱好者",
+        "duration": "5:14",
+        "cover": "//i1.hdslb.com/bfs/archive/43e79b9f92b7d2eefe8a95eefccc1a99e082a760.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1fPCVzFEvy&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "AI研究数学的上限究竟在哪"
+      },
+      {
+        "title": "【F1阿布扎比战报】正赛 | 迈凯伦一停极妙，维斯塔潘绝地反击夺冠，诺里斯赛后被罚5秒，红牛1分逆转！",
+        "url": "https://www.bilibili.com/video/BV1dDCVzoEzf",
+        "desc": "",
+        "rank": 21,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "【F1阿布扎比战报】正赛 | 迈凯伦一停极妙，维斯塔潘绝地反击夺冠，诺里斯赛后被罚5秒，红牛1分逆转！",
+        "content": "【F1阿布扎比战报】正赛 | 迈凯伦一停极妙，维斯塔潘绝地反击夺冠，诺里斯赛后被罚5秒，红牛1分逆转！",
+        "bvid": "BV1dDCVzoEzf",
+        "author": "F1赛事资讯",
+        "duration": "19:47",
+        "cover": "//i2.hdslb.com/bfs/archive/226e5e913548475cad1bcbe35d4ce445ca4a2ebe.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1dDCVzoEzf&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "F1阿布扎比战报"
+      },
+      {
+        "title": "根本没有这样的考古...",
+        "url": "https://www.bilibili.com/video/BV1iRknz5EHr",
+        "desc": "",
+        "rank": 22,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "什么时候能挖到人类啊...",
+        "content": "什么时候能挖到人类啊...",
+        "bvid": "BV1iRknz5EHr",
+        "author": "人类观察所",
+        "duration": "1:48",
+        "cover": "//i2.hdslb.com/bfs/archive/a81a0e46f25cf4a88c0716b790ea87c7be1bf071.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1iRknz5EHr&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "假如热梗都变成出土文物"
+      },
+      {
         "title": "牧神记第113集，秦牧无忧剑救父秦汉珍！传授霸体行功图,班公措又要被打了",
         "url": "https://www.bilibili.com/video/BV1chCTz7EGN",
         "desc": "",
-        "rank": 16,
+        "rank": 23,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
@@ -382,58 +494,10 @@
         "hotTitle": "秦牧班公措互坑"
       },
       {
-        "title": "特效首曝！司空震源·梦皮肤技能特效研讨",
-        "url": "https://www.bilibili.com/video/BV1a9kUzUE2B",
-        "desc": "",
-        "rank": 17,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "源·梦皮肤【司空震-镇邪】现已来到局内技能特效研讨环节！大家可以围绕当前特效效果点赞或发表想法与建议，为技能特效下一步的优化打磨建言献策~ 后续更多研发沟通请关注：【游戏内】-【活动】-【新源梦特效】 以下为现阶段技能特效设计思路： 特效围绕“怪谈事务所老板”的设定，提取铜钱剑、符箓、罗盘等驱邪元素，以青色符火与金色雷光为主调，呈现他披夜而行、斩断恐惧源头的凌厉气势。 普通攻击： 掌心青色符火凝成焰弹，拖着光芒射向敌人；近身时挥掌拍出，金色符文应声炸开。 被动技能·天雷引： 释放技能后强化",
-        "content": "源·梦皮肤【司空震-镇邪】现已来到局内技能特效研讨环节！大家可以围绕当前特效效果点赞或发表想法与建议，为技能特效下一步的优化打磨建言献策~ 后续更多研发沟通请关注：【游戏内】-【活动】-【新源梦特效】 以下为现阶段技能特效设计思路： 特效围绕“怪谈事务所老板”的设定，提取铜钱剑、符箓、罗盘等驱邪元素，以青色符火与金色雷光为主调，呈现他披夜而行、斩断恐惧源头的凌厉气势。 普通攻击： 掌心青色符火凝成焰弹，拖着光芒射向敌人；近身时挥掌拍出，金色符文应声炸开。 被动技能·天雷引： 释放技能后强化",
-        "bvid": "BV1a9kUzUE2B",
-        "author": "王者荣耀",
-        "duration": "1:28",
-        "cover": "//i1.hdslb.com/bfs/archive/3c26c5acdcb4593a006ce3ab8697a1d33957eb29.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1a9kUzUE2B&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "司空震铜钱剑源梦皮肤"
-      },
-      {
-        "title": "暴雪升级：北方将大范围降雪和严寒，南方高温向华南福建转移",
-        "url": "https://www.bilibili.com/video/BV1tkCgziE7S",
-        "desc": "",
-        "rank": 18,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "北京南郊观象台降雪量已达10毫米，达到了暴雪标准，市区大部达到大雪标准，并出现明显积雪。一般来说，北京城区12月非常干燥，下小雪容易下大雪很难下暴雪极难。上一次北京12月大雪是2023年。而这次降雪已经超过了2023年12月，是南郊观象台成为北京代表站以来的12月最大降雪。和北京降雪同时，天津也下了冰粒，陕西北部、山西中北部、内蒙古南部和河北北部也下了大雪，山西大同已经达到暴雪量级，辽宁中南部也下了雨夹雪、雪、冻雨等各种东西，中央气象台和北京气象台都升级了暴雪预警。 这场雪之所以这么大，主要原因是暖湿气流",
-        "content": "北京南郊观象台降雪量已达10毫米，达到了暴雪标准，市区大部达到大雪标准，并出现明显积雪。一般来说，北京城区12月非常干燥，下小雪容易下大雪很难下暴雪极难。上一次北京12月大雪是2023年。而这次降雪已经超过了2023年12月，是南郊观象台成为北京代表站以来的12月最大降雪。和北京降雪同时，天津也下了冰粒，陕西北部、山西中北部、内蒙古南部和河北北部也下了大雪，山西大同已经达到暴雪量级，辽宁中南部也下了雨夹雪、雪、冻雨等各种东西，中央气象台和北京气象台都升级了暴雪预警。 这场雪之所以这么大，主要原因是暖湿气流",
-        "bvid": "BV1tkCgziE7S",
-        "author": "中气爱",
-        "duration": "3:31",
-        "cover": "//i0.hdslb.com/bfs/archive/278f51ea1eaea23f17c458c2a19ca3b2659c1b87.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1tkCgziE7S&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "北京升级暴雪黄色预警"
-      },
-      {
-        "title": "⚡ 数 学 王 子 ⚡",
-        "url": "https://www.bilibili.com/video/BV1HCCPzrEpo",
-        "desc": "",
-        "rank": 19,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1HCCPzrEpo",
-        "author": "黄花大长虫",
-        "duration": "1:54",
-        "cover": "//i2.hdslb.com/bfs/archive/8237bcc602441fa4fcece80515032d894dd0bbbd.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1HCCPzrEpo&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "巴啦啦小魔仙数学王子"
-      },
-      {
         "title": "KRL爆料：京介将被下放！| OD已确认",
         "url": "https://www.bilibili.com/video/BV1JwCVzhE1t",
         "desc": "",
-        "rank": 20,
+        "rank": 24,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
@@ -449,7 +513,7 @@
         "title": "450万行Lean代码！代数几何迎来历史性突破！",
         "url": "https://www.bilibili.com/video/BV1bwkSzVEon",
         "desc": "",
-        "rank": 21,
+        "rank": 25,
         "kind": "video",
         "platform": "bilibili",
         "description": "1. 正特征奇点消解与半稳定约化的公告（Bhargav Bhatt 的 IAS 个人主页） https://www.math.ias.edu/~bhatt/resolutions/ 这是本期视频最核心的消息来源，公告发布于2026年12月6日。 2. 证明的整体综述（Overview） https://www.math.ias.edu/~bhatt/resolutions/overview.pdf 3. Local Uniformization（局部一致化） https://www.math.ias.ed",
@@ -462,26 +526,10 @@
         "hotTitle": "代数几何迎来什么重大突破"
       },
       {
-        "title": "纯稚外出务工，全团爆改花少！《后会友期》第八期：暴风雨前的宁静？",
-        "url": "https://www.bilibili.com/video/BV11ykszqEdz",
-        "desc": "",
-        "rank": 22,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV11ykszqEdz",
-        "author": "我是一只粽子啊",
-        "duration": "28:45",
-        "cover": "//i2.hdslb.com/bfs/archive/71ffd7c1e6e3916e3e7bf5e4ddd0e5043a29a334.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV11ykszqEdz&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "没有文吉儿后会友期爆改花少"
-      },
-      {
         "title": "【战双帕弥什】「愿你生于明日」版本PV",
         "url": "https://www.bilibili.com/video/BV1wg1CzsEAV",
         "desc": "",
-        "rank": 23,
+        "rank": 26,
         "kind": "video",
         "platform": "bilibili",
         "description": "英雄以信念熔铸史诗，燃烧至最后一刻。 众生意志于此方汇聚，她降生于守护文明的战场。 ———————————— 中文CV： 卡俄斯：沈话桑 “母亲”：沈话桑 冯内古特：刘琮 露西亚：小N 里：夏侯落枫 库洛姆：大白 神威：DK 卡穆：DK 日文CV： 卡俄斯：近貞月乃 “母亲”：当真萌叶 冯内古特：眞對友樹也 露西亚：石川由依 里：松岡禎丞 库洛姆：平川大輔 神威：福山潤 卡穆：福山潤 英文CV： 卡俄斯：Ryan Bartley “母亲”：Karen 冯内古特：Matt 露西亚：Sura Siu 里：",
@@ -494,26 +542,10 @@
         "hotTitle": "战双帕弥什版本PV"
       },
       {
-        "title": "【罗翔】事故发生时，司机可以丢下乘客紧急避险吗？",
-        "url": "https://www.bilibili.com/video/BV1nvCuzpEhf",
-        "desc": "",
-        "rank": 24,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "发生事故时，司机能不能丢下乘客，自己先跑？如果危险是自己造成的，还能算紧急避险吗？ 想要活命是人的本能，但我们承担的责任，也不会因为危险来临就自动消失。当危险真正来临，我们会比想象中勇敢，还是比想象中懦弱？今天聊聊紧急避险，也聊聊人性与法律要守住的道德底线。",
-        "content": "发生事故时，司机能不能丢下乘客，自己先跑？如果危险是自己造成的，还能算紧急避险吗？ 想要活命是人的本能，但我们承担的责任，也不会因为危险来临就自动消失。当危险真正来临，我们会比想象中勇敢，还是比想象中懦弱？今天聊聊紧急避险，也聊聊人性与法律要守住的道德底线。",
-        "bvid": "BV1nvCuzpEhf",
-        "author": "罗翔说刑法",
-        "duration": "7:7",
-        "cover": "//i0.hdslb.com/bfs/archive/5bf295355026f153dc0851ff7a498e6394ed6d3a.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1nvCuzpEhf&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "罗翔聊紧急避险的法律边界"
-      },
-      {
         "title": "黑夜版100人躲猫猫！奖金10万元！",
         "url": "https://www.bilibili.com/video/BV1UikpzNEa7",
         "desc": "",
-        "rank": 25,
+        "rank": 27,
         "kind": "video",
         "platform": "bilibili",
         "description": "躲猫猫黑夜版来了！综合格斗世界冠军张伟丽、健身博主花小龙和Tim将在漆黑的办公楼里寻找100位员工，玩家只要坚持到最后不被找到，就能瓜分10万元奖金！究竟谁能抓到更多的人？如果喜欢本期视频，记得多多点赞支持我们！",
@@ -526,10 +558,42 @@
         "hotTitle": "黑夜版百人躲猫猫"
       },
       {
+        "title": "BLG.Smoggy独家专访：我能看到BLG的未来是非常好的【2026上海电竞大师赛】",
+        "url": "https://www.bilibili.com/video/BV1TWkUzgEUF",
+        "desc": "",
+        "rank": 28,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "采访时间：12月6日赛后",
+        "content": "采访时间：12月6日赛后",
+        "bvid": "BV1TWkUzgEUF",
+        "author": "无畏契约赛事",
+        "duration": "4:28",
+        "cover": "//i2.hdslb.com/bfs/archive/52a277303c1ef379e0cb9da8f59424fe21026e85.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1TWkUzgEUF&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "Smoggy说BLG的未来很好"
+      },
+      {
+        "title": "特效首曝！太乙真人源·梦皮肤技能特效研讨",
+        "url": "https://www.bilibili.com/video/BV1aXkUzJEor",
+        "desc": "",
+        "rank": 29,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "源·梦皮肤【太乙真人-噩梦拾荒者】现已来到局内技能特效研讨环节！大家可以围绕当前特效效果点赞或发表想法与建议，为技能特效下一步的优化打磨建言献策~ 后续更多研发沟通请关注：【游戏内】-【活动】-【新源梦特效】 以下为现阶段技能特效设计思路： 特效围绕床头怪谈“猫猫灵”的设定，以骷髅猫、梦雾、鬼火与故事书为核心元素，在蓝紫梦境色调中点缀暖金，呈现这位看起来有点凶、却总挡在孩子身前的守梦者。 普通攻击： 骷髅猫甩开锁链，挥出一道带着鬼脸的蓝紫月牙，扫向身前敌人。 一技能·意外事故： 紫色梦泡罩",
+        "content": "源·梦皮肤【太乙真人-噩梦拾荒者】现已来到局内技能特效研讨环节！大家可以围绕当前特效效果点赞或发表想法与建议，为技能特效下一步的优化打磨建言献策~ 后续更多研发沟通请关注：【游戏内】-【活动】-【新源梦特效】 以下为现阶段技能特效设计思路： 特效围绕床头怪谈“猫猫灵”的设定，以骷髅猫、梦雾、鬼火与故事书为核心元素，在蓝紫梦境色调中点缀暖金，呈现这位看起来有点凶、却总挡在孩子身前的守梦者。 普通攻击： 骷髅猫甩开锁链，挥出一道带着鬼脸的蓝紫月牙，扫向身前敌人。 一技能·意外事故： 紫色梦泡罩",
+        "bvid": "BV1aXkUzJEor",
+        "author": "王者荣耀",
+        "duration": "1:19",
+        "cover": "//i0.hdslb.com/bfs/archive/211cf20255ce3f3e149074238627d87af9cb27ee.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1aXkUzJEor&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "太乙真人源梦皮肤猫猫头"
+      },
+      {
         "title": "看个中医事就翻篇了？门都没有啊！",
         "url": "https://www.bilibili.com/video/BV196khzeEPB",
         "desc": "",
-        "rank": 26,
+        "rank": 30,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
@@ -540,70 +604,6 @@
         "cover": "//i1.hdslb.com/bfs/archive/a5353bdebf97998da2bdd2b5172d365d2a3769cc.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV196khzeEPB&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "许飞哭真是因为心疼厉娜吗"
-      },
-      {
-        "title": "【IGN】TGA 2026预热宣传视频",
-        "url": "https://www.bilibili.com/video/BV1n7kSzAEb9",
-        "desc": "",
-        "rank": 27,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "TGA 2026放出全新预热视频，活动由Geoff Keighley主持，将于北京时间12月11日早上8点30分开始直播。",
-        "content": "TGA 2026放出全新预热视频，活动由Geoff Keighley主持，将于北京时间12月11日早上8点30分开始直播。",
-        "bvid": "BV1n7kSzAEb9",
-        "author": "IGN中国",
-        "duration": "3:4",
-        "cover": "//i0.hdslb.com/bfs/archive/cfd0eb4a6fe784bae5a7f5da92274c8a68964520.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1n7kSzAEb9&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "TGA2026预热宣传片"
-      },
-      {
-        "title": "震撼细节！全面破解灵笼隐藏伏笔！【灵笼·落子无悔】逐帧解析",
-        "url": "https://www.bilibili.com/video/BV1ypCTzXENC",
-        "desc": "",
-        "rank": 28,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1ypCTzXENC",
-        "author": "利维坦mY",
-        "duration": "14:33",
-        "cover": "//i1.hdslb.com/bfs/archive/04396eb90ac9e086540014b62b3ad3fe61f87c0b.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ypCTzXENC&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "灵笼落子无悔前瞻PV隐藏细节"
-      },
-      {
-        "title": "Dudududu！麦克斯！维斯塔潘！【2026 F1阿布扎比大奖赛正赛集锦】",
-        "url": "https://www.bilibili.com/video/BV11XCGzqEBu",
-        "desc": "",
-        "rank": 29,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "2026 F1阿布扎比大奖赛正赛集锦",
-        "content": "2026 F1阿布扎比大奖赛正赛集锦",
-        "bvid": "BV11XCGzqEBu",
-        "author": "F1世界锦标赛",
-        "duration": "8:3",
-        "cover": "//i2.hdslb.com/bfs/archive/4982a3128046de9683bc934898ccc20686efc9b2.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV11XCGzqEBu&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "F1阿布扎比正赛集锦"
-      },
-      {
-        "title": "《G T A : 上 海》",
-        "url": "https://www.bilibili.com/video/BV1VwkYzuEnY",
-        "desc": "",
-        "rank": 30,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "建议零售价：310元",
-        "content": "建议零售价：310元",
-        "bvid": "BV1VwkYzuEnY",
-        "author": "册那队长",
-        "duration": "2:0",
-        "cover": "//i0.hdslb.com/bfs/archive/25677b101af698ae108358ed1778ab8e321ea749.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1VwkYzuEnY&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "用GTA6的方式打开上海"
       }
     ],
     "qbitai": [
@@ -960,6 +960,16 @@
         "rank": 5
       },
       {
+        "title": "金龙鱼等在江苏成立新食品公司，注册资本1500万",
+        "url": "https://m.36kr.com/newsflashes/4101796503716870",
+        "desc": "36氪获悉，天眼查App显示，近日，江苏益丰源食品有限公司成立，法定代表人为赵明亮，注册资本1500万人民币，经营范围包括食品生产、食品销售、餐饮服务等，由金龙鱼旗下乐益丰（上海）企业发展有限公司、烟台丰源产业投资合伙企业（有限合伙）共同持股。",
+        "cover": "",
+        "date": 1796625790511,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
         "title": "征求对经济工作的意见和建议，中共中央召开党外人士座谈会，习近平主持并发表重要讲话",
         "url": "https://m.36kr.com/newsflashes/4101794177631237",
         "desc": "12月4日，中共中央在中南海召开党外人士座谈会，就今年经济形势和明年经济工作听取各民主党派中央、全国工商联负责人和无党派人士代表的意见建议。中共中央总书记习近平主持座谈会并发表重要讲话强调，明年是党和国家政治生活中的重要一年，要以新时代中国特色社会主义思想为指导，深入贯彻中共二十大和二十届历次全会精神，完整准确全面贯彻新发展理念，加快构建新发展格局，着力推动高质量发展，坚持稳中求进工作总基调，更好统筹国内国际两个大局，更好统筹发展和安全，把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策，主动适应引领新一轮科技革命和产业变革，增强发展动力，激发社会活力，畅通经济循环，持续防范化解重点领域风险，加力稳就业、稳企业、稳市场、稳预期，推动经济持续向新向优向好发展，保持社会和谐稳定，以实际行动迎接中共二十一大胜利召开。（新华社）",
@@ -967,7 +977,7 @@
         "date": 1796625648537,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "工信部批准《人工智能 产品服务 模型管理平台技术要求》等213项行业标准",
@@ -977,7 +987,7 @@
         "date": 1796625438487,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "国内金饰克价小幅回落",
@@ -987,7 +997,7 @@
         "date": 1796625316581,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "马斯克：赠送的SpaceX股票一周内到账",
@@ -997,7 +1007,7 @@
         "date": 1796625034618,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "崔东树：电动车正在成为越来越多普通百姓的绝对刚需",
@@ -1007,7 +1017,7 @@
         "date": 1796624904979,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "比亚迪电吸门防夹专利申请公布",
@@ -1017,7 +1027,7 @@
         "date": 1796624751000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "谷歌、OpenAI和Anthropic应美国国家安全局要求暂停AI密码学研究",
@@ -1027,7 +1037,7 @@
         "date": 1796624622168,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "恒生科技指数涨幅扩大至2%",
@@ -1037,7 +1047,7 @@
         "date": 1796624054974,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "中共中央政治局：把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策",
@@ -1047,7 +1057,7 @@
         "date": 1796623893334,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "年末揽储升温，多家银行密集推出大额存单最高收益率逼近2%",
@@ -1057,7 +1067,7 @@
         "date": 1796623825078,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "中共中央政治局：完善资本市场稳市机制，促进资本市场平稳健康发展",
@@ -1067,7 +1077,7 @@
         "date": 1796623736632,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "中共中央政治局召开会议，分析研究2027年经济工作",
@@ -1077,7 +1087,7 @@
         "date": 1796623652124,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "Anthropic首席执行官：将积极推动建立严格AI监管护栏",
@@ -1087,7 +1097,7 @@
         "date": 1796623453006,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "DeepSeek等入股温宇瓦力科技公司",
@@ -1097,7 +1107,7 @@
         "date": 1796623073000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "创业板指跌超3%，沪指跌超1%",
@@ -1107,7 +1117,7 @@
         "date": 1796622584529,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "重庆：支持民间资本前瞻布局量子科技、脑机接口等未来产业重点赛道",
@@ -1117,7 +1127,7 @@
         "date": 1796622519049,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "长信科技：“Token调优”主要围绕模型适配、参数优化、算力调度等相关服务开展",
@@ -1127,7 +1137,7 @@
         "date": 1796622399219,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "LG电子将在CES2027前推出AI电视",
@@ -1137,7 +1147,7 @@
         "date": 1796622324000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "英特尔称已完成三大HBM厂商认证，9倍光罩封装启动生产",
@@ -1147,25 +1157,15 @@
         "date": 1796621786000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 24
-      },
-      {
-        "title": "英国数字化转型：明年起正式废除纸质股票",
-        "url": "https://m.36kr.com/newsflashes/4101725787816969",
-        "desc": "英国财政部经济秘书露西・里格比将于今日宣布：实物股票凭证自2027年12月6日起不再具备法定效力。配套的“雅典娜计划”是一项协同监管方案，旨在全面提速金融市场数字化。里格比同时确认，政府正与新成立的系统性韧性委员会密切协作。该委员会上周三召集各大银行行长开会，监测前沿人工智能快速发展带来的加密与网络安全风险。 BP、壳牌等多家大型企业长期呼吁股票体系改革，推动废除纸质股票；目前英国仍有逾百万投资者持有纸质股票。（新浪财经）",
-        "cover": "",
-        "date": 1796621474354,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 25
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796625670130,
-    "bilibili": 1796624702991,
-    "qbitai": 1796596897213,
-    "36kr": 1796596897606
+    "thepaper": 1796626570462,
+    "bilibili": 1796626588231,
+    "qbitai": 1796597802011,
+    "36kr": 1796597802367
   },
   "failures": {}
 }
