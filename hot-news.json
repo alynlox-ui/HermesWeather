@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:26:33Z",
+  "updatedAt": "2026-12-08T02:41:35Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -34,26 +34,26 @@
         "rank": 5
       },
       {
+        "title": "寒潮袭来，这些城市气温开启了“满30减20”跳水比赛",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34649888",
+        "desc": "",
+        "rank": 6
+      },
+      {
         "title": "中国公民梁杰财在美遇袭身亡案中两名嫌疑人被控谋杀罪",
         "url": "https://www.thepaper.cn/newsDetail_forward_34650122",
         "desc": "",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "受贿数额特别巨大，水利部原党组成员、副部长田学斌被提起公诉",
         "url": "https://www.thepaper.cn/newsDetail_forward_34650757",
         "desc": "",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "探访｜上博“八大山人”布展：稀世长卷将罕见同框",
         "url": "https://www.thepaper.cn/newsDetail_forward_34639576",
-        "desc": "",
-        "rank": 8
-      },
-      {
-        "title": "苏南瑞丽航空回应空姐被掌掴：涉事旅客高龄，将全力支持乘务员维护合法权益",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34646223",
         "desc": "",
         "rank": 9
       },
@@ -76,50 +76,50 @@
         "rank": 12
       },
       {
+        "title": "梁杰财在美遇袭身亡案：两未成年嫌犯已被捕15次，纽约前总警司呼吁降低定罪年龄",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34648151",
+        "desc": "",
+        "rank": 13
+      },
+      {
         "title": "珞研教育负责人回应“考前密卷与国家电网考题高度重合”：不清楚情况，等官方消息",
         "url": "https://www.thepaper.cn/newsDetail_forward_34651321",
         "desc": "",
-        "rank": 13
+        "rank": 14
+      },
+      {
+        "title": "一图世界｜特朗普怒斥“畜生行为”，中国厨师纽约遭围殴死亡震动中美舆论",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34651637",
+        "desc": "",
+        "rank": 15
       },
       {
         "title": "【社论】坚持稳中求进、以进促稳",
         "url": "https://www.thepaper.cn/newsDetail_forward_34646665",
         "desc": "",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "巴特尔任自然资源部党组书记",
         "url": "https://www.thepaper.cn/newsDetail_forward_34647395",
         "desc": "",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "政治局会议深读｜如何努力稳住房地产市场？“房地产发展新模式基础制度进入实施阶段”",
         "url": "https://www.thepaper.cn/newsDetail_forward_34647296",
         "desc": "",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "美股开启23小时交易，QDII基金的“时差”消失了吗？",
         "url": "https://www.thepaper.cn/newsDetail_forward_34646934",
         "desc": "",
-        "rank": 17
+        "rank": 19
       },
       {
         "title": "组图｜俄多款参加过实战的新武器首次亮相中国航展，“空中小摩托”现身",
         "url": "https://www.thepaper.cn/newsDetail_forward_34647389",
-        "desc": "",
-        "rank": 18
-      },
-      {
-        "title": "前瞻：受食品、能源价格影响，11月CPI同比增速或小幅回落",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34646277",
-        "desc": "",
-        "rank": 19
-      },
-      {
-        "title": "中俄将举行第二十一轮战略安全磋商",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34648160",
         "desc": "",
         "rank": 20
       }
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "倒计时1天！明天一起MEET2027！",
+        "url": "https://www.qbitai.com/2026/12/515992.html",
+        "desc": "就在明天，不见不散！",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/ebba1ec2433867dbd574fe5df789fe8d-e1796725992204.jpeg",
+        "date": "2026-12-08T18:33:26",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
         "url": "https://www.qbitai.com/2026/12/515980.html",
         "desc": "守护从终端到边缘的核心数据资产",
@@ -615,7 +625,7 @@
         "date": "2026-12-08T16:12:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
@@ -625,7 +635,7 @@
         "date": "2026-12-08T13:59:40",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
@@ -635,7 +645,7 @@
         "date": "2026-12-08T10:58:28",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
@@ -645,7 +655,7 @@
         "date": "2026-12-08T10:51:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
@@ -655,7 +665,7 @@
         "date": "2026-12-08T10:50:12",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
@@ -665,7 +675,7 @@
         "date": "2026-12-08T10:39:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
@@ -675,7 +685,7 @@
         "date": "2026-12-08T10:34:04",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
@@ -685,7 +695,7 @@
         "date": "2026-12-08T09:01:02",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
@@ -695,7 +705,7 @@
         "date": "2026-12-08T08:50:07",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
@@ -705,7 +715,7 @@
         "date": "2026-12-07T18:21:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
@@ -715,7 +725,7 @@
         "date": "2026-12-07T17:22:45",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "评测，正在成为端侧AI的“最后一公里”",
@@ -725,7 +735,7 @@
         "date": "2026-12-07T16:03:39",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
@@ -735,7 +745,7 @@
         "date": "2026-12-07T15:47:59",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "就在周三！MEET2027就要来了！",
@@ -745,7 +755,7 @@
         "date": "2026-12-07T15:26:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
@@ -755,7 +765,7 @@
         "date": "2026-12-07T15:21:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
@@ -765,7 +775,7 @@
         "date": "2026-12-07T14:21:22",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
@@ -775,7 +785,7 @@
         "date": "2026-12-07T12:55:49",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
@@ -785,7 +795,7 @@
         "date": "2026-12-07T11:48:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
@@ -795,7 +805,7 @@
         "date": "2026-12-07T11:47:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
@@ -805,7 +815,7 @@
         "date": "2026-12-07T11:25:08",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
@@ -815,7 +825,7 @@
         "date": "2026-12-06T12:13:24",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
@@ -825,7 +835,7 @@
         "date": "2026-12-06T12:01:42",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
@@ -835,7 +845,7 @@
         "date": "2026-12-06T00:56:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
@@ -845,7 +855,7 @@
         "date": "2026-12-05T17:22:59",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
@@ -855,7 +865,7 @@
         "date": "2026-12-05T17:19:34",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
@@ -865,7 +875,7 @@
         "date": "2026-12-05T17:13:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
@@ -875,7 +885,7 @@
         "date": "2026-12-05T17:05:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
@@ -885,7 +895,7 @@
         "date": "2026-12-05T15:43:14",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "最新研究：失眠怕不是缺维D了",
@@ -893,16 +903,6 @@
         "desc": "想睡个好觉，原来咱还得关心下维D补的够不够。",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/af15a596998eda9689c428b942506b5c.png",
         "date": "2026-12-05T13:18:55",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "Claude之父：黄仁勋是个贪婪的人",
-        "url": "https://www.qbitai.com/2026/12/515393.html",
-        "desc": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/50a3061aedbec6b7775d489eee44d640.jpeg",
-        "date": "2026-12-05T13:16:43",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -960,6 +960,36 @@
         "rank": 5
       },
       {
+        "title": "招商轮船：拟投资不超50亿元建造9艘集装箱船舶",
+        "url": "https://m.36kr.com/newsflashes/4103418560333571",
+        "desc": "36氪获悉，招商轮船公告，公司董事会同意下属控股子公司安通控股通过公开采购方式投资建造9艘集装箱船舶，其中5艘6000TEU型、4艘4300TEU型，投资总额拟不超过50亿元。",
+        "cover": "",
+        "date": 1796726224000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
+        "title": "2026年度全国基本医保参保人数13.31亿，连续两年增长",
+        "url": "https://m.36kr.com/newsflashes/4103438605927936",
+        "desc": "据国家医保局统计，截至2026年11月底，2026年度全国基本医保参保人数13.31亿，已超过2025年基本医保参保总人数，连续两年实现增长，参保率稳定在95%。职工医保参保人数占比提高到29.56%，参保结构持续优化。 （央视新闻）",
+        "cover": "",
+        "date": 1796726016475,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 7
+      },
+      {
+        "title": "物产中大：拟1亿元至2亿元回购公司股份",
+        "url": "https://m.36kr.com/newsflashes/4103417994151688",
+        "desc": "36氪获悉，物产中大公告，公司拟以自有资金或自筹资金，通过集中竞价交易方式回购股份，回购金额不低于1亿元且不超过2亿元，回购价格不超过7元/股，回购期限为董事会审议通过后3个月内。回购股份用途为维护公司价值及股东权益。",
+        "cover": "",
+        "date": 1796725892000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 8
+      },
+      {
         "title": "淳中科技：拟4328.18万元受让华腾清创27%股权",
         "url": "https://m.36kr.com/newsflashes/4103407743550983",
         "desc": "36氪获悉，淳中科技公告，公司拟以自有资金4328.18万元受让关联人张峻峰、刘佳丽持有的华腾清创27%股权。交易完成后，公司将合计持有华腾清创51%股权，后者将成为公司控股子公司。本次交易构成关联交易，不构成重大资产重组。",
@@ -967,7 +997,7 @@
         "date": 1796725442000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 9
       },
       {
         "title": "工信部：要加快建设全球领先的信息基础设施体系，推进卫星互联网与地面网络等深度融合",
@@ -977,7 +1007,7 @@
         "date": 1796725134231,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 10
       },
       {
         "title": "工业和信息化部召开新一代通信网建设推进会",
@@ -987,7 +1017,7 @@
         "date": 1796725063332,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 11
       },
       {
         "title": "机构今日买入北特科技等22股，卖出华翔股份1.35亿元",
@@ -997,7 +1027,7 @@
         "date": 1796724935988,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 12
       },
       {
         "title": "超颖电子：2026年11月合并营收同比增长92.10%",
@@ -1007,7 +1037,7 @@
         "date": 1796724855000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 13
       },
       {
         "title": "国内首个智驾险落地，首批覆盖小米、理想等八家车企",
@@ -1017,7 +1047,7 @@
         "date": 1796724720877,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 14
       },
       {
         "title": "国际航协：2027年亚太地区航空业净利润率预计为0.1%",
@@ -1027,7 +1057,7 @@
         "date": 1796724617699,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 15
       },
       {
         "title": "天通股份：拟通过债权转为股份方式增资同鑫光电",
@@ -1037,7 +1067,7 @@
         "date": 1796724606000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 16
       },
       {
         "title": "COMEX前理事会主席：明年金价或跌至3300美元",
@@ -1047,7 +1077,7 @@
         "date": 1796724202000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 17
       },
       {
         "title": "南向资金净今日买入98.31亿港元，盈富基金获净买入40.26亿港元",
@@ -1057,7 +1087,7 @@
         "date": 1796724076909,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 18
       },
       {
         "title": "中证协召开国际业务专业委员会全体会议",
@@ -1067,7 +1097,7 @@
         "date": 1796723761000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 19
       },
       {
         "title": "沃尔玛投资的PhonePe据悉计划本月更新IPO申报材料",
@@ -1077,7 +1107,7 @@
         "date": 1796723193000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 20
       },
       {
         "title": "WorkBuddy官宣接入苹果办公三件套",
@@ -1087,7 +1117,7 @@
         "date": 1796722959982,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 21
       },
       {
         "title": "微软AI CEO：不追求“绝对前沿”模型，未来算力将提升1000倍",
@@ -1097,7 +1127,7 @@
         "date": 1796722606000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 22
       },
       {
         "title": "调查显示日本11月破产企业数量创14年来同期新高",
@@ -1107,7 +1137,7 @@
         "date": 1796722435605,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 23
       },
       {
         "title": "先惠技术：自7月17日起，与宁德时代及其控股子公司签订约13.48亿元销售合同",
@@ -1117,7 +1147,7 @@
         "date": 1796722340000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 24
       },
       {
         "title": "恒瑞医药：HRS-1518片获临床试验批准",
@@ -1127,45 +1157,15 @@
         "date": 1796721903000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "华胥智能为商用车与工程装备打造“电子底座”",
-        "url": "https://m.36kr.com/newsflashes/4103368623130113",
-        "desc": "近日，华胥智能广州新办公室正式启用。成立不到一年，这家聚焦商用车及工程装备核心电子系统的公司已完成团队组建和研发体系搭建。公司创始人、半导体与计算领域的资深专家容志诚博士介绍，华胥智能旨在从底层芯片做起，打造全栈自研的“核心电子通用智能平台”。目前，其电驱电控、智能自动驾驶舱驾等多项重点研发项目已进入样件验证与量产准备阶段。公司正加速首批产品落地，致力于成为服务全球商用车与工程机械行业的电子系统解决方案提供商。",
-        "cover": "",
-        "date": 1796721745064,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "华立股份：公司不具备量子芯片、光量子整机或底层量子算法的设计及自主研发能力",
-        "url": "https://m.36kr.com/newsflashes/4103350618539777",
-        "desc": "36氪获悉，华立股份公告，公司股票于2026年12月4日、12月7日连续2个交易日内日收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动。12月8日，公司股票以涨停价收盘，连续3个交易日内日收盘价格涨幅偏离值累计约33.86%。公司澄清，不具备量子芯片、光量子整机或底层量子算法的设计及自主研发能力，目前仅通过外购一台量子算力设备，在智慧水务及环保等垂直场景中开展技术应用探索，相关业务处于市场推广初期，对营收及利润贡献极低。公司核心主营业务仍为装饰建材业务与智慧水务业务，未发生重大变化。",
-        "cover": "",
-        "date": 1796721718000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 24
-      },
-      {
-        "title": "金诚信：子公司签署约3.6亿美元矿山开拓项目合同",
-        "url": "https://m.36kr.com/newsflashes/4103317669824004",
-        "desc": "36氪获悉，金诚信公告，公司控股子公司金印公司近日承接印度尼西亚TujuhBukit铜矿分段崩落法地下开采矿山开拓项目早期工程，合同总价款约3.6亿美元（不含增值税），预计工期5年。合同的履行对公司业绩将产生一定影响，有利于促进未来业务发展。",
-        "cover": "",
-        "date": 1796721080000,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 25
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796725570540,
-    "bilibili": 1796725579077,
-    "qbitai": 1796696793428,
-    "36kr": 1796696793869
+    "thepaper": 1796726470143,
+    "bilibili": 1796725548344,
+    "qbitai": 1796697694608,
+    "36kr": 1796697695105
   },
   "failures": {}
 }
