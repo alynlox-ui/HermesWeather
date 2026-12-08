@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T03:41:33Z",
+  "updatedAt": "2026-12-08T03:56:34Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -126,10 +126,26 @@
     ],
     "bilibili": [
       {
+        "title": "陶哲轩开播了？他首次在AI辅助下解读AI论文",
+        "url": "https://www.bilibili.com/video/BV1BkCFzdEjj",
+        "desc": "",
+        "rank": 1,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1BkCFzdEjj",
+        "author": "分析学爱好者",
+        "duration": "5:11",
+        "cover": "//i2.hdslb.com/bfs/archive/7a81fb2ac4e237a18f2ec5ee7f20ab9c63ca1cbd.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1BkCFzdEjj&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "陶哲轩在AI辅助下解读AI论文"
+      },
+      {
         "title": "【独家稿件】中国航展：为啥要当好“军火商”？",
         "url": "https://www.bilibili.com/video/BV18cCczCEE6",
         "desc": "",
-        "rank": 1,
+        "rank": 2,
         "kind": "video",
         "platform": "bilibili",
         "description": "事件来源： 刘烨 著《平等”的瞬瞬间:新中国对外援助的穷帮穷哲学》2026年02月 张秀阁 刘家宁 著《中国抗美援越原因初探》2019年5月",
@@ -142,36 +158,20 @@
         "hotTitle": "中国航展为啥要当好军火商"
       },
       {
-        "title": "真机开箱！歼-10CE和恐怖新导弹",
-        "url": "https://www.bilibili.com/video/BV17pkSzfEbb",
-        "desc": "",
-        "rank": 2,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "国内知名“打印机”，实战战绩可查，这次又挂上了非常残暴的新导弹鹰击-21E/S，更猛了！",
-        "content": "国内知名“打印机”，实战战绩可查，这次又挂上了非常残暴的新导弹鹰击-21E/S，更猛了！",
-        "bvid": "BV17pkSzfEbb",
-        "author": "战忽兄弟",
-        "duration": "5:11",
-        "cover": "//i1.hdslb.com/bfs/archive/1cb85cf589a582785403383c8bffcc18d2307ad3.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV17pkSzfEbb&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "歼10CE真机开箱来啦"
-      },
-      {
-        "title": "【独家稿件】从长征九号到商业航天，一个视频看懂珠海航展的航天解析与爆料!",
-        "url": "https://www.bilibili.com/video/BV1VCkdzzEB3",
+        "title": "钥匙卡的“卡”，是卡比的“卡”？一期视频聊透「钥匙卡」",
+        "url": "https://www.bilibili.com/video/BV1MUkQzSEsD",
         "desc": "",
         "rank": 3,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1VCkdzzEB3",
-        "author": "新世纪的旅行者",
-        "duration": "10:40",
-        "cover": "//i2.hdslb.com/bfs/archive/4d3f0ae5587855d6eeb45eaad1927906e9e0f99a.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1VCkdzzEB3&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "航天迷如何解锁珠海航展"
+        "description": "「钥匙卡」它究竟是什么？和传统游戏卡带有哪些不同？又有哪些注意事项？以及大家可能最关心的：未来，游戏全面数字化真的是大趋势吗？",
+        "content": "「钥匙卡」它究竟是什么？和传统游戏卡带有哪些不同？又有哪些注意事项？以及大家可能最关心的：未来，游戏全面数字化真的是大趋势吗？",
+        "bvid": "BV1MUkQzSEsD",
+        "author": "任评测",
+        "duration": "13:6",
+        "cover": "//i2.hdslb.com/bfs/archive/647a691be2b9660049243bab48ec4caedab573a5.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1MUkQzSEsD&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "任天堂会游戏全面数字化吗"
       },
       {
         "title": "歪嘴战神BUG？GTA6彻底被我玩坏了！",
@@ -190,20 +190,20 @@
         "hotTitle": "GTA6女主露西娅的机制设定"
       },
       {
-        "title": "钥匙卡的“卡”，是卡比的“卡”？一期视频聊透「钥匙卡」",
-        "url": "https://www.bilibili.com/video/BV1MUkQzSEsD",
+        "title": "【NAITV】完整盘点猎鹰下放京介事件，猎鹰的理由大概率是京介无法成为一个团队型选手。",
+        "url": "https://www.bilibili.com/video/BV1tQk9zxEE2",
         "desc": "",
         "rank": 5,
         "kind": "video",
         "platform": "bilibili",
-        "description": "「钥匙卡」它究竟是什么？和传统游戏卡带有哪些不同？又有哪些注意事项？以及大家可能最关心的：未来，游戏全面数字化真的是大趋势吗？",
-        "content": "「钥匙卡」它究竟是什么？和传统游戏卡带有哪些不同？又有哪些注意事项？以及大家可能最关心的：未来，游戏全面数字化真的是大趋势吗？",
-        "bvid": "BV1MUkQzSEsD",
-        "author": "任评测",
-        "duration": "13:6",
-        "cover": "//i2.hdslb.com/bfs/archive/647a691be2b9660049243bab48ec4caedab573a5.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1MUkQzSEsD&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "任天堂会游戏全面数字化吗"
+        "description": "",
+        "content": "",
+        "bvid": "BV1tQk9zxEE2",
+        "author": "奈奈奈某人",
+        "duration": "2:42",
+        "cover": "//i1.hdslb.com/bfs/archive/1532e206613a2108b02d5eef38dbb85c3c9612e0.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1tQk9zxEE2&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "猎鹰考虑下放京介原因何在"
       },
       {
         "title": "Super idol 又见面了🤣🫂",
@@ -222,36 +222,36 @@
         "hotTitle": "甲亢哥与田一名合唱"
       },
       {
-        "title": "游乐疯了 到处杀人！",
-        "url": "https://www.bilibili.com/video/BV1YTCuzrEhN",
+        "title": "真机开箱！歼-10CE和恐怖新导弹",
+        "url": "https://www.bilibili.com/video/BV17pkSzfEbb",
         "desc": "",
         "rank": 7,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1YTCuzrEhN",
-        "author": "修2",
-        "duration": "2:34",
-        "cover": "//i2.hdslb.com/bfs/archive/7f6109de96578d8a218ea0f5e76271e4875fd1ef.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1YTCuzrEhN&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "游乐王子vs奇异博士"
+        "description": "国内知名“打印机”，实战战绩可查，这次又挂上了非常残暴的新导弹鹰击-21E/S，更猛了！",
+        "content": "国内知名“打印机”，实战战绩可查，这次又挂上了非常残暴的新导弹鹰击-21E/S，更猛了！",
+        "bvid": "BV17pkSzfEbb",
+        "author": "战忽兄弟",
+        "duration": "5:11",
+        "cover": "//i1.hdslb.com/bfs/archive/1cb85cf589a582785403383c8bffcc18d2307ad3.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV17pkSzfEbb&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "歼10CE真机开箱来啦"
       },
       {
-        "title": "【NAITV】完整盘点猎鹰下放京介事件，猎鹰的理由大概率是京介无法成为一个团队型选手。",
-        "url": "https://www.bilibili.com/video/BV1tQk9zxEE2",
+        "title": "十年之约，一集上头！尸体从天而降，韩国悬疑天花板回来了！万字细嗦《信号》第二季第一期 包含；剧情、细节、镜头语言、案件解析等",
+        "url": "https://www.bilibili.com/video/BV1myCczVEvD",
         "desc": "",
         "rank": 8,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1tQk9zxEE2",
-        "author": "奈奈奈某人",
-        "duration": "2:42",
-        "cover": "//i1.hdslb.com/bfs/archive/1532e206613a2108b02d5eef38dbb85c3c9612e0.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1tQk9zxEE2&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "猎鹰考虑下放京介原因何在"
+        "description": "十年之约，一集上头！尸体从天而降，韩国悬疑天花板回来了！万字细嗦《信号》第二季第一期 包含；剧情、细节、镜头语言、案件解析等",
+        "content": "十年之约，一集上头！尸体从天而降，韩国悬疑天花板回来了！万字细嗦《信号》第二季第一期 包含；剧情、细节、镜头语言、案件解析等",
+        "bvid": "BV1myCczVEvD",
+        "author": "不善言辞的秃秃",
+        "duration": "31:41",
+        "cover": "//i0.hdslb.com/bfs/archive/c62f7e29e6c5ba0b4bbba557880451ef21ac0a67.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1myCczVEvD&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "高分悬疑剧信号时隔十年回归"
       },
       {
         "title": "巴基斯坦宇航员上了太空，印度媒体靠啥赢回来？",
@@ -270,20 +270,20 @@
         "hotTitle": "印媒如何看待巴宇航员上太空"
       },
       {
-        "title": "“股神”和爱泼斯坦有联系？揭秘巴菲特的两重面相！【乌鸦校尉】",
-        "url": "https://www.bilibili.com/video/BV1B2kDzwECu",
+        "title": "全员集结，青春谢幕！MCU至今难以逾越的巅峰之作！《复仇者联盟4：终局之战》到底强在哪？",
+        "url": "https://www.bilibili.com/video/BV1YSkZzVEdM",
         "desc": "",
         "rank": 10,
         "kind": "video",
         "platform": "bilibili",
-        "description": "巴菲特死了，他真是“资本界的道德楷模”吗？",
-        "content": "巴菲特死了，他真是“资本界的道德楷模”吗？",
-        "bvid": "BV1B2kDzwECu",
-        "author": "乌鸦校尉CaptainWuya",
-        "duration": "16:4",
-        "cover": "//i0.hdslb.com/bfs/archive/42b7be4fa5d478db3f339517f9cfc723f04a1199.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1B2kDzwECu&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "揭秘股神巴菲特的双面争议"
+        "description": "漫威用11年、22部电影，把《复联4》做成了至今难以逾越的巅峰：豆瓣8.5分，仍是MCU评分最高的一部；累计票房超29亿美元，每一次重映都要和《阿凡达》相互挪窝影史第一的宝座。 《复联4》能成为MCU至今难以逾越的巅峰，离不开前作以及单体电影的铺垫，之前埋下的伏笔都在这一部有了完美的收尾，电影里还有特别多的彩蛋，也因此有一定观影门槛。讲剧情的时候我们会顺带解释彩蛋的来源，如果有遗漏欢迎大家在弹幕和评论区里补充，也会补上重映后增加的片段，方便大家衔接即将到来的《复联5》上映！",
+        "content": "漫威用11年、22部电影，把《复联4》做成了至今难以逾越的巅峰：豆瓣8.5分，仍是MCU评分最高的一部；累计票房超29亿美元，每一次重映都要和《阿凡达》相互挪窝影史第一的宝座。 《复联4》能成为MCU至今难以逾越的巅峰，离不开前作以及单体电影的铺垫，之前埋下的伏笔都在这一部有了完美的收尾，电影里还有特别多的彩蛋，也因此有一定观影门槛。讲剧情的时候我们会顺带解释彩蛋的来源，如果有遗漏欢迎大家在弹幕和评论区里补充，也会补上重映后增加的片段，方便大家衔接即将到来的《复联5》上映！",
+        "bvid": "BV1YSkZzVEdM",
+        "author": "培根悖论唠唠嗑",
+        "duration": "71:51",
+        "cover": "//i2.hdslb.com/bfs/archive/6c81df7ffa217ea2dbe22cbae56b35c4da4b04c6.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1YSkZzVEdM&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "1小时补完复联4主线剧情"
       },
       {
         "title": "《无限大》游戏内容介绍",
@@ -302,26 +302,58 @@
         "hotTitle": "无限大8分钟实机视频"
       },
       {
-        "title": "全员集结，青春谢幕！MCU至今难以逾越的巅峰之作！《复仇者联盟4：终局之战》到底强在哪？",
-        "url": "https://www.bilibili.com/video/BV1YSkZzVEdM",
+        "title": "【无畏契约源能国际邀请赛】12月8日 TE/VIT vs JDG/GEN",
+        "url": "https://www.bilibili.com/video/BV1M1CczCEW1",
         "desc": "",
         "rank": 12,
         "kind": "video",
         "platform": "bilibili",
-        "description": "漫威用11年、22部电影，把《复联4》做成了至今难以逾越的巅峰：豆瓣8.5分，仍是MCU评分最高的一部；累计票房超29亿美元，每一次重映都要和《阿凡达》相互挪窝影史第一的宝座。 《复联4》能成为MCU至今难以逾越的巅峰，离不开前作以及单体电影的铺垫，之前埋下的伏笔都在这一部有了完美的收尾，电影里还有特别多的彩蛋，也因此有一定观影门槛。讲剧情的时候我们会顺带解释彩蛋的来源，如果有遗漏欢迎大家在弹幕和评论区里补充，也会补上重映后增加的片段，方便大家衔接即将到来的《复联5》上映！",
-        "content": "漫威用11年、22部电影，把《复联4》做成了至今难以逾越的巅峰：豆瓣8.5分，仍是MCU评分最高的一部；累计票房超29亿美元，每一次重映都要和《阿凡达》相互挪窝影史第一的宝座。 《复联4》能成为MCU至今难以逾越的巅峰，离不开前作以及单体电影的铺垫，之前埋下的伏笔都在这一部有了完美的收尾，电影里还有特别多的彩蛋，也因此有一定观影门槛。讲剧情的时候我们会顺带解释彩蛋的来源，如果有遗漏欢迎大家在弹幕和评论区里补充，也会补上重映后增加的片段，方便大家衔接即将到来的《复联5》上映！",
-        "bvid": "BV1YSkZzVEdM",
-        "author": "培根悖论唠唠嗑",
-        "duration": "71:51",
-        "cover": "//i2.hdslb.com/bfs/archive/6c81df7ffa217ea2dbe22cbae56b35c4da4b04c6.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1YSkZzVEdM&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "1小时补完复联4主线剧情"
+        "description": "【无畏契约源能国际邀请赛】12月8日 TE/VIT vs JDG/GEN",
+        "content": "【无畏契约源能国际邀请赛】12月8日 TE/VIT vs JDG/GEN",
+        "bvid": "BV1M1CczCEW1",
+        "author": "无畏契约赛事",
+        "duration": "216:29",
+        "cover": "//i2.hdslb.com/bfs/archive/29502264100c69b37de2e4eac6bc51825dc791c5.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1M1CczCEW1&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "TE vs JDG VCT"
+      },
+      {
+        "title": "游乐疯了 到处杀人！",
+        "url": "https://www.bilibili.com/video/BV1YTCuzrEhN",
+        "desc": "",
+        "rank": 13,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1YTCuzrEhN",
+        "author": "修2",
+        "duration": "2:34",
+        "cover": "//i2.hdslb.com/bfs/archive/7f6109de96578d8a218ea0f5e76271e4875fd1ef.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1YTCuzrEhN&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "游乐王子vs奇异博士"
+      },
+      {
+        "title": "【中日字幕】讣告：著名游戏编剧 麻枝准 因咽癌去世 享年51岁 代表作:《AIR》《CLANNAD》《Angel Beats! 》【2026.11.28】",
+        "url": "https://www.bilibili.com/video/BV1GXkZz3E4d",
+        "desc": "",
+        "rank": 14,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1GXkZz3E4d",
+        "author": "航海水上ライオン連合",
+        "duration": "0:50",
+        "cover": "//i1.hdslb.com/bfs/archive/a059a1093e6b5e97f12d29373789eb50ef9bbca6.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1GXkZz3E4d&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "麻枝准去世"
       },
       {
         "title": "《归环》「再日谈测试」招募实机PV",
         "url": "https://www.bilibili.com/video/BV1gE1Wz7EwV",
         "desc": "",
-        "rank": 13,
+        "rank": 15,
         "kind": "video",
         "platform": "bilibili",
         "description": "《归环》「再日谈测试」招募开启 点击填写招募问卷：https://act-web.biligame.com/act-server/wj-h5/KP_QUE_Z_2026113086061 点击预约：https://www.biligame.com/detail/?id=112227 欢迎回来，归还者。 循环即将重启，这一次，命运的指针停在你面前。 输入：“我要玩归环“ 能触发看板娘【初】的颜文字特殊弹幕",
@@ -334,10 +366,58 @@
         "hotTitle": "归环全新招募实机PV"
       },
       {
+        "title": "歌剧老师锐评华晨宇、单依纯、胡彦斌、那英live现场",
+        "url": "https://www.bilibili.com/video/BV1wFkXzGEsa",
+        "desc": "",
+        "rank": 16,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "歌剧老师锐评华晨宇、单依纯、胡彦斌、那英live现场",
+        "content": "歌剧老师锐评华晨宇、单依纯、胡彦斌、那英live现场",
+        "bvid": "BV1wFkXzGEsa",
+        "author": "铁豆钢蛋",
+        "duration": "94:10",
+        "cover": "//i1.hdslb.com/bfs/archive/9778a02788c4803b3220ae459a8f7aa6557459a4.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1wFkXzGEsa&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "华语乐坛四大神级舞台REACTION"
+      },
+      {
+        "title": "澳洲赶海·第1集：这犁头鳐还没找到，海豹就先来抢我的鱼，在往水下一看，居然还有3只鲨鱼在我脚底下······",
+        "url": "https://www.bilibili.com/video/BV1dPkxz9Eo7",
+        "desc": "",
+        "rank": 17,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1dPkxz9Eo7",
+        "author": "OK哥环球探海记",
+        "duration": "26:53",
+        "cover": "//i2.hdslb.com/bfs/archive/e2f7079f9a86d450df7ca8133d8453a5b6791d91.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1dPkxz9Eo7&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "OK哥澳洲赶海竟遇心机海豹"
+      },
+      {
+        "title": "《原神》特别公益行动纪录短片-「信」",
+        "url": "https://www.bilibili.com/video/BV1vjkXzhEKC",
+        "desc": "",
+        "rank": 18,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "童年有那么多值得高兴的事， 但也有一些心事，等待被听见。 —————— 2026年9月，《原神》发起特别公益行动「拾音邮局」，向中国儿童少年基金会捐赠人民币100万元，支持开展「共同成长计划」困境儿童关爱公益项目。 截至目前，张家界市永定区、慈利县的6个「拾音邮局」主题儿童关爱服务阵地已全部建成投用，阵地内配置了新的桌椅、书籍和文体用品，供孩子们学习、活动。今年10月，项目还组织孩子们前往长沙开展研学实践，走进湖南省博物馆、省科技馆和隆平水稻博物馆，也登上橘子洲、到访韶山，在新的风景里认识世界。 与此同时",
+        "content": "童年有那么多值得高兴的事， 但也有一些心事，等待被听见。 —————— 2026年9月，《原神》发起特别公益行动「拾音邮局」，向中国儿童少年基金会捐赠人民币100万元，支持开展「共同成长计划」困境儿童关爱公益项目。 截至目前，张家界市永定区、慈利县的6个「拾音邮局」主题儿童关爱服务阵地已全部建成投用，阵地内配置了新的桌椅、书籍和文体用品，供孩子们学习、活动。今年10月，项目还组织孩子们前往长沙开展研学实践，走进湖南省博物馆、省科技馆和隆平水稻博物馆，也登上橘子洲、到访韶山，在新的风景里认识世界。 与此同时",
+        "bvid": "BV1vjkXzhEKC",
+        "author": "原神",
+        "duration": "7:26",
+        "cover": "//i0.hdslb.com/bfs/archive/4bb03e8a4c2f947fef8dd49d7e2f03c2a1bad2ff.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1vjkXzhEKC&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "原神公益纪录短片"
+      },
+      {
         "title": "两个多月调查，终于取得证据",
         "url": "https://www.bilibili.com/video/BV1TUkQzSErX",
         "desc": "",
-        "rank": 14,
+        "rank": 19,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
@@ -350,58 +430,58 @@
         "hotTitle": "UP主渔猎齐哥调查企业偷排废液"
       },
       {
-        "title": "十年之约，一集上头！尸体从天而降，韩国悬疑天花板回来了！万字细嗦《信号》第二季第一期 包含；剧情、细节、镜头语言、案件解析等",
-        "url": "https://www.bilibili.com/video/BV1myCczVEvD",
+        "title": "震撼细节！全面破解灵笼隐藏伏笔！【灵笼·落子无悔】逐帧解析",
+        "url": "https://www.bilibili.com/video/BV1ypCTzXENC",
         "desc": "",
-        "rank": 15,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "十年之约，一集上头！尸体从天而降，韩国悬疑天花板回来了！万字细嗦《信号》第二季第一期 包含；剧情、细节、镜头语言、案件解析等",
-        "content": "十年之约，一集上头！尸体从天而降，韩国悬疑天花板回来了！万字细嗦《信号》第二季第一期 包含；剧情、细节、镜头语言、案件解析等",
-        "bvid": "BV1myCczVEvD",
-        "author": "不善言辞的秃秃",
-        "duration": "31:41",
-        "cover": "//i0.hdslb.com/bfs/archive/c62f7e29e6c5ba0b4bbba557880451ef21ac0a67.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1myCczVEvD&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "高分悬疑剧信号时隔十年回归"
-      },
-      {
-        "title": "中国公民纽约地铁遇害 两名嫌疑人被控谋杀",
-        "url": "https://www.bilibili.com/video/BV1EvkZzXEdz",
-        "desc": "",
-        "rank": 16,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "美国纽约市布鲁克林地区检察官埃里克·冈萨雷斯7日对媒体表示，当地一个大陪审团当日决定起诉纽约地铁中国公民遇害案中一名17岁嫌疑人，罪名包括谋杀、过失杀人和袭击等。 冈萨雷斯说，大陪审团在听取最新证据及中国公民梁杰财被认定死于他杀这一消息后，升级了对嫌疑人的指控。 这名嫌疑人预计将在14日出庭，纽约检方正寻求以成人身份对其提起诉讼。 据多家美国媒体7日报道，纽约市法律事务局指控该案中本月3日满13岁的嫌疑人犯有二级谋杀和过失杀人罪，对另一名15岁嫌疑人的指控则包括袭击未遂、盗用交通服务和三级恐吓。",
-        "content": "美国纽约市布鲁克林地区检察官埃里克·冈萨雷斯7日对媒体表示，当地一个大陪审团当日决定起诉纽约地铁中国公民遇害案中一名17岁嫌疑人，罪名包括谋杀、过失杀人和袭击等。 冈萨雷斯说，大陪审团在听取最新证据及中国公民梁杰财被认定死于他杀这一消息后，升级了对嫌疑人的指控。 这名嫌疑人预计将在14日出庭，纽约检方正寻求以成人身份对其提起诉讼。 据多家美国媒体7日报道，纽约市法律事务局指控该案中本月3日满13岁的嫌疑人犯有二级谋杀和过失杀人罪，对另一名15岁嫌疑人的指控则包括袭击未遂、盗用交通服务和三级恐吓。",
-        "bvid": "BV1EvkZzXEdz",
-        "author": "新华社",
-        "duration": "0:33",
-        "cover": "//i1.hdslb.com/bfs/archive/0f44848f2536ec3d39ba3046eda4f2b3a2b56a28.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1EvkZzXEdz&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "袭击华人厨师两嫌疑人被控谋杀罪"
-      },
-      {
-        "title": "【预测】27考研线代12分大题",
-        "url": "https://www.bilibili.com/video/BV1LjkXzhEFc",
-        "desc": "",
-        "rank": 17,
+        "rank": 20,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
         "content": "",
-        "bvid": "BV1LjkXzhEFc",
-        "author": "考研数学张宇官方",
-        "duration": "14:13",
-        "cover": "//i1.hdslb.com/bfs/archive/9b9c5cff9063c0b80b25eda975eec018d3415f63.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1LjkXzhEFc&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "张宇考研数学线代大题预测"
+        "bvid": "BV1ypCTzXENC",
+        "author": "利维坦mY",
+        "duration": "14:33",
+        "cover": "//i1.hdslb.com/bfs/archive/04396eb90ac9e086540014b62b3ad3fe61f87c0b.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ypCTzXENC&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "灵笼落子无悔前瞻PV隐藏细节"
+      },
+      {
+        "title": "“股神”和爱泼斯坦有联系？揭秘巴菲特的两重面相！【乌鸦校尉】",
+        "url": "https://www.bilibili.com/video/BV1B2kDzwECu",
+        "desc": "",
+        "rank": 21,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "巴菲特死了，他真是“资本界的道德楷模”吗？",
+        "content": "巴菲特死了，他真是“资本界的道德楷模”吗？",
+        "bvid": "BV1B2kDzwECu",
+        "author": "乌鸦校尉CaptainWuya",
+        "duration": "16:4",
+        "cover": "//i0.hdslb.com/bfs/archive/42b7be4fa5d478db3f339517f9cfc723f04a1199.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1B2kDzwECu&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "揭秘股神巴菲特的双面争议"
+      },
+      {
+        "title": "考研政治一页纸（2小时速成选择）",
+        "url": "https://www.bilibili.com/video/BV1Vkk9zaEjG",
+        "desc": "",
+        "rank": 22,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "看完此视频选择保底40分，视频所用文件《帕拉迪宇》自取",
+        "content": "看完此视频选择保底40分，视频所用文件《帕拉迪宇》自取",
+        "bvid": "BV1Vkk9zaEjG",
+        "author": "澄潇宇",
+        "duration": "154:42",
+        "cover": "//i1.hdslb.com/bfs/archive/1bfc720a7f80818a9965cffe1a1b3b5019c41a56.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Vkk9zaEjG&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "考研政治选择题2h速成"
       },
       {
         "title": "【IGN】TGA 2026「玩家之声奖」第三轮提名名单",
         "url": "https://www.bilibili.com/video/BV1iwkZzLEVM",
         "desc": "",
-        "rank": 18,
+        "rank": 23,
         "kind": "video",
         "platform": "bilibili",
         "description": "TGA 2026「玩家之声奖」入围第三轮的5款提名游戏现已公布，投票通道也已经同步开启。颁奖活动将于北京时间12月11日早上8点30分开始。",
@@ -417,7 +497,7 @@
         "title": "连Lean证明都没公布，就急着宣布攻克ABC猜想？难道又是为了救市？",
         "url": "https://www.bilibili.com/video/BV1ufkZzTEMY",
         "desc": "",
-        "rank": 19,
+        "rank": 24,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
@@ -433,7 +513,7 @@
         "title": "官方吐槽？吐血整理40名角色小传！一口气认清《复联5》所有英雄！【漫威|半吊影人】",
         "url": "https://www.bilibili.com/video/BV1wTkRzLE73",
         "desc": "",
-        "rank": 20,
+        "rank": 25,
         "kind": "video",
         "platform": "bilibili",
         "description": "所有《复联5》官方确认的英雄故事",
@@ -446,138 +526,42 @@
         "hotTitle": "40名复联5登场角色故事线梳理"
       },
       {
-        "title": "澳洲赶海·第1集：这犁头鳐还没找到，海豹就先来抢我的鱼，在往水下一看，居然还有3只鲨鱼在我脚底下······",
-        "url": "https://www.bilibili.com/video/BV1dPkxz9Eo7",
-        "desc": "",
-        "rank": 21,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1dPkxz9Eo7",
-        "author": "OK哥环球探海记",
-        "duration": "26:53",
-        "cover": "//i2.hdslb.com/bfs/archive/e2f7079f9a86d450df7ca8133d8453a5b6791d91.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1dPkxz9Eo7&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "OK哥澳洲赶海竟遇心机海豹"
-      },
-      {
-        "title": "Everyone deserves to make it home #WeAreJacky",
-        "url": "https://www.bilibili.com/video/BV1hFkQzpEEM",
-        "desc": "",
-        "rank": 22,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1hFkQzpEEM",
-        "author": "歐陽靖MCJin",
-        "duration": "1:13",
-        "cover": "//i1.hdslb.com/bfs/archive/645d0767c38fba65269675ecd8abab48d1948733.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1hFkQzpEEM&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "欧阳靖为遇袭华人厨师发声"
-      },
-      {
-        "title": "G.E.M.邓紫棋【任天堂】MV（官方｜4K超清）",
-        "url": "https://www.bilibili.com/video/BV1W3CGziEyk",
-        "desc": "",
-        "rank": 23,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "世界越糟糕，她越想要活得精彩。 与其抱怨，不如把它当作人生游戏体验包。 G.E.M.邓紫棋 全新创作专辑第二主打《任天堂》 无论放眼世界，还是聚焦生活，事与愿违的事情总不少见。 但改变不了环境，就改变自己的心境。 如果人生是一场游戏，快乐，为什么非要等到生活如意之时？ 「我活在我的任天堂，人生不过游戏一场。」 这一次，G.E.M.邓紫棋邀请你，带着一点玩心与豁达，重新面对自己的人生。手上的牌未必能选，怎样出牌，却仍然有你的份。纵然身处不如意的世界，换上一双发现美好的眼睛，总能在伸手可及之处，捡到「金",
-        "content": "世界越糟糕，她越想要活得精彩。 与其抱怨，不如把它当作人生游戏体验包。 G.E.M.邓紫棋 全新创作专辑第二主打《任天堂》 无论放眼世界，还是聚焦生活，事与愿违的事情总不少见。 但改变不了环境，就改变自己的心境。 如果人生是一场游戏，快乐，为什么非要等到生活如意之时？ 「我活在我的任天堂，人生不过游戏一场。」 这一次，G.E.M.邓紫棋邀请你，带着一点玩心与豁达，重新面对自己的人生。手上的牌未必能选，怎样出牌，却仍然有你的份。纵然身处不如意的世界，换上一双发现美好的眼睛，总能在伸手可及之处，捡到「金",
-        "bvid": "BV1W3CGziEyk",
-        "author": "GEM鄧紫棋",
-        "duration": "3:40",
-        "cover": "//i0.hdslb.com/bfs/archive/200dc52453a5071939b418b59af39eada40d7298.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1W3CGziEyk&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "邓紫棋新歌任天堂MV"
-      },
-      {
-        "title": "北方大雪纷飞，南方30°C开空调？！今年冬天咋回事？【主播说三农】",
-        "url": "https://www.bilibili.com/video/BV1PwkRzUEbt",
-        "desc": "",
-        "rank": 24,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1PwkRzUEbt",
-        "author": "央视农业",
-        "duration": "2:36",
-        "cover": "//i1.hdslb.com/bfs/archive/201b97b793fa4d5e99cd5ec1e47d4e83d2d9538d.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1PwkRzUEbt&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "为何今冬南北气候差异这么大"
-      },
-      {
-        "title": "我去了趟琉球，怎么到处都是汉字啊？？",
-        "url": "https://www.bilibili.com/video/BV1ezkhzKECA",
-        "desc": "",
-        "rank": 25,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "琉球篇剪完了。汉字文化圈本算小众，琉球就更冷门了，我对这期视频数据不抱很大希望。但一年半前既然夸下海口要做这个完全没有自媒体涉猎的系列——于是再困难(哪怕几乎接不到商单），也竭尽所能把视频拍好。回顾这段漫长的旅途，从越南到韩国，从日本到琉球，我足矣讲对得起观众，亦无愧于良心。诸君可以奖励我两个不要钱的硬币吗？ 今年好累啊，真是做了好多内容呀！鉴赏了《种树郭橐驼传》《病梅馆记》朝鲜汉诗、日本汉诗、琉球汉诗，也原创了《冲天歌》《过广岛咏怀》《没有记忆的海屿》等拙作。或许都不赖吧？ 上个月我27岁了，我已经比王",
-        "content": "琉球篇剪完了。汉字文化圈本算小众，琉球就更冷门了，我对这期视频数据不抱很大希望。但一年半前既然夸下海口要做这个完全没有自媒体涉猎的系列——于是再困难(哪怕几乎接不到商单），也竭尽所能把视频拍好。回顾这段漫长的旅途，从越南到韩国，从日本到琉球，我足矣讲对得起观众，亦无愧于良心。诸君可以奖励我两个不要钱的硬币吗？ 今年好累啊，真是做了好多内容呀！鉴赏了《种树郭橐驼传》《病梅馆记》朝鲜汉诗、日本汉诗、琉球汉诗，也原创了《冲天歌》《过广岛咏怀》《没有记忆的海屿》等拙作。或许都不赖吧？ 上个月我27岁了，我已经比王",
-        "bvid": "BV1ezkhzKECA",
-        "author": "有山先生",
-        "duration": "31:52",
-        "cover": "//i2.hdslb.com/bfs/archive/9f097084a5af3086616599ca4d3f17a237b4c06d.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ezkhzKECA&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "琉球为什么到处都是汉字"
-      },
-      {
-        "title": "【独家稿件】海天向苍穹｜2026第十六届珠海航展飞行表演纪实片",
-        "url": "https://www.bilibili.com/video/BV1JskQzKEHC",
+        "title": "【亚某爆料时间】参与活动免费获取，【海月-绮幕星辉】新皮肤爆料！奇迹启幕，魔法降临",
+        "url": "https://www.bilibili.com/video/BV1mikozAEXw",
         "desc": "",
         "rank": 26,
         "kind": "video",
         "platform": "bilibili",
-        "description": "勇士飞行表演队舱内视角上线！跟随飞行员视野，沉浸式体验特技机动、穿云掠海，电影级镜头，感受战机划破海天的磅礴力量。 片中相关数据信息取自公开渠道，仅供影像观赏参考。",
-        "content": "勇士飞行表演队舱内视角上线！跟随飞行员视野，沉浸式体验特技机动、穿云掠海，电影级镜头，感受战机划破海天的磅礴力量。 片中相关数据信息取自公开渠道，仅供影像观赏参考。",
-        "bvid": "BV1JskQzKEHC",
-        "author": "云上天镜SpaceLens",
-        "duration": "3:10",
-        "cover": "//i0.hdslb.com/bfs/archive/016e1bc4278146101d57b77fc3ac9b81e071e292.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1JskQzKEHC&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "珠海航展飞行表演纪实片"
+        "description": "参与活动免费获取！【海月-绮幕星辉】全新皮肤爆料来啦~当马戏团剧场帷幕缓缓拉开，海月化身万众瞩目的魔术师，牵引着指尖流光璀璨的水晶蝴蝶，在阵阵欢呼中带来魔法与奇迹！一起来看看爆料吧~ 【角色设计】 以奇幻的马戏团演出为灵感，我们为海月打造了神秘优雅的全新形象。 配色：整体以蓝色与白色为基底，点缀鲜亮的红色，冷暖相撞，极具视觉张力。鎏金色勾勒边缘，质感华丽。 服饰：经典的红心、菱格等扑克牌元素融入短款礼服，燕尾衣摆飘逸轻盈。精致小巧的礼帽下，一头长发如瀑布倾泻。灵动的翎羽发饰，振翅欲飞。 武器：以一顶魔",
+        "content": "参与活动免费获取！【海月-绮幕星辉】全新皮肤爆料来啦~当马戏团剧场帷幕缓缓拉开，海月化身万众瞩目的魔术师，牵引着指尖流光璀璨的水晶蝴蝶，在阵阵欢呼中带来魔法与奇迹！一起来看看爆料吧~ 【角色设计】 以奇幻的马戏团演出为灵感，我们为海月打造了神秘优雅的全新形象。 配色：整体以蓝色与白色为基底，点缀鲜亮的红色，冷暖相撞，极具视觉张力。鎏金色勾勒边缘，质感华丽。 服饰：经典的红心、菱格等扑克牌元素融入短款礼服，燕尾衣摆飘逸轻盈。精致小巧的礼帽下，一头长发如瀑布倾泻。灵动的翎羽发饰，振翅欲飞。 武器：以一顶魔",
+        "bvid": "BV1mikozAEXw",
+        "author": "王者荣耀",
+        "duration": "2:58",
+        "cover": "//i0.hdslb.com/bfs/archive/b6912a986a505badf5c9ac80c43a0f993c9a1dab.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1mikozAEXw&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "海月绮幕星辉新皮肤"
       },
       {
-        "title": "歌剧老师锐评华晨宇、单依纯、胡彦斌、那英live现场",
-        "url": "https://www.bilibili.com/video/BV1wFkXzGEsa",
+        "title": "感激相遇，家人们有缘再见！",
+        "url": "https://www.bilibili.com/video/BV1QjkDzQEoq",
         "desc": "",
         "rank": 27,
         "kind": "video",
         "platform": "bilibili",
-        "description": "歌剧老师锐评华晨宇、单依纯、胡彦斌、那英live现场",
-        "content": "歌剧老师锐评华晨宇、单依纯、胡彦斌、那英live现场",
-        "bvid": "BV1wFkXzGEsa",
-        "author": "铁豆钢蛋",
-        "duration": "94:10",
-        "cover": "//i1.hdslb.com/bfs/archive/9778a02788c4803b3220ae459a8f7aa6557459a4.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1wFkXzGEsa&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "华语乐坛四大神级舞台REACTION"
-      },
-      {
-        "title": "逐帧解析！《蜘蛛侠：超越宇宙》预告43个彩蛋细节！更多蜘蛛侠登场，惨烈牺牲？",
-        "url": "https://www.bilibili.com/video/BV1KwkfzNECA",
-        "desc": "",
-        "rank": 28,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "《蜘蛛侠：超越宇宙》预告",
-        "content": "《蜘蛛侠：超越宇宙》预告",
-        "bvid": "BV1KwkfzNECA",
-        "author": "超英队长",
-        "duration": "7:25",
-        "cover": "//i1.hdslb.com/bfs/archive/bce1adc40e72167a9f028b23df655021bb81529b.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1KwkfzNECA&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "蜘蛛侠超越宇宙预告有哪些彩蛋"
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1QjkDzQEoq",
+        "author": "李白给__",
+        "duration": "5:58",
+        "cover": "//i1.hdslb.com/bfs/archive/a74aafad0bb19129eceff62e610f0cdb706a3167.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1QjkDzQEoq&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "UP主李白给宣布退网"
       },
       {
         "title": "麻了英国想公投入欧",
         "url": "https://www.bilibili.com/video/BV1JMkRzyEjW",
         "desc": "",
-        "rank": 29,
+        "rank": 28,
         "kind": "video",
         "platform": "bilibili",
         "description": "本视频提及事件以及信息来源如下： 《“脱欧”公投十年后，多数英国人给出“差评”》来自：新华网（云南网转载），2026-06-22 14:54:56发布 《脱欧十年，英国经济能否走出“长期阴影”？》来自：环球时报，2026-06-26 06:53发布 《英首相伯纳姆反思：“脱欧”像“皇帝的新衣”》来自：CCTV国际时讯，2026-11-17 15:14发布 《“脱欧”公投十年，英国首相说“亏了”》来自：环球时报，2026-11-18 07:26发布 《闪评｜英欧峰会前 伯纳姆为何谈“脱欧”失大于得？》来自：",
@@ -590,20 +574,36 @@
         "hotTitle": "英国脱欧十年后悔了吗"
       },
       {
-        "title": "感激相遇，家人们有缘再见！",
-        "url": "https://www.bilibili.com/video/BV1QjkDzQEoq",
+        "title": "厉娜再提经济损失，许飞画地为牢？友情综艺为何变成审判庭？《后会友期》雪山对谈深度分析",
+        "url": "https://www.bilibili.com/video/BV1tCkSzLEQy",
+        "desc": "",
+        "rank": 29,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "有情人修无情道",
+        "content": "有情人修无情道",
+        "bvid": "BV1tCkSzLEQy",
+        "author": "进击的空空",
+        "duration": "26:48",
+        "cover": "//i1.hdslb.com/bfs/archive/492454d6fded68f87307a8826c10694e24b4ccc1.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1tCkSzLEQy&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "许飞厉娜友情线为何变味"
+      },
+      {
+        "title": "“Speed撕破了韩国爱豆闯中的遮羞布”？韩国人怎么评价甲亢哥三个月练出流利中文！ 雅贤 柳智敏",
+        "url": "https://www.bilibili.com/video/BV17bkQzYEtN",
         "desc": "",
         "rank": 30,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1QjkDzQEoq",
-        "author": "李白给__",
-        "duration": "5:58",
-        "cover": "//i1.hdslb.com/bfs/archive/a74aafad0bb19129eceff62e610f0cdb706a3167.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1QjkDzQEoq&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "UP主李白给宣布退网"
+        "description": "素材若有问题会修改/문제시 삭제",
+        "content": "素材若有问题会修改/문제시 삭제",
+        "bvid": "BV17bkQzYEtN",
+        "author": "辉锅_",
+        "duration": "4:7",
+        "cover": "//i1.hdslb.com/bfs/archive/2019418e2416c04aac0438428242fcd865353050.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV17bkQzYEtN&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "甲亢哥学中文3个月成果如何"
       }
     ],
     "qbitai": [
@@ -960,6 +960,56 @@
         "rank": 5
       },
       {
+        "title": "何立峰会见美国默沙东公司董事会主席兼首席执行官戴福睿",
+        "url": "https://m.36kr.com/newsflashes/4103519922226948",
+        "desc": "中共中央政治局委员、国务院副总理何立峰12月8日下午在人民大会堂会见美国默沙东公司董事会主席兼首席执行官戴福睿。何立峰表示，中美两国元首深圳会晤就落实中美建设性战略稳定关系作出新的战略指引，为双边经贸关系和国际经贸合作注入稳定性和确定性。当前中国正稳步扩大高水平对外开放，欢迎包括默沙东公司在内的美资企业把握中国发展机遇，深化互利合作，为推动中美经贸合作继续发挥积极作用。戴福睿表示，中国医药产业创新活跃、市场前景广阔，愿继续深耕中国市场，拓展务实合作。（新华社）",
+        "cover": "",
+        "date": 1796730979628,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
+        "title": "奥普光电：拟投资7亿元建设高端装备智能制造园区项目",
+        "url": "https://m.36kr.com/newsflashes/4103475904759305",
+        "desc": "36氪获悉，奥普光电公告，公司与长春经济技术开发区管理委员会签订投资协议书，投资建设高端装备智能制造园区项目，计划总投资不超过7亿元。项目购地6.6万平方米，建设集精密加工、光电装调、检测验证和质量控制于一体的高端智能制造基地，预计2028年12月完工，2029年初开始正式运营。本次投资旨在提升产能、满足市场需求，资金来源为自有资金加自筹资金，尚处于筹备阶段，对公司本年度经营业绩不会产生重大影响。",
+        "cover": "",
+        "date": 1796730683000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 7
+      },
+      {
+        "title": "神州信息：拟向全资子公司增资12亿元",
+        "url": "https://m.36kr.com/newsflashes/4103504905324289",
+        "desc": "36氪获悉，神州信息公告，公司为增强全资子公司神州数码系统集成服务有限公司资本实力和市场竞争优势，拟以自有资金对其增资12亿元。增资完成后，系统集成公司注册资本将由8亿元增至20亿元，公司仍持有其100%股权。本次增资已获董事会审议通过，无需提交股东会审议，不涉及关联交易，不构成重大资产重组。",
+        "cover": "",
+        "date": 1796730536000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 8
+      },
+      {
+        "title": "东山精密：拟51亿元投建总部及光电集群项目",
+        "url": "https://m.36kr.com/newsflashes/4103511178053127",
+        "desc": "36氪获悉，东山精密公告，公司与苏州市吴中区人民政府签署合作框架协议，拟在吴中区规划布局集团总部及光电集群项目，预计总投资目标约51亿元。项目包括集团总部项目约8亿元、光模块项目约10亿元、光芯片项目约10亿元、维信电子扩产项目约2亿美元，以及参与设立总规模约10亿元的CVC产业投资基金。",
+        "cover": "",
+        "date": 1796730445926,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 9
+      },
+      {
+        "title": "荣盛发展：股票收盘价首次低于1元，存在可能因股价低于面值被终止上市的风险",
+        "url": "https://m.36kr.com/newsflashes/4103475229148679",
+        "desc": "36氪获悉，荣盛发展公告，公司股票于2026年12月8日收盘价为0.95元/股，自该日起首次低于人民币1元。根据深交所股票上市规则，若连续二十个交易日收盘价均低于1元，深交所将终止其股票上市交易。公司股票存在可能因股价低于面值被终止上市的风险。",
+        "cover": "",
+        "date": 1796730164000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 10
+      },
+      {
         "title": "阿莱德：拟收购源宝精密60%股权构成重大资产重组，标的公司主营光模块壳体等",
         "url": "https://m.36kr.com/newsflashes/4103502451001091",
         "desc": "36氪获悉，阿莱德公告，公司拟通过支付现金受让及增资方式取得惠州市源宝精密五金压铸有限公司60%股权及控制权，本次交易的总价格为3.6亿元。交易完成后源宝精密将成为公司控股子公司。本次交易构成重大资产重组。标的公司主营光模块壳体、连接器结构件等锌合金、铝合金精密金属结构件的研发、生产与销售，客户包括A集团、海信集团、索尔思、泰科电子、中航光电等光通信及连接器领域知名企业。本次交易完成后，上市公司的业务布局将进一步涵盖功能材料及精密金属结构散热件，形成导热、电磁屏蔽材料与光模块壳体、结构散热件等产品共同发展的产品体系。",
@@ -967,7 +1017,7 @@
         "date": 1796729913269,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 11
       },
       {
         "title": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开",
@@ -977,7 +1027,7 @@
         "date": 1796729872241,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 12
       },
       {
         "title": "行云科技：签订日常经营Token销售框架协议",
@@ -987,7 +1037,7 @@
         "date": 1796729798599,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 13
       },
       {
         "title": "华测导航：拟1亿元-1.5亿元回购公司股份，回购价不超27元/股",
@@ -997,7 +1047,7 @@
         "date": 1796729581000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 14
       },
       {
         "title": "强生预计创新药业务2032年年销售额突破1000亿美元",
@@ -1007,7 +1057,7 @@
         "date": 1796729571767,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 15
       },
       {
         "title": "强生2027年调整后每股收益预计为10.90至11.10美元，低于市场预期的11.55美元",
@@ -1017,7 +1067,7 @@
         "date": 1796729530177,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 16
       },
       {
         "title": "招商蛇口：11月签约销售金额138.03亿元",
@@ -1027,7 +1077,7 @@
         "date": 1796729343950,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 17
       },
       {
         "title": "字节跳动组织调整，打造以产品技术驱动的职能型组织",
@@ -1037,7 +1087,7 @@
         "date": 1796729031957,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 18
       },
       {
         "title": "空客预计到2045年中国航空服务市场规模将实现翻倍增长",
@@ -1047,7 +1097,7 @@
         "date": 1796729012000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 19
       },
       {
         "title": "威派格：拟4.34亿元收购臻璟新材64.29%股权，标的公司主营陶瓷基板等第三代氮化物导热材料",
@@ -1057,7 +1107,7 @@
         "date": 1796728771000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 20
       },
       {
         "title": "腾讯云：2027年1月1日起，TDSQL Boundless内存及存储调价",
@@ -1067,7 +1117,7 @@
         "date": 1796728141006,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 21
       },
       {
         "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激与欧委会贸易和经济安全总司副总司长雷东内开展经贸磋商",
@@ -1077,7 +1127,7 @@
         "date": 1796727810047,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 22
       },
       {
         "title": "三星新材：关停控股子公司国华金泰光伏玻璃部分生产线",
@@ -1087,7 +1137,7 @@
         "date": 1796727787000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 23
       },
       {
         "title": "摩根大通正与多家人工智能企业洽谈，接入个人智能代理，实现信用卡支付",
@@ -1097,7 +1147,7 @@
         "date": 1796727532000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 24
       },
       {
         "title": "迪拜航空确认订购150架空客A321neo飞机，订单总值240亿美元",
@@ -1107,65 +1157,15 @@
         "date": 1796727382578,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
-      },
-      {
-        "title": "中科飞测：科创半导体ETF华夏12月1日至12月7日增持353.06万股，持股比例增至6%",
-        "url": "https://m.36kr.com/newsflashes/4103458597160710",
-        "desc": "36氪获悉，中科飞测公告，公司于2026年12月8日收到华夏基金管理有限公司出具的《股份权益变动情况告知函》。华夏基金旗下科创半导体ETF华夏于2026年12月1日至12月7日通过集中竞价方式增持公司股份合计353.06万股，增持比例1%，变动后持股数量为2113.32万股，占公司总股本比例为6.00%。",
-        "cover": "",
-        "date": 1796727236643,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "国产电力心脏全球爆单",
-        "url": "https://m.36kr.com/newsflashes/4103435978557188",
-        "desc": "今年，随着全球AI算力需求爆发、数据中心建设提速，“变压器”这个传统电力设备成了“香饽饽”。算力中心、超算集群建设全面提速，作为“电力心脏”的变压器肩负重任。数据显示，今年前十个月，我国变压器出口总值为642亿元，同比增长23%。今年以来，中国电力装备的出口结构不断升级，不再只靠性价比取胜，而是靠创新能力和高附加值赢得市场。中国电力企业联合会秘书长郝英杰表示，我国已构建起垂直整合、高效协同的变压器产业集群，产能约占全球六成，是全球第一大变压器生产国。 （央视财经）",
-        "cover": "",
-        "date": 1796727230000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "中国石化：回购537.6万股H股 拟用于注销",
-        "url": "https://m.36kr.com/newsflashes/4103419464664838",
-        "desc": "36氪获悉，中国石化公告，公司于2026年12月8日通过港交所回购537.6万股H股，回购价格区间为每股4.46港元至4.50港元，支付总金额约2411.24万港元，所回购股份拟用于注销。本次回购系根据2026年5月13日股东大会授予的回购授权实施，该授权允许公司最多回购23.78亿股股份，截至目前已累计回购1.87亿股。",
-        "cover": "",
-        "date": 1796726816000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "相关方辟谣Seedance 3.0“首发权”：不存在“二选一” 即梦等多平台均接入阿里模型",
-        "url": "https://m.36kr.com/newsflashes/4103433280570883",
-        "desc": "一位负责Seedance的销售经理回应称，Seedance系列模型面向客户的API服务都是统一时间上线开放，并不存在面向特定客户的“首发权”，所以也不可能有基于首发权的独家合作要求。“Seedance 3.0确实关注度很高，很多客户来咨询，但目前确实没有这方面的独家合作。”该销售经理表示。查阅多个主流视频Agent平台发现，多个平台已上线HappyWan，并未受到“二选一”传闻影响。甚至字节旗下的即梦AI，也第一时间宣布接入HappyWan。所谓“狙击HappyWan”并不成立。（21财经）",
-        "cover": "",
-        "date": 1796726645000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 24
-      },
-      {
-        "title": "招商轮船：拟投资不超50亿元建造9艘集装箱船舶",
-        "url": "https://m.36kr.com/newsflashes/4103418560333571",
-        "desc": "36氪获悉，招商轮船公告，公司董事会同意下属控股子公司安通控股通过公开采购方式投资建造9艘集装箱船舶，其中5艘6000TEU型、4艘4300TEU型，投资总额拟不超过50亿元。",
-        "cover": "",
-        "date": 1796726224000,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 25
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796730070202,
-    "bilibili": 1796729137069,
-    "qbitai": 1796701293400,
-    "36kr": 1796701293827
+    "thepaper": 1796730970372,
+    "bilibili": 1796730978938,
+    "qbitai": 1796702193880,
+    "36kr": 1796702194288
   },
   "failures": {}
 }
