@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:56:32Z",
+  "updatedAt": "2026-12-09T01:11:38Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+        "url": "https://www.qbitai.com/2026/12/516148.html",
+        "desc": "全球大模型代码能力强弱分化明显",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/article-image-1-2.jpg",
+        "date": "2026-12-09T17:03:07",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
         "url": "https://www.qbitai.com/2026/12/516144.html",
         "desc": "代码能力专项TOP10 国模仅剩MiniMax M4",
@@ -615,7 +625,7 @@
         "date": "2026-12-09T16:49:09",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
@@ -625,7 +635,7 @@
         "date": "2026-12-09T16:26:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
@@ -635,7 +645,7 @@
         "date": "2026-12-09T14:37:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "千问创作上线HappyWan，首次生成限时免费",
@@ -645,7 +655,7 @@
         "date": "2026-12-09T10:36:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
@@ -655,7 +665,7 @@
         "date": "2026-12-08T23:42:49",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
@@ -665,7 +675,7 @@
         "date": "2026-12-08T23:31:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "倒计时1天！明天一起MEET2027！",
@@ -675,7 +685,7 @@
         "date": "2026-12-08T18:33:26",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
@@ -685,7 +695,7 @@
         "date": "2026-12-08T16:12:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
@@ -695,7 +705,7 @@
         "date": "2026-12-08T13:59:40",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
@@ -705,7 +715,7 @@
         "date": "2026-12-08T10:58:28",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
@@ -715,7 +725,7 @@
         "date": "2026-12-08T10:51:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
@@ -725,7 +735,7 @@
         "date": "2026-12-08T10:50:12",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
@@ -735,7 +745,7 @@
         "date": "2026-12-08T10:39:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
@@ -745,7 +755,7 @@
         "date": "2026-12-08T10:34:04",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
@@ -755,7 +765,7 @@
         "date": "2026-12-08T09:01:02",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
@@ -765,7 +775,7 @@
         "date": "2026-12-08T08:50:07",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
@@ -775,7 +785,7 @@
         "date": "2026-12-07T18:21:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
@@ -785,7 +795,7 @@
         "date": "2026-12-07T17:22:45",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "评测，正在成为端侧AI的“最后一公里”",
@@ -795,7 +805,7 @@
         "date": "2026-12-07T16:03:39",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
@@ -805,7 +815,7 @@
         "date": "2026-12-07T15:47:59",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "就在周三！MEET2027就要来了！",
@@ -815,7 +825,7 @@
         "date": "2026-12-07T15:26:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
@@ -825,7 +835,7 @@
         "date": "2026-12-07T15:21:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
@@ -835,7 +845,7 @@
         "date": "2026-12-07T14:21:22",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
@@ -845,7 +855,7 @@
         "date": "2026-12-07T12:55:49",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
@@ -855,7 +865,7 @@
         "date": "2026-12-07T11:48:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
@@ -865,7 +875,7 @@
         "date": "2026-12-07T11:47:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
@@ -875,7 +885,7 @@
         "date": "2026-12-07T11:25:08",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
@@ -885,7 +895,7 @@
         "date": "2026-12-06T12:13:24",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
@@ -893,16 +903,6 @@
         "desc": "皮衣换成了夹克，没变的是面临的危机。",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/article-image-8-8.png",
         "date": "2026-12-06T12:01:42",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
-        "url": "https://www.qbitai.com/2026/12/515577.html",
-        "desc": "",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/4b4fae81b59b9cd37f9240b6cd632022-scaled-e1796489795433.jpeg",
-        "date": "2026-12-06T00:56:54",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -914,17 +914,17 @@
         "url": "https://m.36kr.com/p/4104721621370632",
         "desc": "",
         "cover": "https://img.36krcdn.com/hsossms/20261209/v2_e8eb073d05024757a22172a495c9cc1a@000000@ai_oswg379614oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
-        "date": 1796805524110,
+        "date": 1796807098150,
         "platform": "36kr",
         "kind": "article",
         "rank": 1
       },
       {
-        "title": "开打价格战，大厂扎堆争抢陪诊生意",
-        "url": "https://m.36kr.com/p/4104457843099140",
+        "title": "天下没有免费的巴菲特",
+        "url": "https://m.36kr.com/p/4104653735855617",
         "desc": "",
-        "cover": "https://img.36krcdn.com/hsossms/20261209/v2_44e68cee171743ef9bcf9ea05902a9da@000000@ai_oswg283923oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
-        "date": 1796789658966,
+        "cover": "https://img.36krcdn.com/hsossms/20261209/v2_a0c7dc0b5e1e4d8bb2f06651376bf479@5888275@ai_oswg992860oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
+        "date": 1796807098150,
         "platform": "36kr",
         "kind": "article",
         "rank": 2
@@ -940,14 +940,54 @@
         "rank": 3
       },
       {
-        "title": "字节组织巨震，一切都指向“在AI上必须要赢”",
-        "url": "https://m.36kr.com/p/4104383594759937",
+        "title": "开打价格战，大厂扎堆争抢陪诊生意",
+        "url": "https://m.36kr.com/p/4104457843099140",
         "desc": "",
-        "cover": "https://img.36krcdn.com/hsossms/20261209/v2_fdc0caee0399465590e835d59c403b91@000000_oswg98399oswg900oswg383_img_000?x-oss-process=image/resize,m_mfit,w_960,h_400,limit_0/crop,w_960,h_400,g_center",
-        "date": 1796784008429,
+        "cover": "https://img.36krcdn.com/hsossms/20261209/v2_44e68cee171743ef9bcf9ea05902a9da@000000@ai_oswg283923oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
+        "date": 1796789658966,
         "platform": "36kr",
         "kind": "article",
         "rank": 4
+      },
+      {
+        "title": "中国巨石：今日首次回购62.32万股耗资1739.94万元，回购价格区间27.73元至28.00元/股",
+        "url": "https://m.36kr.com/newsflashes/4104770253374976",
+        "desc": "36氪获悉，中国巨石公告，公司于2026年12月9日以集中竞价交易方式首次回购股份62.32万股，占总股本比例0.0156%，回购价格区间27.73元/股至28.00元/股，支付总金额1739.94万元。本次回购方案拟回购金额为1.5亿元至2.5亿元，回购股份将用于维护公司价值及股东权益，并在披露回购结果后3年内予以注销。",
+        "cover": "",
+        "date": 1796807293785,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "华电国际在四川成立能源公司，注册资本17亿",
+        "url": "https://m.36kr.com/newsflashes/4104756119848713",
+        "desc": "36氪获悉，天眼查App显示，近日，华电（四川）能源有限公司成立，法定代表人为王文德，注册资本17亿人民币，经营范围包括发电业务、输电业务、供（配）电业务等，由华电国际全资持股。",
+        "cover": "",
+        "date": 1796807259000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
+        "title": "南钢股份：拟对5家全资子公司增资38.77亿元",
+        "url": "https://m.36kr.com/newsflashes/4104751185348352",
+        "desc": "36氪获悉，南钢股份12月9日公告称，公司董事会审议通过《关于对子公司增资的议案》，拟以现金增资方式直接持有金安矿业、鑫洋供应链、南钢国贸、海南金满成、金瀚环保5家全资子公司51%股权，增资金额合计38.77亿元。增资完成后，标的公司仍为公司全资子公司，合并报表范围未发生变化。",
+        "cover": "",
+        "date": 1796806723000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 7
+      },
+      {
+        "title": "国轩高科：全资子公司拟增资扩股引入战投，增资合计不超62.81亿元",
+        "url": "https://m.36kr.com/newsflashes/4104759834199561",
+        "desc": "36氪获悉，国轩高科公告，公司全资子公司合肥国轩高科动力能源有限公司拟与由中国东方资产管理股份有限公司、中国信达资产管理股份有限公司等共同合资设立的有限合伙企业签署增资协议，合肥国轩与投资人计划通过现金和实物出资方式共同对合肥国轩电池技术有限公司进行增资，增资金额合计不超过62.81亿元，其中合肥国轩拟增资不超过37.81亿元，投资人拟增资不超过25亿元。本次增资完成后，合肥国轩将持有标的公司约70.03%的股权，投资人将持有约29.97%的股权，标的公司仍是公司控股子公司。",
+        "cover": "",
+        "date": 1796806657849,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 8
       },
       {
         "title": "新坐标：目前生产经营活动正常，市场环境、行业政策未发生重大调整",
@@ -957,7 +997,7 @@
         "date": 1796806390000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 9
       },
       {
         "title": "余承东将不再直接负责华为AI大模型业务？华为回应：相关说法不实",
@@ -967,7 +1007,7 @@
         "date": 1796806034738,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 10
       },
       {
         "title": "明阳智能：取得1.35亿元股票回购专项贷款承诺函",
@@ -977,7 +1017,7 @@
         "date": 1796806029000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 11
       },
       {
         "title": "文远知行正式发布WeRide GENESIS 2.0",
@@ -987,7 +1027,7 @@
         "date": 1796805924000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 12
       },
       {
         "title": "诺基亚、SK电讯与英伟达合作，依托数字孪生技术研发AI无线接入网与6G",
@@ -997,7 +1037,7 @@
         "date": 1796805762452,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 13
       },
       {
         "title": "普联软件：目前尚未与华为昇腾开展业务合作",
@@ -1007,7 +1047,7 @@
         "date": 1796805496000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 14
       },
       {
         "title": "天顺风能：子公司签订6艘油轮建造合同，金额约21.4-23.5亿元",
@@ -1017,7 +1057,7 @@
         "date": 1796805233000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 15
       },
       {
         "title": "居然智家：实际控制人变更为杨芳",
@@ -1027,7 +1067,7 @@
         "date": 1796804910000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 16
       },
       {
         "title": "江淮汽车：尊界品牌第三款车将于2027年上市",
@@ -1037,7 +1077,7 @@
         "date": 1796804620000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 17
       },
       {
         "title": "华懋科技：取得不超6.3亿元股票回购专项贷款承诺函",
@@ -1047,7 +1087,7 @@
         "date": 1796804183000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 18
       },
       {
         "title": "辽港股份：董事长提议回购5000万元至1亿元股份",
@@ -1057,7 +1097,7 @@
         "date": 1796803988759,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 19
       },
       {
         "title": "恒指收盘跌0.49%，恒生科技指数跌0.73%",
@@ -1067,7 +1107,7 @@
         "date": 1796803929573,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 20
       },
       {
         "title": "五洲特纸：副总经理曹亮因涉嫌短线交易被证监会立案",
@@ -1077,7 +1117,7 @@
         "date": 1796803479000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 21
       },
       {
         "title": "我国将建立全国统一的数字人身份标识体系",
@@ -1087,7 +1127,7 @@
         "date": 1796803024799,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 22
       },
       {
         "title": "中兵红箭：正加快CVD金刚石生产线项目建设",
@@ -1097,7 +1137,7 @@
         "date": 1796802987000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 23
       },
       {
         "title": "机构：全球闪存产业正迎来结构性转折",
@@ -1107,55 +1147,15 @@
         "date": 1796802738505,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
-      },
-      {
-        "title": "智元机器人等入股智行墨佐科技公司",
-        "url": "https://m.36kr.com/newsflashes/4104671952439043",
-        "desc": "36氪获悉，天眼查App显示，近日，杭州智行墨佐科技有限公司发生工商变更，新增智元机器人关联公司智元创新（上海）科技股份有限公司、西藏好运科技发展有限公司等为股东。 该公司成立于2026年6月，法定代表人为范志强，注册资本100万人民币，经营范围含智能机器人的研发、智能机器人销售、人工智能应用软件开发等，现由杭州顺为智行科技有限公司、浙江朗境智联科技有限公司及上述新增股东共同持股。",
-        "cover": "",
-        "date": 1796802601000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "机构：预期全球晶圆代工产值将年增逾30%",
-        "url": "https://m.36kr.com/newsflashes/4104683875239680",
-        "desc": "36氪获悉，TrendForce集邦咨询资深分析师钟映庭日前表示，展望2027年，尽管消费性电子需求受存储器及供应链成本上涨影响而持续疲弱，AI与通用服务器仍将成为晶圆代工产业主要成长动能，相关需求亦由先进制程延伸至成熟制程周边IC，TrendForce集邦咨询预期2027年全球晶圆代工产值将年增逾30%，再创新高。",
-        "cover": "",
-        "date": 1796802405125,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "美图RoboNeo接入HappyWan",
-        "url": "https://m.36kr.com/newsflashes/4104676671063553",
-        "desc": "36氪获悉，12月8日，美图旗下RoboNeo首批接入阿里最新发布的视频生成大模型HappyWan，上线长视频生成、多模态参考及多语言生成等多项能力。",
-        "cover": "",
-        "date": 1796802047000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "日本制造商信心从五年高位回落，成本压力上升",
-        "url": "https://m.36kr.com/newsflashes/4104678438405889",
-        "desc": "日本制造商12月商业信心从上个月触及的五年高位回落，企业愈发担心成本上升可能挤压利润。这一变化表明，尽管外需和半导体相关需求仍提供支撑，日本制造业的乐观情绪正在受到成本端的考验。路透Tankan制造业扩散指数从11月的正27降至12月的正23。该指数仍处于较高水平，显示认为经营状况改善的企业多于认为恶化的企业；但较前一个月回落4个点，说明改善幅度正在收窄。本次调查于11月25日至12月4日进行，507家受访企业中有217家作出回应。调查结果显示，尽管外需与半导体链条仍提供支撑，原材料、能源及人力成本压力正在影响企业对盈利前景的评估。（新浪财经）",
-        "cover": "",
-        "date": 1796801689844,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 24
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796806572172,
-    "bilibili": 1796806580573,
-    "qbitai": 1796777792548,
-    "36kr": 1796777792948
+    "thepaper": 1796807474650,
+    "bilibili": 1796806304250,
+    "qbitai": 1796778697620,
+    "36kr": 1796778698090
   },
   "failures": {}
 }
