@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:11:29Z",
+  "updatedAt": "2026-12-09T07:26:33Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+        "url": "https://www.qbitai.com/2026/12/516214.html",
+        "desc": "白菜价满血MiniMax H3",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/article-image-3-20.png",
+        "date": "2026-12-09T23:22:15",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
         "url": "https://www.qbitai.com/2026/12/516191.html",
         "desc": "技术闭环始终取决于核心业务场景。",
@@ -615,7 +625,7 @@
         "date": "2026-12-09T18:24:25",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
@@ -625,7 +635,7 @@
         "date": "2026-12-09T18:02:40",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
@@ -635,7 +645,7 @@
         "date": "2026-12-09T17:56:30",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
@@ -645,7 +655,7 @@
         "date": "2026-12-09T17:03:07",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
@@ -655,7 +665,7 @@
         "date": "2026-12-09T16:49:09",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
@@ -665,7 +675,7 @@
         "date": "2026-12-09T16:26:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
@@ -675,7 +685,7 @@
         "date": "2026-12-09T14:37:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "千问创作上线HappyWan，首次生成限时免费",
@@ -685,7 +695,7 @@
         "date": "2026-12-09T10:36:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
@@ -695,7 +705,7 @@
         "date": "2026-12-08T23:42:49",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
@@ -705,7 +715,7 @@
         "date": "2026-12-08T23:31:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "倒计时1天！明天一起MEET2027！",
@@ -715,7 +725,7 @@
         "date": "2026-12-08T18:33:26",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
@@ -725,7 +735,7 @@
         "date": "2026-12-08T16:12:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
@@ -735,7 +745,7 @@
         "date": "2026-12-08T13:59:40",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
@@ -745,7 +755,7 @@
         "date": "2026-12-08T10:58:28",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
@@ -755,7 +765,7 @@
         "date": "2026-12-08T10:51:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
@@ -765,7 +775,7 @@
         "date": "2026-12-08T10:50:12",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
@@ -775,7 +785,7 @@
         "date": "2026-12-08T10:39:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
@@ -785,7 +795,7 @@
         "date": "2026-12-08T10:34:04",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
@@ -795,7 +805,7 @@
         "date": "2026-12-08T09:01:02",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
@@ -805,7 +815,7 @@
         "date": "2026-12-08T08:50:07",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
@@ -815,7 +825,7 @@
         "date": "2026-12-07T18:21:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
@@ -825,7 +835,7 @@
         "date": "2026-12-07T17:22:45",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "评测，正在成为端侧AI的“最后一公里”",
@@ -835,7 +845,7 @@
         "date": "2026-12-07T16:03:39",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
@@ -845,7 +855,7 @@
         "date": "2026-12-07T15:47:59",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "就在周三！MEET2027就要来了！",
@@ -855,7 +865,7 @@
         "date": "2026-12-07T15:26:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
@@ -865,7 +875,7 @@
         "date": "2026-12-07T15:21:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
@@ -875,7 +885,7 @@
         "date": "2026-12-07T14:21:22",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
@@ -885,7 +895,7 @@
         "date": "2026-12-07T12:55:49",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
@@ -893,16 +903,6 @@
         "desc": "大规模回环DiT视频生成模型即将发布",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/f1e6013489365865c7903523d95b2d47.webp",
         "date": "2026-12-07T11:48:56",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
-        "url": "https://www.qbitai.com/2026/12/515631.html",
-        "desc": "千禧年七大难题在ShoaI开启全网直播",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/4c42faa16ea360753e6ef176ae4db063.webp",
-        "date": "2026-12-07T11:47:18",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796829071305,
+    "thepaper": 1796829971899,
     "bilibili": 1796828279874,
-    "qbitai": 1796800288740,
-    "36kr": 1796800289080
+    "qbitai": 1796801193160,
+    "36kr": 1796801193514
   },
   "failures": {}
 }
