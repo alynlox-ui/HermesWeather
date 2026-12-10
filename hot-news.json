@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:26:35Z",
+  "updatedAt": "2026-12-10T02:41:34Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -542,19 +542,19 @@
         "hotTitle": "猎鹰变阵是管理层与教练组决定"
       },
       {
-        "title": "审计九连败，后勤全烂账，五角大楼审计难度迎来史诗级？ | 花生AI",
-        "url": "https://www.bilibili.com/video/BV1PZCvzYEM1",
+        "title": "五角大楼安全系数到底如何？",
+        "url": "https://www.bilibili.com/video/BV1cS97BHExg",
         "desc": "",
         "rank": 27,
         "kind": "video",
         "platform": "bilibili",
-        "description": "航展现场看飞机表演嘎嘎震撼 年度预算超8000亿美元，起底五角大楼那些财务黑洞 2025 02/10 09:44:09 来源：环球时报 美媒：美军霍尔木兹海峡冲突战损超出公开数据 2026 12/03 16:18:08 来源：新华网 特朗普：若政府“停摆”将从全球撤军并停止对乌援助 2026 12/08 12:04:56 来源：新华网 美媒：初步迹象显示美军误击己方F-16战机 2026 12/06 11:26:14 来源：新华网",
-        "content": "航展现场看飞机表演嘎嘎震撼 年度预算超8000亿美元，起底五角大楼那些财务黑洞 2025 02/10 09:44:09 来源：环球时报 美媒：美军霍尔木兹海峡冲突战损超出公开数据 2026 12/03 16:18:08 来源：新华网 特朗普：若政府“停摆”将从全球撤军并停止对乌援助 2026 12/08 12:04:56 来源：新华网 美媒：初步迹象显示美军误击己方F-16战机 2026 12/06 11:26:14 来源：新华网",
-        "bvid": "BV1PZCvzYEM1",
-        "author": "星辰趣味屋",
-        "duration": "19:12",
-        "cover": "//i0.hdslb.com/bfs/archive/9f6f8334bfb639262d25f584936e1dcae92b10f8.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1PZCvzYEM1&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "五角大楼",
+        "content": "五角大楼",
+        "bvid": "BV1cS97BHExg",
+        "author": "科学探秘编辑部",
+        "duration": "6:39",
+        "cover": "//i1.hdslb.com/bfs/archive/6bd245bf1f0b185b3c8b142763735f54e9e4227a.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1cS97BHExg&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "五角大楼审计为何连续九年未通过"
       },
       {
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+        "url": "https://www.qbitai.com/2026/12/516410.html",
+        "desc": "激辩Agent时代",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/article-image-1-4.jpg",
+        "date": "2026-12-10T18:39:10",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
         "url": "https://www.qbitai.com/2026/12/516403.html",
         "desc": "奖金和新股票也暂停了",
@@ -615,7 +625,7 @@
         "date": "2026-12-10T17:09:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
@@ -625,7 +635,7 @@
         "date": "2026-12-10T16:54:39",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
@@ -635,7 +645,7 @@
         "date": "2026-12-10T15:23:45",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
@@ -645,7 +655,7 @@
         "date": "2026-12-10T15:10:13",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
@@ -655,7 +665,7 @@
         "date": "2026-12-10T14:13:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
@@ -665,7 +675,7 @@
         "date": "2026-12-10T14:07:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
@@ -675,7 +685,7 @@
         "date": "2026-12-10T11:56:41",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
@@ -685,7 +695,7 @@
         "date": "2026-12-09T23:49:30",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
@@ -695,7 +705,7 @@
         "date": "2026-12-09T23:22:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
@@ -705,7 +715,7 @@
         "date": "2026-12-09T18:24:25",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
@@ -715,7 +725,7 @@
         "date": "2026-12-09T18:02:40",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
@@ -725,7 +735,7 @@
         "date": "2026-12-09T17:56:30",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
@@ -735,7 +745,7 @@
         "date": "2026-12-09T17:03:07",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
@@ -745,7 +755,7 @@
         "date": "2026-12-09T16:49:09",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
@@ -755,7 +765,7 @@
         "date": "2026-12-09T16:26:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
@@ -765,7 +775,7 @@
         "date": "2026-12-09T14:37:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "千问创作上线HappyWan，首次生成限时免费",
@@ -775,7 +785,7 @@
         "date": "2026-12-09T10:36:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
@@ -785,7 +795,7 @@
         "date": "2026-12-08T23:42:49",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
@@ -795,7 +805,7 @@
         "date": "2026-12-08T23:31:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "倒计时1天！明天一起MEET2027！",
@@ -805,7 +815,7 @@
         "date": "2026-12-08T18:33:26",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
@@ -815,7 +825,7 @@
         "date": "2026-12-08T16:12:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
@@ -825,7 +835,7 @@
         "date": "2026-12-08T13:59:40",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
@@ -835,7 +845,7 @@
         "date": "2026-12-08T10:58:28",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
@@ -845,7 +855,7 @@
         "date": "2026-12-08T10:51:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
@@ -855,7 +865,7 @@
         "date": "2026-12-08T10:50:12",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
@@ -865,7 +875,7 @@
         "date": "2026-12-08T10:39:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
@@ -875,7 +885,7 @@
         "date": "2026-12-08T10:34:04",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
@@ -885,7 +895,7 @@
         "date": "2026-12-08T09:01:02",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
@@ -893,16 +903,6 @@
         "desc": "MiniMax M4还在发力",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/article-first-image-1.jpg",
         "date": "2026-12-08T08:50:07",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-        "url": "https://www.qbitai.com/2026/12/515849.html",
-        "desc": "20万用户验证、覆盖29省招录库",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/03476a75c0b14d1044cd7d937f7f6fb2.webp",
-        "date": "2026-12-07T18:21:18",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -960,6 +960,36 @@
         "rank": 5
       },
       {
+        "title": "机构今日买入冰山冷热等17股，卖出中京电子1.39亿元",
+        "url": "https://m.36kr.com/newsflashes/4106275900179972",
+        "desc": "盘后数据显示，12月10日龙虎榜中，共29只个股出现了机构的身影，有17只股票呈现机构净买入，12只股票呈现机构净卖出。当天机构净买入前三的股票分别是冰山冷热、证通电子、海正生材，净买入金额分别为1.2亿元、6781万元、5497万元。当天机构净卖出前三的股票分别是中京电子、华天酒店、盛邦安全，净卖出金额分别为1.39亿元、5889万元、3013万元。（第一财经）",
+        "cover": "",
+        "date": 1796899191173,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
+        "title": "2连板宏柏新材：电子级正硅酸乙酯力争2027年投产 气凝胶产品正在进行客户销售",
+        "url": "https://m.36kr.com/newsflashes/4106273432552964",
+        "desc": "36氪获悉，宏柏新材发布投资者关系活动记录表公告，募投项目用于半导体的电子级正硅酸乙酯目前正在进行项目建设的前置行政审批工作，力争2027年投产。高纯四氯化硅及泰国基地项目正按照公司原定计划稳步推进中。气凝胶产品目前正在进行市场拓展和客户销售，未来将根据客户需求进行进一步深度和战略合作。",
+        "cover": "",
+        "date": 1796899040561,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 7
+      },
+      {
+        "title": "招商轮船：拟调整关联交易额度及预计2027年关联交易",
+        "url": "https://m.36kr.com/newsflashes/4106235796325894",
+        "desc": "36氪获悉，招商轮船公告，公司拟将2026年度日常关联交易额度增加134亿元至248.35亿元，涉及与中国石化集团、招商局集团相关关联方等的交易。预计2027年度日常关联交易额度不超过464.5亿元，涵盖与中国石化集团、招商局船舶工业集团等10类关联方的交易；预计2027年在招商银行最高存款余额不超过180亿元、最高信贷余额不超过150亿元。相关事项尚需股东会审议，关联股东需回避对应议案表决。",
+        "cover": "",
+        "date": 1796898869691,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 8
+      },
+      {
         "title": "高德发布全空间智能无人体系运营平台",
         "url": "https://m.36kr.com/newsflashes/4106260871644679",
         "desc": "12月10日，横琴粤澳深度合作区全空间智能无人体系场景创新发布会在横琴举办。会上，阿里巴巴集团旗下高德发布全空间智能无人体系运营平台，携手横琴打造全国首个全空间无人体系智慧岛。横琴的无人机、无人车、无人船等无人装备将陆续接入上述运营平台，实现需求接纳、任务调度的统一管理。高德副总裁董振宁表示，依托全空间智能无人体系运营平台，高德正在助力横琴探索海陆空全域无人智能装备的统一管理调度。",
@@ -967,7 +997,7 @@
         "date": 1796898273904,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 9
       },
       {
         "title": "中央经济工作会议：完善资本市场稳市机制，促进资本市场平稳健康发展",
@@ -977,7 +1007,7 @@
         "date": 1796897829589,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 10
       },
       {
         "title": "中央经济工作会议：推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场",
@@ -987,7 +1017,7 @@
         "date": 1796897813544,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 11
       },
       {
         "title": "中央经济工作会议：推进百年变局下高水平对外开放，适当扩大进口",
@@ -997,7 +1027,7 @@
         "date": 1796897722955,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 12
       },
       {
         "title": "中央经济工作会议：提高劳动报酬和居民收入“两个比重”",
@@ -1007,7 +1037,7 @@
         "date": 1796897711583,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 13
       },
       {
         "title": "沐曦股份：拟1亿元-2亿元回购股份用于股权激励",
@@ -1017,7 +1047,7 @@
         "date": 1796897539000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 14
       },
       {
         "title": "中央经济工作会议：推动经济转型发展，深入推进“人工智能+”行动",
@@ -1027,7 +1057,7 @@
         "date": 1796897471061,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 15
       },
       {
         "title": "中央经济工作会议：要实施适度宽松的货币政策，综合运用降准降息等多种货币政策工具，保持流动性充裕",
@@ -1037,7 +1067,7 @@
         "date": 1796897451524,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 16
       },
       {
         "title": "中央经济工作会议：要整体优化扩大内需政策，推动消费扩容提质，促进投资止跌回稳",
@@ -1047,7 +1077,7 @@
         "date": 1796897432918,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 17
       },
       {
         "title": "中央经济工作会议在北京举行，习近平发表重要讲话",
@@ -1057,7 +1087,7 @@
         "date": 1796897282832,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 18
       },
       {
         "title": "士兰微：控股股东拟5000万元—1亿元增持公司股份",
@@ -1067,7 +1097,7 @@
         "date": 1796897280000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 19
       },
       {
         "title": "Kimi将发首款Flash模型，能用国产芯片推理",
@@ -1077,7 +1107,7 @@
         "date": 1796896870837,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 20
       },
       {
         "title": "盈富基金遭南向资金净卖出25.57亿港元",
@@ -1087,7 +1117,7 @@
         "date": 1796896411720,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 21
       },
       {
         "title": "OpenAI称ChatGPT网页版对话及Dots聊天室出现错误",
@@ -1097,7 +1127,7 @@
         "date": 1796896268831,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 22
       },
       {
         "title": "GPU云服务商Nscale暂停为Anthropic建设的数据中心项目",
@@ -1107,7 +1137,7 @@
         "date": 1796895894000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 23
       },
       {
         "title": "DeepSeek计划在2月初前提交IPO文件，IPO目标估值约2500亿美元",
@@ -1117,7 +1147,7 @@
         "date": 1796895819413,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 24
       },
       {
         "title": "SK海力士据报计划在马来西亚建设存储芯片封测厂",
@@ -1127,45 +1157,15 @@
         "date": 1796895623000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "天量成交，多只ETF成交额刷新纪录",
-        "url": "https://m.36kr.com/newsflashes/4106201650300420",
-        "desc": "今日，科创成长板块剧烈波动，半导体主题ETF成交量劲增，15只半导体主题ETF成交959亿元。从市场表现看，科技主题ETF冲高回落。上午多只半导体主题ETF飙升15%左右，截至下午收盘，大多回落至3%以下。市场关注板块后续演绎进程，华夏基金基金经理高翔表示，国内半导体行业中长期空间有两个变量：一是这个链条上每个环节的技术进步速度，二是国内企业市场份额提升的速度。这两个速度，决定了国内半导体企业的成长空间和天花板。只要中长期逻辑持续兑现，一定程度上可以忽略市场短期的周期波动。（上证报）",
-        "cover": "",
-        "date": 1796895309000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "报道：Greg Brockman或接任奥尔特曼",
-        "url": "https://m.36kr.com/newsflashes/4106196929005063",
-        "desc": "据媒体引述接近领导层和公司内部的消息人士称，若OpenAI首席执行官奥尔特曼被迫或主动离职，OpenAI联合创始人Greg Brockman无疑是公司内部最合适的继任者。Brockman目前监管着OpenAI超过一半的业务，涵盖算力基础设施、工程、产品、设计、营收和营销。（新浪财经）",
-        "cover": "",
-        "date": 1796895087000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 24
-      },
-      {
-        "title": "国盾量子：量子计算与经典计算并非替代关系 短期内量子计算技术路线较难收敛",
-        "url": "https://m.36kr.com/newsflashes/4106195818120712",
-        "desc": "36氪获悉，国盾量子近日在接待机构调研中表示，现阶段量子计算仍处于早期探索阶段，短期内技术路线较难收敛，目前也看不出收敛的趋势，超导、光量子、离子阱、中性原子等路线各有优势，但也都有科学问题和工程化问题要解决。量子计算与经典计算是并行互补的关系，不是替代关系，未来二者更多是协同配合，共同服务不同的计算需求。量子计算机适合处理某些经典计算机不擅长的问题，比如特殊材料的物理模拟、量子特性研究、采样问题等，不是在所有问题上都比经典计算机解决得更快。",
-        "cover": "",
-        "date": 1796894830000,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 25
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796898362764,
-    "bilibili": 1796898371913,
-    "qbitai": 1796869594890,
-    "36kr": 1796869595223
+    "thepaper": 1796899263046,
+    "bilibili": 1796898221856,
+    "qbitai": 1796870494092,
+    "36kr": 1796870494474
   },
   "failures": {}
 }
