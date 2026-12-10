@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:26:35Z",
+  "updatedAt": "2026-12-10T00:41:29Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -171,7 +171,7 @@
         "duration": "3:57",
         "cover": "//i1.hdslb.com/bfs/archive/7e015fb2c4f2755b01259323a9e93608b7187140.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV128Ciz6Ez8&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "为考研上岸UP主把老师做进恋爱游戏"
+        "hotTitle": "UP主把考研老师做进恋爱游戏"
       },
       {
         "title": "【英语中字弹幕】 甲亢哥 2026 年 12 月 8 号中国行完整版",
@@ -190,26 +190,58 @@
         "hotTitle": "甲亢哥中国深圳行"
       },
       {
-        "title": "新闻1+1 | 服务业促就业：岗位在哪？保障在哪？",
-        "url": "https://www.bilibili.com/video/BV1EdC6zuEUE",
+        "title": "谷歌加速AI数学竞赛：17.8亿行代码的宏伟证明",
+        "url": "https://www.bilibili.com/video/BV1MbCLzDEAc",
         "desc": "",
         "rank": 5,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1EdC6zuEUE",
-        "author": "央视网",
-        "duration": "24:0",
-        "cover": "//i1.hdslb.com/bfs/archive/8b37ac7183c3c99dae58802a4889db5a1dba8c51.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1EdC6zuEUE&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "促就业行动重点为何落在服务业"
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1MbCLzDEAc",
+        "author": "分析学爱好者",
+        "duration": "4:14",
+        "cover": "//i2.hdslb.com/bfs/archive/7196c09d5b9316c513a63f8aa61d0dc805d9c4b2.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1MbCLzDEAc&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "谷歌AI攻克数学难题展现何种能力"
+      },
+      {
+        "title": "证明黎曼猜想的莱文特，要打翻整个学术体系",
+        "url": "https://www.bilibili.com/video/BV1yFC6z2EqF",
+        "desc": "",
+        "rank": 6,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1yFC6z2EqF",
+        "author": "分析学爱好者",
+        "duration": "6:8",
+        "cover": "//i1.hdslb.com/bfs/archive/62c00e9f5c8d45da80b23dde593012d0f5a5190a.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1yFC6z2EqF&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "黎曼猜想证明对现有数学框架的影响"
+      },
+      {
+        "title": "【凸峰现场】17分钟，上海到崇明！？没错！这条高铁长江隧道，刚刚打通！——崇太长江隧道",
+        "url": "https://www.bilibili.com/video/BV1WcC7zmE7U",
+        "desc": "",
+        "rank": 7,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1WcC7zmE7U",
+        "author": "凸峰",
+        "duration": "5:23",
+        "cover": "//i0.hdslb.com/bfs/archive/0c365aee0078c75a0a6e8176926fbae46b367854.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1WcC7zmE7U&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "沪渝蓉高铁崇太长江隧道今日贯通"
       },
       {
         "title": "IGN 2026游戏大奖：GTA6年度最佳，完整名单我直接念",
         "url": "https://www.bilibili.com/video/BV1p2C6zLEou",
         "desc": "",
-        "rank": 6,
+        "rank": 8,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
@@ -225,7 +257,7 @@
         "title": "美联储宣布加息，点阵图预示明年还将加息两次，沃什称，不应只关注股市",
         "url": "https://www.bilibili.com/video/BV1EMCLzNEhn",
         "desc": "",
-        "rank": 7,
+        "rank": 9,
         "kind": "video",
         "platform": "bilibili",
         "description": "12月10日凌晨，美联储不出意外的加息25基点。 并且点阵图显示，美联储明年还将加息2次。 具体本视频会来详细分析，感谢赞赏支持。",
@@ -238,74 +270,26 @@
         "hotTitle": "美联储加息传递了什么信号"
       },
       {
-        "title": "邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】",
-        "url": "https://www.bilibili.com/video/BV16UknzEEHA",
-        "desc": "",
-        "rank": 8,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "我和陈梦都是两届奥运会女单冠军，我们走向冠军的路却截然不同：我是先难后顺，她属于先顺后难。有两年，她把能输的比赛几乎全输光，最后在30岁把自己重新逼了回来。从“输不了”到“赢不了”，她靠骨子里的那股倔强和韧劲夺得金牌。如今，刚刚走进人生下半场的她，怎么评价过往的起伏与荣辱，又想要书写怎样的全新篇章？",
-        "content": "我和陈梦都是两届奥运会女单冠军，我们走向冠军的路却截然不同：我是先难后顺，她属于先顺后难。有两年，她把能输的比赛几乎全输光，最后在30岁把自己重新逼了回来。从“输不了”到“赢不了”，她靠骨子里的那股倔强和韧劲夺得金牌。如今，刚刚走进人生下半场的她，怎么评价过往的起伏与荣辱，又想要书写怎样的全新篇章？",
-        "bvid": "BV16UknzEEHA",
-        "author": "邓亚萍",
-        "duration": "82:49",
-        "cover": "//i0.hdslb.com/bfs/archive/5a7aecfc651791ca390bbf8d9c54ebfc7e6e9ae2.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV16UknzEEHA&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "陈梦回忆巴黎奥运女单决赛"
-      },
-      {
-        "title": "Falcons变阵信息汇总。NiKo也是在管理层做出决定后才得知变阵；社区传闻的“kyousuke作风问题”并不属实；Falcons或追逐insani？",
-        "url": "https://www.bilibili.com/video/BV1CFCLz6E4m",
-        "desc": "",
-        "rank": 9,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1CFCLz6E4m",
-        "author": "每日CS2",
-        "duration": "1:32",
-        "cover": "//i1.hdslb.com/bfs/archive/8f542b9ea68af4d7270bcac56599f2446eba27b5.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1CFCLz6E4m&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "猎鹰变阵是管理层与教练组决定"
-      },
-      {
-        "title": "🚀深度实测谷歌Nano Banana 3图像生成与编辑能力：拆分独立图层，细节处理出乎意料，对象移动、无痕擦除与改光实测，局部重绘与多轮主体一致性 支持GIF",
-        "url": "https://www.bilibili.com/video/BV1RYCvzUEDG",
+        "title": "新闻1+1 | 服务业促就业：岗位在哪？保障在哪？",
+        "url": "https://www.bilibili.com/video/BV1EdC6zuEUE",
         "desc": "",
         "rank": 10,
         "kind": "video",
         "platform": "bilibili",
-        "description": "🚀深度实测谷歌Nano Banana 3图像生成与编辑能力：拆分独立图层与 5 大升级全解析，细节处理出乎意料，对象移动、无痕擦除与改光实测，局部重绘与多轮主体一致性极强！支持透明PNG、原生GIF 视频简介： 谷歌最新发布的 Nano Banana 3 图像模型已上线 Gemini、Google Flow 和 Google Antigravity。针对以往 AI 生图每次改字都要重绘整图、多轮修改容易破坏构图一致性等痛点，新模型带来了对象级编辑、拆分图层、原生透明背景、可编辑文字与分层 SVG、多轮",
-        "content": "🚀深度实测谷歌Nano Banana 3图像生成与编辑能力：拆分独立图层与 5 大升级全解析，细节处理出乎意料，对象移动、无痕擦除与改光实测，局部重绘与多轮主体一致性极强！支持透明PNG、原生GIF 视频简介： 谷歌最新发布的 Nano Banana 3 图像模型已上线 Gemini、Google Flow 和 Google Antigravity。针对以往 AI 生图每次改字都要重绘整图、多轮修改容易破坏构图一致性等痛点，新模型带来了对象级编辑、拆分图层、原生透明背景、可编辑文字与分层 SVG、多轮",
-        "bvid": "BV1RYCvzUEDG",
-        "author": "AI超元域",
-        "duration": "12:19",
-        "cover": "//i1.hdslb.com/bfs/archive/19d1de2eb72904353986acdecc199b7e9a5adf35.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1RYCvzUEDG&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "谷歌新生图模型实测"
-      },
-      {
-        "title": "《星布谷地》沐雪季PV | 冬日得闲时",
-        "url": "https://www.bilibili.com/video/BV1E2CizfEsy",
-        "desc": "",
-        "rank": 11,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "让星星被落雪覆盖，我们于此刻相逢， 把脚步放慢、心情放松—— 难得是，冬日得闲时~ 《星布谷地》「沐雪季」将于2026年12月11日 06:00:00 (UTC+8)正式开启！ 雪落星海，开启温暖冬日奇遇！ ⚝──✧─冬日得闲时─✧──⚝ ➤「沐雪季」即将开启，在bilibili搜索《星布谷地》>>立即下载，共度暖冬~",
-        "content": "让星星被落雪覆盖，我们于此刻相逢， 把脚步放慢、心情放松—— 难得是，冬日得闲时~ 《星布谷地》「沐雪季」将于2026年12月11日 06:00:00 (UTC+8)正式开启！ 雪落星海，开启温暖冬日奇遇！ ⚝──✧─冬日得闲时─✧──⚝ ➤「沐雪季」即将开启，在bilibili搜索《星布谷地》>>立即下载，共度暖冬~",
-        "bvid": "BV1E2CizfEsy",
-        "author": "星布谷地",
-        "duration": "2:7",
-        "cover": "//i1.hdslb.com/bfs/archive/088d64c9f01341d4e54486196d27ac5f44e6b088.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1E2CizfEsy&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "星布谷地沐雪季PV"
+        "description": "",
+        "content": "",
+        "bvid": "BV1EdC6zuEUE",
+        "author": "央视网",
+        "duration": "24:0",
+        "cover": "//i1.hdslb.com/bfs/archive/8b37ac7183c3c99dae58802a4889db5a1dba8c51.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1EdC6zuEUE&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "促就业行动重点为何落在服务业"
       },
       {
         "title": "上线就爆火的王者万象棋，现在怎么样了吗？",
         "url": "https://www.bilibili.com/video/BV1CwC6zLEop",
         "desc": "",
-        "rank": 12,
+        "rank": 11,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
@@ -318,26 +302,10 @@
         "hotTitle": "王者万象棋S2版本速递"
       },
       {
-        "title": "流浪地球3最新预告分析！为什么要把人类文明发射到黑洞表面？！",
-        "url": "https://www.bilibili.com/video/BV1yZCqzgEdx",
-        "desc": "",
-        "rank": 13,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "流浪地球3最新预告分析！为什么要把人类文明发射到黑洞表面？！",
-        "content": "流浪地球3最新预告分析！为什么要把人类文明发射到黑洞表面？！",
-        "bvid": "BV1yZCqzgEdx",
-        "author": "游戏小说家",
-        "duration": "6:48",
-        "cover": "//i0.hdslb.com/bfs/archive/d3dc5d1cbf088ec526a0a9caa230c4a864584d6e.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1yZCqzgEdx&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "流浪地球3预告暗示了哪些剧情"
-      },
-      {
         "title": "【原神】女皇降临！双形态双大招强度&特效爆炸 安娜丝塔夏角色攻略 星体系核心 能C能辅 技能机制 武器圣遗物 配队 命座 创作体验服！",
         "url": "https://www.bilibili.com/video/BV1oNkUzHEKk",
         "desc": "",
-        "rank": 14,
+        "rank": 12,
         "kind": "video",
         "platform": "bilibili",
         "description": "这期视频是我有史以来最长的一期攻略，爆肝了4-5天，长达24分钟的攻略了，甚至命座还没有详细展示提升，后面也会单独出一期女皇的命座提升如何，真的非常需要你们的三连支持，感谢各位了",
@@ -350,26 +318,10 @@
         "hotTitle": "原神安娜丝塔夏角色攻略"
       },
       {
-        "title": "最新春兰杯：柯洁越打越急四处点火，丁浩愈冷愈稳一招毙命！",
-        "url": "https://www.bilibili.com/video/BV1doCLzhEGq",
-        "desc": "",
-        "rank": 15,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "最新春兰杯：柯洁越打越急四处点火，丁浩愈冷愈稳一招毙命！",
-        "content": "最新春兰杯：柯洁越打越急四处点火，丁浩愈冷愈稳一招毙命！",
-        "bvid": "BV1doCLzhEGq",
-        "author": "明玥谈棋",
-        "duration": "26:25",
-        "cover": "//i2.hdslb.com/bfs/archive/d8cc0903c154e914c6019d7d460ac53e546708c1.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1doCLzhEGq&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "柯洁不敌丁浩止步春兰杯八强"
-      },
-      {
         "title": "沈腾·斯内普在霍格沃茨的第一堂课",
         "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
         "desc": "",
-        "rank": 16,
+        "rank": 13,
         "kind": "video",
         "platform": "bilibili",
         "description": "AI二创，仅供娱乐 原素材来源：电影《哈利波特与魔法石》00:53:19-00:56:46 斯内普的魔药课片段 这期做的是剧情二创，希望大家喜欢！",
@@ -382,42 +334,26 @@
         "hotTitle": "假如沈腾在霍格沃茨上课"
       },
       {
-        "title": "Dota2新英雄贝格至友，变态强的技能模组，赶快玩不然就削了--【菜狗强Dota2】",
-        "url": "https://www.bilibili.com/video/BV1aMCrzcEvm",
+        "title": "灭霸：我会找到完美时间线 - 《扎啤者联盟》【AI全民制作人】",
+        "url": "https://www.bilibili.com/video/BV16ECczwEmm",
         "desc": "",
-        "rank": 17,
+        "rank": 14,
         "kind": "video",
         "platform": "bilibili",
-        "description": "感谢大家的支持~",
-        "content": "感谢大家的支持~",
-        "bvid": "BV1aMCrzcEvm",
-        "author": "菜狗强",
-        "duration": "17:22",
-        "cover": "//i2.hdslb.com/bfs/archive/d2a38da9e8dd92c941d01b69fc681e9607854c52.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1aMCrzcEvm&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "DOTA2新英雄贝格至友攻略"
-      },
-      {
-        "title": "“非凡之爱手搓版”",
-        "url": "https://www.bilibili.com/video/BV1qwC3zXE8D",
-        "desc": "",
-        "rank": 18,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "创意场景动作抄袭来源@Max街舞小霸王",
-        "content": "创意场景动作抄袭来源@Max街舞小霸王",
-        "bvid": "BV1qwC3zXE8D",
-        "author": "我是真的张與息",
-        "duration": "0:40",
-        "cover": "//i2.hdslb.com/bfs/archive/2d7e1586fb35a2fe8d68a92a82e40acfdcffa712.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1qwC3zXE8D&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "真人手搓演绎非凡之爱"
+        "description": "",
+        "content": "",
+        "bvid": "BV16ECczwEmm",
+        "author": "陈师傅看报",
+        "duration": "11:42",
+        "cover": "//i0.hdslb.com/bfs/archive/c6a9a27702929b403f155d67567e281d6d0a1a43.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV16ECczwEmm&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "复仇者联盟灭建国版"
       },
       {
         "title": "谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂出水平！",
         "url": "https://www.bilibili.com/video/BV1ytCazxEon",
         "desc": "",
-        "rank": 19,
+        "rank": 15,
         "kind": "video",
         "platform": "bilibili",
         "description": "点击收看2026年度金拖把颁奖典礼 · 国产烂片 TOP 10 - 欢迎一键三连，帮我花钱买工伤的一年回回血！ 接下来还有其他更加精彩的颁奖单元！",
@@ -430,10 +366,42 @@
         "hotTitle": "爆笑盘点2026年度十大烂片"
       },
       {
+        "title": "好朋友见面来一段这个，真是通透啊~",
+        "url": "https://www.bilibili.com/video/BV1nHkQzMES4",
+        "desc": "",
+        "rank": 16,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "和山大也算是合上舞了~ 舞蹈来自何雨薇，王雅雪的剧目《牵》",
+        "content": "和山大也算是合上舞了~ 舞蹈来自何雨薇，王雅雪的剧目《牵》",
+        "bvid": "BV1nHkQzMES4",
+        "author": "颀三73",
+        "duration": "0:21",
+        "cover": "//i1.hdslb.com/bfs/archive/d3eaf86fe449e244b046f5414f520704bfaf87e5.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1nHkQzMES4&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "真人翻跳天下第一好"
+      },
+      {
+        "title": "“非凡之爱手搓版”",
+        "url": "https://www.bilibili.com/video/BV1qwC3zXE8D",
+        "desc": "",
+        "rank": 17,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "创意场景动作抄袭来源@Max街舞小霸王",
+        "content": "创意场景动作抄袭来源@Max街舞小霸王",
+        "bvid": "BV1qwC3zXE8D",
+        "author": "我是真的张與息",
+        "duration": "0:40",
+        "cover": "//i2.hdslb.com/bfs/archive/2d7e1586fb35a2fe8d68a92a82e40acfdcffa712.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1qwC3zXE8D&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "真人手搓演绎非凡之爱"
+      },
+      {
         "title": "天妒英才！日本音乐制作人麻枝准生涯十曲全回顾，享年51岁！（谨以此视频悼念这位把「爱」与「羁绊」带给我们的伟大音乐人）",
         "url": "https://www.bilibili.com/video/BV1XRCFzmEkj",
         "desc": "",
-        "rank": 20,
+        "rank": 18,
         "kind": "video",
         "platform": "bilibili",
         "description": "2026年12月8日下午 小千代得知喜欢的音乐家麻枝准去世的消息，悲痛万分，故作此视频。",
@@ -446,36 +414,68 @@
         "hotTitle": "麻枝准经典歌曲回顾"
       },
       {
-        "title": "2027，是个什么年？",
-        "url": "https://www.bilibili.com/video/BV1htC6ztEvT",
+        "title": "【独家稿件】解放军未来的枪竟然能自瞄？",
+        "url": "https://www.bilibili.com/video/BV1yECjzjE4i",
+        "desc": "",
+        "rank": 19,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1yECjzjE4i",
+        "author": "北美燕双鹰",
+        "duration": "4:33",
+        "cover": "//i0.hdslb.com/bfs/archive/abbe255ef498c06a8d77f7f778d7e01579e6e6ce.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1yECjzjE4i&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "解放军未来新枪如何做到自瞄"
+      },
+      {
+        "title": "邓亚萍对话陈梦：魔王聚首，聊聊乒乓球的输赢时刻 | 冠军下半场EP03【视频播客】",
+        "url": "https://www.bilibili.com/video/BV16UknzEEHA",
+        "desc": "",
+        "rank": 20,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "我和陈梦都是两届奥运会女单冠军，我们走向冠军的路却截然不同：我是先难后顺，她属于先顺后难。有两年，她把能输的比赛几乎全输光，最后在30岁把自己重新逼了回来。从“输不了”到“赢不了”，她靠骨子里的那股倔强和韧劲夺得金牌。如今，刚刚走进人生下半场的她，怎么评价过往的起伏与荣辱，又想要书写怎样的全新篇章？",
+        "content": "我和陈梦都是两届奥运会女单冠军，我们走向冠军的路却截然不同：我是先难后顺，她属于先顺后难。有两年，她把能输的比赛几乎全输光，最后在30岁把自己重新逼了回来。从“输不了”到“赢不了”，她靠骨子里的那股倔强和韧劲夺得金牌。如今，刚刚走进人生下半场的她，怎么评价过往的起伏与荣辱，又想要书写怎样的全新篇章？",
+        "bvid": "BV16UknzEEHA",
+        "author": "邓亚萍",
+        "duration": "82:49",
+        "cover": "//i0.hdslb.com/bfs/archive/5a7aecfc651791ca390bbf8d9c54ebfc7e6e9ae2.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV16UknzEEHA&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "陈梦回忆巴黎奥运女单决赛"
+      },
+      {
+        "title": "观众苦等10年，9.2分悬疑神剧回归！跨越时空，重写结局！韩剧《信号》续作《第二个信号》",
+        "url": "https://www.bilibili.com/video/BV18pCizLE2N",
         "desc": "",
         "rank": 21,
         "kind": "video",
         "platform": "bilibili",
-        "description": "同志，准备好迎接充满“知识点”的2027年吧！（央视网）",
-        "content": "同志，准备好迎接充满“知识点”的2027年吧！（央视网）",
-        "bvid": "BV1htC6ztEvT",
-        "author": "新华社",
-        "duration": "0:34",
-        "cover": "//i2.hdslb.com/bfs/archive/bc0b77f0bf131b5b9c763915f477b026a7bf2601.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1htC6ztEvT&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "2027年承载了哪些特殊意义"
+        "description": "2016年，韩剧《信号》凭借跨时空对话破案的科幻设定，以及取材于真实事件的社会象征意义，征服了观众。 十年后《信号》推出第二季，非但没崩，而且还是原班人马、原来的风格。 今天，就带大家简单看一看《第二个信号》的第一个案子。",
+        "content": "2016年，韩剧《信号》凭借跨时空对话破案的科幻设定，以及取材于真实事件的社会象征意义，征服了观众。 十年后《信号》推出第二季，非但没崩，而且还是原班人马、原来的风格。 今天，就带大家简单看一看《第二个信号》的第一个案子。",
+        "bvid": "BV18pCizLE2N",
+        "author": "小片片说大片",
+        "duration": "31:33",
+        "cover": "//i0.hdslb.com/bfs/archive/06853e7790e4840fb24bdf9e9ce8f4fc0fa8aca4.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV18pCizLE2N&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "悬疑韩剧信号续作好看吗"
       },
       {
-        "title": "好朋友见面来一段这个，真是通透啊~",
-        "url": "https://www.bilibili.com/video/BV1nHkQzMES4",
+        "title": "VOGUE辣堡事件：一封邮件引发的开除，拆解奢品、明星、杂志的三角闭环，看懂Newhouse家族规则【花生AI】",
+        "url": "https://www.bilibili.com/video/BV1BLC6ziEns",
         "desc": "",
         "rank": 22,
         "kind": "video",
         "platform": "bilibili",
-        "description": "和山大也算是合上舞了~ 舞蹈来自何雨薇，王雅雪的剧目《牵》",
-        "content": "和山大也算是合上舞了~ 舞蹈来自何雨薇，王雅雪的剧目《牵》",
-        "bvid": "BV1nHkQzMES4",
-        "author": "颀三73",
-        "duration": "0:21",
-        "cover": "//i1.hdslb.com/bfs/archive/d3eaf86fe449e244b046f5414f520704bfaf87e5.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1nHkQzMES4&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "真人翻跳天下第一好"
+        "description": "",
+        "content": "",
+        "bvid": "BV1BLC6ziEns",
+        "author": "老猪解读",
+        "duration": "10:48",
+        "cover": "//i1.hdslb.com/bfs/archive/db3cc61c857a961ed6ab5aa84b462e79e3ac7902.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1BLC6ziEns&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "从VOGUE看时尚背后的商业逻辑"
       },
       {
         "title": "⚡️ 云 南 王 子 ⚡️",
@@ -494,42 +494,10 @@
         "hotTitle": "山歌版巴啦啦小魔仙"
       },
       {
-        "title": "观众苦等10年，9.2分悬疑神剧回归！跨越时空，重写结局！韩剧《信号》续作《第二个信号》",
-        "url": "https://www.bilibili.com/video/BV18pCizLE2N",
-        "desc": "",
-        "rank": 24,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "2016年，韩剧《信号》凭借跨时空对话破案的科幻设定，以及取材于真实事件的社会象征意义，征服了观众。 十年后《信号》推出第二季，非但没崩，而且还是原班人马、原来的风格。 今天，就带大家简单看一看《第二个信号》的第一个案子。",
-        "content": "2016年，韩剧《信号》凭借跨时空对话破案的科幻设定，以及取材于真实事件的社会象征意义，征服了观众。 十年后《信号》推出第二季，非但没崩，而且还是原班人马、原来的风格。 今天，就带大家简单看一看《第二个信号》的第一个案子。",
-        "bvid": "BV18pCizLE2N",
-        "author": "小片片说大片",
-        "duration": "31:33",
-        "cover": "//i0.hdslb.com/bfs/archive/06853e7790e4840fb24bdf9e9ce8f4fc0fa8aca4.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV18pCizLE2N&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "悬疑韩剧信号续作好看吗"
-      },
-      {
-        "title": "当浮两大白！请苑举正和苏恒吃湛江菜",
-        "url": "https://www.bilibili.com/video/BV1gWCiz1EH5",
-        "desc": "",
-        "rank": 25,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "本周五更新何以当归2Reaction！",
-        "content": "本周五更新何以当归2Reaction！",
-        "bvid": "BV1gWCiz1EH5",
-        "author": "食贫道",
-        "duration": "24:44",
-        "cover": "//i0.hdslb.com/bfs/archive/4f469ecbe2f47f909394faf49830a1e710167337.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1gWCiz1EH5&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "食贫道对谈台大教授"
-      },
-      {
         "title": "TLC闪存现货单周暴跌超20%：创今年最大单周跌幅｜显卡日报",
         "url": "https://www.bilibili.com/video/BV1UQCqz5E3b",
         "desc": "",
-        "rank": 26,
+        "rank": 24,
         "kind": "video",
         "platform": "bilibili",
         "description": "日报有用记得关注哦，你的鼓励真的很重要",
@@ -542,42 +510,10 @@
         "hotTitle": "TLC闪存创今年最大单周跌幅"
       },
       {
-        "title": "《原神》达妮卡角色PV——「冰锋海」",
-        "url": "https://www.bilibili.com/video/BV1sgCczqEZx",
-        "desc": "",
-        "rank": 27,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "在跨越了恐惧、渺小与迷茫后，人类在短暂的生命中铸造根基。 远望梦想，再踏入风浪之中。 中文CV： 达妮卡——朱婧 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤 日文CV： 达妮卡——原由实 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥 《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
-        "content": "在跨越了恐惧、渺小与迷茫后，人类在短暂的生命中铸造根基。 远望梦想，再踏入风浪之中。 中文CV： 达妮卡——朱婧 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤 日文CV： 达妮卡——原由实 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥 《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
-        "bvid": "BV1sgCczqEZx",
-        "author": "原神",
-        "duration": "10:53",
-        "cover": "//i2.hdslb.com/bfs/archive/032eebf9bfb5b051de1522b6e1c4a7299988ccbb.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1sgCczqEZx&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "原神达妮卡角色PV"
-      },
-      {
-        "title": "鸣潮的全新机甲！你到底藏着什么底牌！【水无月菌】",
-        "url": "https://www.bilibili.com/video/BV1tgCqzVEuo",
-        "desc": "",
-        "rank": 28,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "感谢观看！喜欢记得三连点个关注！",
-        "content": "感谢观看！喜欢记得三连点个关注！",
-        "bvid": "BV1tgCqzVEuo",
-        "author": "水无月菌",
-        "duration": "6:59",
-        "cover": "//i0.hdslb.com/bfs/archive/a7e43002b4031ca3d780d15e09ffba893a773d26.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1tgCqzVEuo&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "鸣潮新版本情报解析"
-      },
-      {
         "title": "大学生秸秆做猫砂拿了国家级特等奖？！【主播说三农】",
         "url": "https://www.bilibili.com/video/BV1VJCizEEY9",
         "desc": "",
-        "rank": 29,
+        "rank": 25,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
@@ -588,6 +524,70 @@
         "cover": "//i2.hdslb.com/bfs/archive/908deaebb1be7973f4e3043f065f4a8d599c1e26.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1VJCizEEY9&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "大学生用秸秆做猫砂获国家级特等奖"
+      },
+      {
+        "title": "野火大改！牢太加强！5听头登顶！季中更新终于来啦！",
+        "url": "https://www.bilibili.com/video/BV1XkCqznEAK",
+        "desc": "",
+        "rank": 26,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "野火要起飞了吗！？ 签约B站了！有KPI了！大家点点赞感谢",
+        "content": "野火要起飞了吗！？ 签约B站了！有KPI了！大家点点赞感谢",
+        "bvid": "BV1XkCqznEAK",
+        "author": "Key725",
+        "duration": "10:55",
+        "cover": "//i2.hdslb.com/bfs/archive/404ba38396ea26e9036df7c7ea973c0125af310f.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1XkCqznEAK&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "三角洲季中更新速览"
+      },
+      {
+        "title": "2027，是个什么年？",
+        "url": "https://www.bilibili.com/video/BV1htC6ztEvT",
+        "desc": "",
+        "rank": 27,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "同志，准备好迎接充满“知识点”的2027年吧！（央视网）",
+        "content": "同志，准备好迎接充满“知识点”的2027年吧！（央视网）",
+        "bvid": "BV1htC6ztEvT",
+        "author": "新华社",
+        "duration": "0:34",
+        "cover": "//i2.hdslb.com/bfs/archive/bc0b77f0bf131b5b9c763915f477b026a7bf2601.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1htC6ztEvT&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "2027年承载了哪些特殊意义"
+      },
+      {
+        "title": "【莱说赛事】大表哥、京介官宣下放！我有一计可使FAZE幽而复明！",
+        "url": "https://www.bilibili.com/video/BV1mdCzzJEsj",
+        "desc": "",
+        "rank": 28,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1mdCzzJEsj",
+        "author": "莱昂凯shyeark",
+        "duration": "3:5",
+        "cover": "//i0.hdslb.com/bfs/archive/1afde6e24274373e6f86fcda714eb02b7527435b.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1mdCzzJEsj&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "猎鹰下放两员大将是要推倒重来吗"
+      },
+      {
+        "title": "当浮两大白！请苑举正和苏恒吃湛江菜",
+        "url": "https://www.bilibili.com/video/BV1gWCiz1EH5",
+        "desc": "",
+        "rank": 29,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "本周五更新何以当归2Reaction！",
+        "content": "本周五更新何以当归2Reaction！",
+        "bvid": "BV1gWCiz1EH5",
+        "author": "食贫道",
+        "duration": "24:44",
+        "cover": "//i0.hdslb.com/bfs/archive/4f469ecbe2f47f909394faf49830a1e710167337.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1gWCiz1EH5&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "食贫道对谈台大教授"
       },
       {
         "title": "《异环》1.6版本PV丨绯愿的终幕曲",
@@ -960,6 +960,46 @@
         "rank": 5
       },
       {
+        "title": "阿里云：智算版CPFS将于12月25日停止新购",
+        "url": "https://m.36kr.com/newsflashes/4106152830240256",
+        "desc": "36氪获悉，阿里云公告，由于产品策略调整，智算版CPFS即将停止新购，建议使用全栈自研CPFS系列产品。2026年12月25日，停止新购服务，已购买的客户仍可继续使用至服务到期。",
+        "cover": "",
+        "date": 1796892071979,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
+        "title": "SpaceX预计美国四个超算园区投资总额达1640亿美元",
+        "url": "https://m.36kr.com/newsflashes/4106142592370183",
+        "desc": "马斯克旗下的SpaceX公司周四公布计划，将在美国四座超算园区合计投入1640亿美元，承诺新增7000个就业岗位，同时保障当地社区免受电价上涨带来的冲击。这笔投资涵盖了位于田纳西州孟菲斯和密西西比州索斯黑文的现有设施，以及计划在亚利桑那州和德克萨斯州“星际基地”（Starbase）建设的园区。（新浪财经）",
+        "cover": "",
+        "date": 1796891710000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 7
+      },
+      {
+        "title": "宜家中国旗下徐州公司增资至2.42亿，增幅10%",
+        "url": "https://m.36kr.com/newsflashes/4106109051258368",
+        "desc": "36氪获悉，天眼查App显示，近日，徐州宜家家居有限公司发生工商变更，注册资本由2.2亿人民币增至2.42亿人民币，增幅10%。该公司成立于2017年3月，法定代表人为宋颖爱，经营范围包括自有房屋租赁、非居住房地产租赁、电动汽车充电基础设施运营等，由宜家（中国）投资有限公司全资持股。",
+        "cover": "",
+        "date": 1796891519000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 8
+      },
+      {
+        "title": "中国船企订单排到2030年，全球新船订单涌向中国",
+        "url": "https://m.36kr.com/newsflashes/4106133027948034",
+        "desc": "当下全球造船市场的竞争，正从订单数量转向产品技术、建造效率等方面。中国船企在保持规模优势的同时，正向高技术、高附加值船型升级，国产高端船型加速出海。有企业手握57艘LNG船订单，舱容规模全球第一，排期已经排至2030年之后。今年以来，全球新船订单继续向中国船企集聚。前三季度，中国造船完工量5805万载重吨，同比增长50.7%。新接订单量17529万载重吨，同比增长163.2%。手持订单量39913万载重吨，同比增长64.8%。（央视财经）",
+        "cover": "",
+        "date": 1796891228000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 9
+      },
+      {
         "title": "大北农：11月商品肥猪销售收入2.72亿元，同比下降41.76%",
         "url": "https://m.36kr.com/newsflashes/4106133881357831",
         "desc": "36氪获悉，大北农公告，2026年11月公司商品肥猪销售数量为21.33万头，销售收入2.72亿元。其中销售数量环比变动-4.26%，同比变动-32.37%；销售收入环比变动-5.23%，同比变动-41.76%；销售均价9.5元/公斤。2026年1-11月，公司累计销售商品肥猪333.43万头，同比变动6.8%。累计销售收入43.11亿元，同比变动-19.68%。",
@@ -967,7 +1007,7 @@
         "date": 1796890999000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 10
       },
       {
         "title": "民和股份：11月商品代鸡苗销量2683.52万只，同比下降3.43%",
@@ -977,7 +1017,7 @@
         "date": 1796890765000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 11
       },
       {
         "title": "重庆建工：中标多项工程项目 合计金额约25.58亿元",
@@ -987,7 +1027,7 @@
         "date": 1796890473811,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 12
       },
       {
         "title": "恒指收跌0.08%，恒生科技指数涨0.74%",
@@ -997,7 +1037,7 @@
         "date": 1796890202340,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 13
       },
       {
         "title": "长城汽车在深圳成立新销售服务公司，注册资本500万",
@@ -1007,7 +1047,7 @@
         "date": 1796889872000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 14
       },
       {
         "title": "央行：2026年3季度末金融业机构总资产567.2万亿元",
@@ -1017,7 +1057,7 @@
         "date": 1796889790253,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 15
       },
       {
         "title": "雀巢计划2027至2030年向马来西亚投资逾2亿瑞郎",
@@ -1027,7 +1067,7 @@
         "date": 1796889399286,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 16
       },
       {
         "title": "宗馥莉公司申请注册天选AD人商标",
@@ -1037,7 +1077,7 @@
         "date": 1796888923907,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 17
       },
       {
         "title": "焕新极氪009光辉正式开启预售，将于12月17日上市",
@@ -1047,7 +1087,7 @@
         "date": 1796888777255,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 18
       },
       {
         "title": "李成钢：中国是“超级买家” 愿与贸易伙伴共同做大蛋糕",
@@ -1057,7 +1097,7 @@
         "date": 1796888621303,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 19
       },
       {
         "title": "艾森股份：科创半导体ETF华夏增持至5%",
@@ -1067,7 +1107,7 @@
         "date": 1796888528148,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 20
       },
       {
         "title": "飞猪推出“AI旗舰店”，市场信息处理用时缩减90%",
@@ -1077,7 +1117,7 @@
         "date": 1796888061403,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 21
       },
       {
         "title": "火山引擎否认要求客户“二选一”传闻：Seedance 3.0无首发权和折扣计划",
@@ -1087,7 +1127,7 @@
         "date": 1796887962379,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 22
       },
       {
         "title": "美国会提出法案要求平台登记下载中国AI工具的人员，外交部回应",
@@ -1097,7 +1137,7 @@
         "date": 1796887697019,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 23
       },
       {
         "title": "美众院通过禁止所有中国汽车进口的法案，外交部：损害的是美国消费者利益",
@@ -1107,7 +1147,7 @@
         "date": 1796887455808,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 24
       },
       {
         "title": "中国已与33个国家和地区签署26个自贸协定",
@@ -1117,55 +1157,15 @@
         "date": 1796887341343,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "英伟达CFO克雷斯担任临时CEO的11天赚取2025万美元",
-        "url": "https://m.36kr.com/newsflashes/4106080865928969",
-        "desc": "担任英伟达首席财务官（CFO）长达13年的科莱特·克雷斯（Colette Kress），因短暂担任公司临时首席执行官（CEO）而获得了一笔丰厚的薪酬。周三公布的一份监管文件显示，克雷斯将获得25万美元的现金津贴，以及目标价值为2000万美元的股票奖励，后者将在两年内按季度分批归属。这笔薪酬是对克雷斯担任临时CEO的额外补偿。在英伟达创始人黄仁勋经历引人注目的下台与回归风波期间，克雷斯担任了11天的临时CEO。（新浪财经）",
-        "cover": "",
-        "date": 1796887287227,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "中国关税总水平降至7.3%，低于加入世贸组织承诺",
-        "url": "https://m.36kr.com/newsflashes/4106073804178947",
-        "desc": "从10日举行的国新办新闻发布会上获悉，中国加入世界贸易组织25年来，关税总水平从15.3%降至7.3%，低于9.8%的加入世贸组织承诺。服务贸易实际开放近120个分部门，增值电信、生物技术等服务业领域开放试点有序推进，金融、制造业领域准入限制已全部“清零”。（新华社）",
-        "cover": "",
-        "date": 1796886856212,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "加入世贸组织以来中国经济总量增长11倍多",
-        "url": "https://m.36kr.com/newsflashes/4106073386272516",
-        "desc": "从10日举行的国新办新闻发布会上获悉，中国加入世界贸易组织25年来，经济总量增长11倍多，从世界第六位上升到第二位；货物贸易增长11倍多，从世界第六位上升到第一位；服务贸易增长13倍多，从世界第十一位上升到第二位；利用外资稳居发展中国家首位，对外直接投资连续9年保持世界前三。（新华社）",
-        "cover": "",
-        "date": 1796886830705,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 24
-      },
-      {
-        "title": "中汽协：11月新能源汽车产销同比分别增长12.2%和12.5%",
-        "url": "https://m.36kr.com/newsflashes/4106053810275843",
-        "desc": "36氪获悉，12月10日，中国汽车工业协会数据显示，2026年11月，新能源汽车产销分别完成210.9万辆和205万辆，同比分别增长12.2%和12.5%。新能源汽车新车销量达到汽车新车总销量的66.4%。1-11月，新能源汽车产销分别完成1661.8万辆和1646.1万辆，同比分别增长11.5%和11.4%，新能源汽车新车销量达到汽车新车总销量的56%。",
-        "cover": "",
-        "date": 1796886467000,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 25
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796891162625,
-    "bilibili": 1796891171132,
-    "qbitai": 1796862395060,
-    "36kr": 1796862395337
+    "thepaper": 1796892063631,
+    "bilibili": 1796892066968,
+    "qbitai": 1796863289391,
+    "36kr": 1796863289775
   },
   "failures": {}
 }
