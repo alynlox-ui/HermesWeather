@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:26:46Z",
+  "updatedAt": "2026-12-10T06:41:53Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -334,19 +334,19 @@
         "hotTitle": "原神冰之女皇角色PV"
       },
       {
-        "title": "【高下立判】LEV 3-0 TE, TE拼尽全力，利维坦：借过一下",
-        "url": "https://www.bilibili.com/video/BV1xwCJzREE6",
+        "title": "CHICHOO钱包首秀！LEV横扫TE晋级决赛！【奶爸侃瓦426】",
+        "url": "https://www.bilibili.com/video/BV1DuCEzcEhH",
         "desc": "",
         "rank": 14,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
         "content": "",
-        "bvid": "BV1xwCJzREE6",
-        "author": "小徐还在绕",
-        "duration": "3:24",
-        "cover": "//i0.hdslb.com/bfs/archive/cd15609aec86483ea1f51252e0a23017de2fca8c.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1xwCJzREE6&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "bvid": "BV1DuCEzcEhH",
+        "author": "解说奶爸",
+        "duration": "5:52",
+        "cover": "//i0.hdslb.com/bfs/archive/2f67e222fb0768baede0d9773332f6a6e20d4c7d.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1DuCEzcEhH&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "LEV战胜TE VCT"
       },
       {
@@ -568,7 +568,7 @@
         "content": "-",
         "bvid": "BV1ivCjziEr6",
         "author": "MTC君",
-        "duration": "300:10",
+        "duration": "360:12",
         "cover": "//i0.hdslb.com/bfs/archive/8f7baca52bdbd5f8de1352a6b1486066de8cf2eb.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ivCjziEr6&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "FUT vs NAVI 新加坡Major"
@@ -1162,10 +1162,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796912763328,
-    "bilibili": 1796912772512,
-    "qbitai": 1796884005775,
-    "36kr": 1796884006111
+    "thepaper": 1796913662457,
+    "bilibili": 1796912656052,
+    "qbitai": 1796884913352,
+    "36kr": 1796884913661
   },
   "failures": {}
 }
