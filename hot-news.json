@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:41:39Z",
+  "updatedAt": "2026-12-11T00:56:32Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -526,19 +526,19 @@
         "hotTitle": "NBA巨星亚历山大来B站了"
       },
       {
-        "title": "[DWC/Dynamix Fanmade]Among Wolves C5/H10/G15",
-        "url": "https://www.bilibili.com/video/BV1CqYEeKEfg",
+        "title": "【2026上海电竞大师赛】第五人格项目 A组循环赛 REV vs 成都Wolves",
+        "url": "https://www.bilibili.com/video/BV1rrCszYEMP",
         "desc": "",
         "rank": 26,
         "kind": "video",
         "platform": "bilibili",
-        "description": "Track:Among Wolves Artist:Iris Difficulty:C5/H10/G15 Noter:A4:隠士「アヌビス」 感谢大神们的改谱以及建议！写这张图的初衷纯粹是因为听着曲子非常震撼，我是iris厨 苍蓝一直在问我这歌为什么写15，捅死你",
-        "content": "Track:Among Wolves Artist:Iris Difficulty:C5/H10/G15 Noter:A4:隠士「アヌビス」 感谢大神们的改谱以及建议！写这张图的初衷纯粹是因为听着曲子非常震撼，我是iris厨 苍蓝一直在问我这歌为什么写15，捅死你",
-        "bvid": "BV1CqYEeKEfg",
-        "author": "Algax",
-        "duration": "7:44",
-        "cover": "//i1.hdslb.com/bfs/archive/eb98b059637893b41d9627ca673e3f7b3c61555f.png",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1CqYEeKEfg&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "上海电竞大师赛直播录像 2026上海电竞大师赛第五人格项目将于12月11日-12日举行。第五人格职业联赛秋季赛常规赛前四强成都Wolves、ACT、GR、北京WBG将与来自泰国和马来西亚的THA、REV同场竞技，争夺本次大师赛的桂冠，让我们拭目以待！",
+        "content": "上海电竞大师赛直播录像 2026上海电竞大师赛第五人格项目将于12月11日-12日举行。第五人格职业联赛秋季赛常规赛前四强成都Wolves、ACT、GR、北京WBG将与来自泰国和马来西亚的THA、REV同场竞技，争夺本次大师赛的桂冠，让我们拭目以待！",
+        "bvid": "BV1rrCszYEMP",
+        "author": "极光Mark",
+        "duration": "41:29",
+        "cover": "//i1.hdslb.com/bfs/archive/e9075c258ebfe855b93f250e2e5925ad3135d0e0.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1rrCszYEMP&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "REV vs Wolves 上海电竞大师赛"
       },
       {
@@ -950,6 +950,36 @@
         "rank": 4
       },
       {
+        "title": "越南军队电信工业集团Viettel与空客直升机签署合作协议，探索航空零部件制造",
+        "url": "https://m.36kr.com/newsflashes/4107586929837829",
+        "desc": "12月11日，越南军队电信工业集团Viettel与空客直升机公司签署战略合作协议，计划评估越南航空零部件制造及飞机维修、维护和大修能力，并探索将越南纳入空客直升机全球生产供应链的可能性。双方还将评估越南制造飞机结构件和集成设备的准备情况。（界面）",
+        "cover": "",
+        "date": 1796979210073,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "开滦股份：4万吨/年尼龙66工程项目投产",
+        "url": "https://m.36kr.com/newsflashes/4107583415715586",
+        "desc": "36氪获悉，开滦股份公告，全资子公司唐山中浩化工有限公司4万吨/年尼龙66工程项目目前正式投入生产。",
+        "cover": "",
+        "date": 1796978995588,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
+        "title": "金刚光伏：签署1.59亿元高性能服务器销售合同",
+        "url": "https://m.36kr.com/newsflashes/4107576912643840",
+        "desc": "36氪获悉，金刚光伏公告，全资孙公司北京金刚向算力客户C分批次交付高性能服务器并签署相关销售合同，合同含税总金额1.59亿元，合同金额占公司最近一期经审计主营业务收入的52.86%。",
+        "cover": "",
+        "date": 1796978598672,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 7
+      },
+      {
         "title": "华正新材：拟50亿元投资建设高端电子基材及IC载板材料智能制造基地",
         "url": "https://m.36kr.com/newsflashes/4107574356494082",
         "desc": "36氪获悉，华正新材公告，公司拟投资建设高端电子基材及IC载板材料智能制造基地，项目聚焦应用于AI算力、先进通信、汽车智驾、半导体封装等战略新兴领域的电子基材及关键半导体芯片封装材料的研发与生产，项目总投资预计为50亿元。",
@@ -957,7 +987,17 @@
         "date": 1796978442657,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 8
+      },
+      {
+        "title": "Lucid在美召回逾2.7万辆汽车，前排乘客安全气囊或无法正常展开",
+        "url": "https://m.36kr.com/newsflashes/4107573891565063",
+        "desc": "12月11日消息，美国国家公路交通安全管理局（NHTSA）发布召回信息显示，Lucid USA公司将召回部分2022年至2026年款Air车型，共涉及27826辆汽车。由于前排乘客安全气囊可能存在制造缺陷，发生碰撞时或无法正常展开，增加乘员受伤风险。此次召回编号为26V803000，涉及部件为安全气囊。（界面）",
+        "cover": "",
+        "date": 1796978414280,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 9
       },
       {
         "title": "瑞银上调美联储2027年利率预测，预计1月和3月各加息25个基点",
@@ -967,7 +1007,7 @@
         "date": 1796977686767,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 10
       },
       {
         "title": "国际油价跌幅扩大至5%",
@@ -977,7 +1017,7 @@
         "date": 1796977508925,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 11
       },
       {
         "title": "恒指收跌0.88%，恒生科技指数涨0.31%",
@@ -987,7 +1027,7 @@
         "date": 1796976728616,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 12
       },
       {
         "title": "现货黄金向上触及3700美元",
@@ -997,7 +1037,7 @@
         "date": 1796976079720,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 13
       },
       {
         "title": "OpenAI测试新功能：可替你打电话",
@@ -1007,7 +1047,7 @@
         "date": 1796975694198,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 14
       },
       {
         "title": "香港与伦敦金银市场协会签署协议，落实黄金交割标准",
@@ -1017,7 +1057,7 @@
         "date": 1796975441744,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 15
       },
       {
         "title": "上海：推进保险资金投资黄金业务试点扩围，吸引资管资金等中长期资金投资黄金",
@@ -1027,7 +1067,7 @@
         "date": 1796974869237,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 16
       },
       {
         "title": "上海：加强跨部门监管合作，打击跨境收支领域违法违规活动",
@@ -1037,7 +1077,7 @@
         "date": 1796974827951,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 17
       },
       {
         "title": "上海：鼓励企业集团在沪设立财资中心，依托资金池集中管理使用全球资金",
@@ -1047,7 +1087,7 @@
         "date": 1796974777355,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 18
       },
       {
         "title": "上海：推动金融领域算力、语料、评测体系、中试基地等人工智能应用基础设施建设",
@@ -1057,7 +1097,7 @@
         "date": 1796974737539,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 19
       },
       {
         "title": "上海：到2030年，基本建成人民币资产全球配置中心、风险管理中心",
@@ -1067,7 +1107,7 @@
         "date": 1796974682278,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 20
       },
       {
         "title": "苹果推出托管式分期购iPhone机制，逾期未还款手机将受限",
@@ -1077,7 +1117,7 @@
         "date": 1796974347804,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 21
       },
       {
         "title": "春秋电子：依托现有结构件产品拓展机器人领域应用，但目前规模较小",
@@ -1087,7 +1127,7 @@
         "date": 1796973807680,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 22
       },
       {
         "title": "数据港：已建成并运营36座数据中心",
@@ -1097,7 +1137,7 @@
         "date": 1796973782715,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 23
       },
       {
         "title": "Stellantis与加拿大政府、安大略省及工会达成协议，将重新开发布兰普顿工厂",
@@ -1107,55 +1147,15 @@
         "date": 1796973056644,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
-      },
-      {
-        "title": "习近平将赴美国出席二十国集团领导人峰会",
-        "url": "https://m.36kr.com/newsflashes/4107482588661507",
-        "desc": "应美利坚合众国总统特朗普邀请，国家主席习近平将于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。（央视新闻）",
-        "cover": "",
-        "date": 1796972841593,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "A股三大指数集体收跌，贵金属板块下挫",
-        "url": "https://m.36kr.com/newsflashes/4107477874378244",
-        "desc": "36氪获悉，A股三大指数集体收跌，沪指跌0.65%，深成指跌1.03%，创业板指跌0.96%；半导体、电脑硬件、贵金属板块领跌，盛合晶微跌超9%，协创数据跌超6%，赤峰黄金跌超5%；冰雪旅游、家电、宠物经济概念走强，冰山冷热涨停，海信家电涨超6%，乖宝宠物涨超4%。",
-        "cover": "",
-        "date": 1796972553856,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "环球音乐集团与淡马锡拟建立合资公司",
-        "url": "https://m.36kr.com/newsflashes/4107466328278789",
-        "desc": "36氪获悉，环球音乐集团与淡马锡今日宣布，计划成立“星乐章（Strait Music）”，通过这一合资公司投资来自大中华区及海外华人群体的音乐曲库，并支持其发展。拟设立的合资公司的初始股权投资承诺总额预计为8亿美元（10亿新加坡元）。",
-        "cover": "",
-        "date": 1796971849139,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "华电国际在安徽成立能源公司，注册资本38亿",
-        "url": "https://m.36kr.com/newsflashes/4107458102216452",
-        "desc": "36氪获悉，天眼查App显示，近日，华电（安徽）能源有限公司成立，法定代表人为何辉，注册资本38亿人民币，经营范围包括发电业务、输电业务、供（配）电业务等，由华电国际全资持股。",
-        "cover": "",
-        "date": 1796971347059,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 24
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796978463984,
+    "thepaper": 1796979363847,
     "bilibili": 1796977764486,
-    "qbitai": 1796949698952,
-    "36kr": 1796949699372
+    "qbitai": 1796950592426,
+    "36kr": 1796950592753
   },
   "failures": {}
 }
