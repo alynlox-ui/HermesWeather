@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:41:31Z",
+  "updatedAt": "2026-12-11T05:56:38Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -158,19 +158,19 @@
         "hotTitle": "考前一晚速通四六级"
       },
       {
-        "title": "【CSBOY弹幕录播】Vitality-1W丨Spirit-FURIA丨新加坡Major八强 2026年12月11日",
-        "url": "https://www.bilibili.com/video/BV1GZCszXE93",
+        "title": "【PGL新加坡Major】FURIA vs Spirit 12月11日 淘汰赛",
+        "url": "https://www.bilibili.com/video/BV1KvC4zjEjW",
         "desc": "",
         "rank": 3,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1GZCszXE93",
-        "author": "MTC君",
-        "duration": "240:8",
-        "cover": "//i0.hdslb.com/bfs/archive/8f7baca52bdbd5f8de1352a6b1486066de8cf2eb.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1GZCszXE93&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "【PGL新加坡Major】FURIA vs Spirit 12月11日 淘汰赛",
+        "content": "【PGL新加坡Major】FURIA vs Spirit 12月11日 淘汰赛",
+        "bvid": "BV1KvC4zjEjW",
+        "author": "CSGO官方赛事",
+        "duration": "92:51",
+        "cover": "//i1.hdslb.com/bfs/archive/616681bfccad5a1c6331b6fcfcd4a09e95adb01a.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1KvC4zjEjW&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "FURIA vs Spirit 新加坡Major"
       },
       {
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+        "url": "https://www.qbitai.com/2026/12/516571.html",
+        "desc": "SenseNova Realita",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/c43c90d67fbc39556380b97c116b8a3e.png",
+        "date": "2026-12-11T21:53:48",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
         "url": "https://www.qbitai.com/2026/12/516558.html",
         "desc": "“部分前沿研究能力超出预期”",
@@ -615,7 +625,7 @@
         "date": "2026-12-11T18:59:39",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
@@ -625,7 +635,7 @@
         "date": "2026-12-11T16:36:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
@@ -635,7 +645,7 @@
         "date": "2026-12-11T16:31:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "刚刚，OpenAI被曝解散了数学团队",
@@ -645,7 +655,7 @@
         "date": "2026-12-11T13:29:48",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
@@ -655,7 +665,7 @@
         "date": "2026-12-11T10:50:22",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
@@ -665,7 +675,7 @@
         "date": "2026-12-11T10:35:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
@@ -675,7 +685,7 @@
         "date": "2026-12-11T09:44:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
@@ -685,7 +695,7 @@
         "date": "2026-12-11T09:35:42",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "开源社区骂开了！****“开源模型下载要实名登记”",
@@ -695,7 +705,7 @@
         "date": "2026-12-11T08:26:16",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
@@ -705,7 +715,7 @@
         "date": "2026-12-10T18:39:10",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
@@ -715,7 +725,7 @@
         "date": "2026-12-10T17:09:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
@@ -725,7 +735,7 @@
         "date": "2026-12-10T16:54:39",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
@@ -735,7 +745,7 @@
         "date": "2026-12-10T15:23:45",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
@@ -745,7 +755,7 @@
         "date": "2026-12-10T15:10:13",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
@@ -755,7 +765,7 @@
         "date": "2026-12-10T14:13:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
@@ -765,7 +775,7 @@
         "date": "2026-12-10T14:07:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
@@ -775,7 +785,7 @@
         "date": "2026-12-10T11:56:41",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
@@ -785,7 +795,7 @@
         "date": "2026-12-09T23:49:30",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
@@ -795,7 +805,7 @@
         "date": "2026-12-09T23:22:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
@@ -805,7 +815,7 @@
         "date": "2026-12-09T18:24:25",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
@@ -815,7 +825,7 @@
         "date": "2026-12-09T18:02:40",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
@@ -825,7 +835,7 @@
         "date": "2026-12-09T17:56:30",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
@@ -835,7 +845,7 @@
         "date": "2026-12-09T17:03:07",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
@@ -845,7 +855,7 @@
         "date": "2026-12-09T16:49:09",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
@@ -855,7 +865,7 @@
         "date": "2026-12-09T16:26:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
@@ -865,7 +875,7 @@
         "date": "2026-12-09T14:37:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "千问创作上线HappyWan，首次生成限时免费",
@@ -875,7 +885,7 @@
         "date": "2026-12-09T10:36:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
@@ -885,7 +895,7 @@
         "date": "2026-12-08T23:42:49",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
@@ -893,16 +903,6 @@
         "desc": "站到人与AI第一次交换意图的入口",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/6ee5a500a2ff5c140ba89d23341a64df.png",
         "date": "2026-12-08T23:31:18",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "倒计时1天！明天一起MEET2027！",
-        "url": "https://www.qbitai.com/2026/12/515992.html",
-        "desc": "就在明天，不见不散！",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/ebba1ec2433867dbd574fe5df789fe8d-e1796725992204.jpeg",
-        "date": "2026-12-08T18:33:26",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796996463945,
-    "bilibili": 1796996466878,
-    "qbitai": 1796967691128,
-    "36kr": 1796967691439
+    "thepaper": 1796997366228,
+    "bilibili": 1796996398616,
+    "qbitai": 1796968598107,
+    "36kr": 1796968598447
   },
   "failures": {}
 }
