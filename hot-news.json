@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:41:53Z",
+  "updatedAt": "2026-12-10T23:57:00Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -382,19 +382,19 @@
         "hotTitle": "时之笛重制版获TGA最佳艺术指导"
       },
       {
-        "title": "DOTA2第一人，Yatoro荣获TGA年度最佳电竞选手",
-        "url": "https://www.bilibili.com/video/BV1NoCxzGEb5",
+        "title": "《燕云十六声》获得TGA最佳手游奖",
+        "url": "https://www.bilibili.com/video/BV1vhCWzHExr",
         "desc": "",
         "rank": 17,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
         "content": "",
-        "bvid": "BV1NoCxzGEb5",
-        "author": "波特看刀塔",
-        "duration": "1:0",
-        "cover": "//i0.hdslb.com/bfs/archive/94387d66387d170171316eb0a197b3bfbe927da9.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1NoCxzGEb5&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "bvid": "BV1vhCWzHExr",
+        "author": "stephanErlinda",
+        "duration": "0:23",
+        "cover": "//i2.hdslb.com/bfs/archive/876435042c41a057f172ff6cf6e30bc9a23e6bcc.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1vhCWzHExr&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "英雄联盟获TGA最佳电竞游戏奖"
       },
       {
@@ -950,6 +950,26 @@
         "rank": 4
       },
       {
+        "title": "OpenAI测试新功能：可替你打电话",
+        "url": "https://m.36kr.com/newsflashes/4107529325741574",
+        "desc": "OpenAI正在测试一项新功能，允许其AI代理Dots替用户拨打电话，初期面向小范围用户。OpenAI负责Dots开发工作的Samir Ahmed表示，该AI在通话中始终会披露自己是AI助手。此前，Muse、Grok Bot和Gemini也推出了类似功能，科技公司正竞相打造能够处理任务的助手。OpenAI尚未宣布该电话通话功能何时面向更广泛用户，以及哪些订阅层级将包含该功能。（新浪财经）",
+        "cover": "",
+        "date": 1796975694198,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "香港与伦敦金银市场协会签署协议，落实黄金交割标准",
+        "url": "https://m.36kr.com/newsflashes/4107525189535240",
+        "desc": "香港与伦敦金银市场协会签署协议，落实黄金交割标准。（新浪财经）",
+        "cover": "",
+        "date": 1796975441744,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
         "title": "上海：推进保险资金投资黄金业务试点扩围，吸引资管资金等中长期资金投资黄金",
         "url": "https://m.36kr.com/newsflashes/4107515809580804",
         "desc": "36氪获悉，上海市委、市政府印发《上海国际金融中心建设“十五五”规划》。其中提出，持续推动货币、外汇等市场发展。丰富银行间本币市场交易品种。稳步增加外汇交易市场主体，优化交易机制，支持丰富挂牌币种，便利企业开展资金汇兑、管理汇率风险。推进保险资金投资黄金业务试点扩围，吸引资管资金等中长期资金投资黄金。推动完善票据市场制度规则，优化票据市场基础设施服务，规范供应链金融业务。",
@@ -957,7 +977,7 @@
         "date": 1796974869237,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 7
       },
       {
         "title": "上海：加强跨部门监管合作，打击跨境收支领域违法违规活动",
@@ -967,7 +987,7 @@
         "date": 1796974827951,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 8
       },
       {
         "title": "上海：鼓励企业集团在沪设立财资中心，依托资金池集中管理使用全球资金",
@@ -977,7 +997,7 @@
         "date": 1796974777355,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 9
       },
       {
         "title": "上海：推动金融领域算力、语料、评测体系、中试基地等人工智能应用基础设施建设",
@@ -987,7 +1007,7 @@
         "date": 1796974737539,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 10
       },
       {
         "title": "上海：到2030年，基本建成人民币资产全球配置中心、风险管理中心",
@@ -997,7 +1017,7 @@
         "date": 1796974682278,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 11
       },
       {
         "title": "苹果推出托管式分期购iPhone机制，逾期未还款手机将受限",
@@ -1007,7 +1027,7 @@
         "date": 1796974347804,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 12
       },
       {
         "title": "春秋电子：依托现有结构件产品拓展机器人领域应用，但目前规模较小",
@@ -1017,7 +1037,7 @@
         "date": 1796973807680,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 13
       },
       {
         "title": "数据港：已建成并运营36座数据中心",
@@ -1027,7 +1047,7 @@
         "date": 1796973782715,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 14
       },
       {
         "title": "Stellantis与加拿大政府、安大略省及工会达成协议，将重新开发布兰普顿工厂",
@@ -1037,7 +1057,7 @@
         "date": 1796973056644,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "习近平将赴美国出席二十国集团领导人峰会",
@@ -1047,7 +1067,7 @@
         "date": 1796972841593,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "A股三大指数集体收跌，贵金属板块下挫",
@@ -1057,7 +1077,7 @@
         "date": 1796972553856,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "环球音乐集团与淡马锡拟建立合资公司",
@@ -1067,7 +1087,7 @@
         "date": 1796971849139,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "华电国际在安徽成立能源公司，注册资本38亿",
@@ -1077,7 +1097,7 @@
         "date": 1796971347059,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 19
       },
       {
         "title": "中金公司旗下嘉兴传云物联网技术公司增资至3.5亿，增幅约69%",
@@ -1087,7 +1107,7 @@
         "date": 1796971121408,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 20
       },
       {
         "title": "渣打银行预计英国央行下周加息25个基点",
@@ -1097,7 +1117,7 @@
         "date": 1796970610000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 21
       },
       {
         "title": "亨通光电在江苏成立光芯互联科技公司，注册资本2亿",
@@ -1107,7 +1127,7 @@
         "date": 1796970220000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 22
       },
       {
         "title": "机构：全球加速转向后量子密码，带动网络通信、存储器升级",
@@ -1117,7 +1137,7 @@
         "date": 1796969791000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 23
       },
       {
         "title": "中共中央对外联络部部长刘海星会见法国外长巴罗",
@@ -1127,35 +1147,15 @@
         "date": 1796969156000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "我国首次实现全连接量子网络突破无中继网络容量界限",
-        "url": "https://m.36kr.com/newsflashes/4107419219641862",
-        "desc": "从北京市科委、中关村管委会获悉，近日，北京量子信息科学研究院光量子通信与器件团队联合中国人民大学、中国计量科学研究院、南京大学等单位，在北京市实地光纤网络中成功构建长距离全连接相干量子通信网络，实现三个异地独立用户之间所有用户对的并行安全密钥分发，简单来说，就是三个用户之间可以“两两同时”生成安全密钥，不必再像传统通话那样“轮流切换”。该成果密钥生成速率较此前同类光纤全连接量子网络提升超过三个数量级（1000倍）——相当于从“千”的量级跃升到“兆”的量级；并进一步将用户对通信链路拓展至440公里以上，首次实现全连接量子通信网络性能超越无中继网络容量界限。（央视新闻）",
-        "cover": "",
-        "date": 1796968973855,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "珠海港控股集团增资至约64.3亿",
-        "url": "https://m.36kr.com/newsflashes/4107386253608711",
-        "desc": "36氪获悉，天眼查App显示，近日，珠海港控股集团有限公司发生工商变更，注册资本由44.3亿人民币增至约64.3亿人民币，增幅约45%。珠海港控股集团有限公司成立于2008年12月，法定代表人为刘海涛，经营范围包括企业总部管理、以自有资金从事投资活动、港口货物装卸搬运活动等。股东信息显示，该公司由珠海交通控股集团有限公司、广东省财政厅共同持股。",
-        "cover": "",
-        "date": 1796968510000,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 24
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1796974878144,
+    "thepaper": 1796975776992,
     "bilibili": 1796974158840,
-    "qbitai": 1796946113324,
-    "36kr": 1796946113643
+    "qbitai": 1796947019912,
+    "36kr": 1796947020262
   },
   "failures": {}
 }
