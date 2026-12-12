@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:56:36Z",
+  "updatedAt": "2026-12-12T04:11:34Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -446,19 +446,19 @@
         "hotTitle": "莫桑比克有资源为何还富不了"
       },
       {
-        "title": "韩立直接秒开仙人",
-        "url": "https://www.bilibili.com/video/BV11qCfzPEJp",
+        "title": "这段韩立明显慌了 要是有降灵符 韩立应该不会怕了吧",
+        "url": "https://www.bilibili.com/video/BV1tVywz7Eh9",
         "desc": "",
         "rank": 21,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV11qCfzPEJp",
-        "author": "bili_68769026066",
-        "duration": "3:32",
-        "cover": "//i1.hdslb.com/bfs/archive/de52f2f2d43c06fdf2bdddc36639eecf90eb2c5c.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV11qCfzPEJp&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "",
+        "content": "",
+        "bvid": "BV1tVywz7Eh9",
+        "author": "梅川穵梓",
+        "duration": "0:34",
+        "cover": "//i1.hdslb.com/bfs/archive/ff436fecfdad43245e8042da5f3288d41e1e188c.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1tVywz7Eh9&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "韩立炼制降灵符"
       },
       {
@@ -1162,10 +1162,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797076564689,
-    "bilibili": 1797076573059,
-    "qbitai": 1797047795965,
-    "36kr": 1797047796311
+    "thepaper": 1797077464460,
+    "bilibili": 1797076573325,
+    "qbitai": 1797048693747,
+    "36kr": 1797048694077
   },
   "failures": {}
 }
