@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:41:38Z",
+  "updatedAt": "2026-12-12T06:56:39Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -126,19 +126,19 @@
     ],
     "bilibili": [
       {
-        "title": "【高下立判】AG 2-3 LEV 打满惜败！利维坦全胜夺冠，卢克肖25首杀9首死， f4ngeer尽力四图燃尽图五没办法了",
-        "url": "https://www.bilibili.com/video/BV1xmyNzQEMk",
+        "title": "demon1看AG对阵LEV！看到f4ngeer激情开鞭直接恶魔人格苏醒，拍手叫好！",
+        "url": "https://www.bilibili.com/video/BV1Z7yAzYEN2",
         "desc": "",
         "rank": 1,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
         "content": "",
-        "bvid": "BV1xmyNzQEMk",
-        "author": "小徐还在绕",
-        "duration": "4:51",
-        "cover": "//i2.hdslb.com/bfs/archive/456c5e61ce42218702850fb9caf66ea6a01f7b02.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1xmyNzQEMk&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "bvid": "BV1Z7yAzYEN2",
+        "author": "摸鱼小火龙",
+        "duration": "0:44",
+        "cover": "//i0.hdslb.com/bfs/archive/02d670447a5cc3e99ce105ffccda99b633bb6016.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Z7yAzYEN2&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "LEV战胜AG夺得国际源能邀请赛冠军"
       },
       {
@@ -1162,10 +1162,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797086466007,
+    "thepaper": 1797087367218,
     "bilibili": 1797085595252,
-    "qbitai": 1797057697946,
-    "36kr": 1797057698333
+    "qbitai": 1797058598739,
+    "36kr": 1797058599119
   },
   "failures": {}
 }
