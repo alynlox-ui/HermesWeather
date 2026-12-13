@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:56:37Z",
+  "updatedAt": "2026-12-13T03:11:34Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -168,7 +168,7 @@
         "content": "-",
         "bvid": "BV1r5CyzXET6",
         "author": "MTC君",
-        "duration": "210:7",
+        "duration": "270:9",
         "cover": "//i1.hdslb.com/bfs/archive/f9b1e69ea91830105689bd5664f8f04e1f202cfe.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1r5CyzXET6&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "NAVI vs FURIA 新加坡Major"
@@ -1162,10 +1162,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797159366875,
-    "bilibili": 1797159375466,
-    "qbitai": 1797130596822,
-    "36kr": 1797130597244
+    "thepaper": 1797160264344,
+    "bilibili": 1797159352820,
+    "qbitai": 1797131494523,
+    "36kr": 1797131494914
   },
   "failures": {}
 }
