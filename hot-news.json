@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:41:26Z",
+  "updatedAt": "2026-12-13T06:56:20Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -184,7 +184,7 @@
         "content": "【PGL新加坡Major】NAVI vs FURIA 12月13日 总决赛",
         "bvid": "BV1aqC2z1EJD",
         "author": "CSGO官方赛事",
-        "duration": "187:29",
+        "duration": "228:54",
         "cover": "//i0.hdslb.com/bfs/archive/2e7f1ae56d741de3e433f162752338116cf42233.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1aqC2z1EJD&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "NAVI vs FURIA 新加坡Major"
@@ -590,13 +590,33 @@
         "hotTitle": "假如游乐王子说广西方言"
       },
       {
-        "title": "塞尔维亚UP主解读塞军工厂事故",
-        "url": "https://search.bilibili.com/all?keyword=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9AUP%E4%B8%BB%E8%A7%A3%E8%AF%BB%E5%A1%9E%E5%86%9B%E5%B7%A5%E5%8E%82%E4%BA%8B%E6%95%85",
+        "title": "塞尔维亚军工厂特大爆炸事故",
+        "url": "https://www.bilibili.com/video/BV1ATCkzDEhB",
         "desc": "",
-        "rank": 30
+        "rank": 30,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "哎，今天还是国家公祭日 🖤",
+        "content": "哎，今天还是国家公祭日 🖤",
+        "bvid": "BV1ATCkzDEhB",
+        "author": "菲利蒲-Filip",
+        "duration": "38:43",
+        "cover": "//i2.hdslb.com/bfs/archive/a28f0d52f8d951d1dd4d50afc412f1dfc107017b.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ATCkzDEhB&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "塞尔维亚UP主解读塞军工厂事故"
       }
     ],
     "qbitai": [
+      {
+        "title": "2026年度AI十大趋势发布｜量子位智库",
+        "url": "https://www.qbitai.com/2026/12/516918.html",
+        "desc": "如何组织智能成为关键命题",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/2db1e6a58ad5c854e7f8cedca6a451f5.jpeg",
+        "date": "2026-12-13T22:40:54",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
       {
         "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
         "url": "https://www.qbitai.com/2026/12/516805.html",
@@ -605,7 +625,7 @@
         "date": "2026-12-13T22:35:32",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
@@ -615,7 +635,7 @@
         "date": "2026-12-13T14:52:53",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "OpenAI证明π与e代数独立，只用21页",
@@ -625,7 +645,7 @@
         "date": "2026-12-13T14:30:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
@@ -635,7 +655,7 @@
         "date": "2026-12-13T12:00:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
@@ -645,7 +665,7 @@
         "date": "2026-12-13T11:54:26",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
@@ -655,7 +675,7 @@
         "date": "2026-12-13T11:52:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "Qwen-SVG离大谱，连声音都能Coding了",
@@ -665,7 +685,7 @@
         "date": "2026-12-12T14:51:10",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
@@ -675,7 +695,7 @@
         "date": "2026-12-12T12:21:43",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "听懂，正在成为端侧智能的“第一瓶颈”",
@@ -685,7 +705,7 @@
         "date": "2026-12-12T10:52:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "京东这个Personal Agent，已经进化到替我尽孝了",
@@ -695,7 +715,7 @@
         "date": "2026-12-12T10:40:24",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
@@ -705,7 +725,7 @@
         "date": "2026-12-11T22:12:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
@@ -715,7 +735,7 @@
         "date": "2026-12-11T21:53:48",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
@@ -725,7 +745,7 @@
         "date": "2026-12-11T18:59:39",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
@@ -735,7 +755,7 @@
         "date": "2026-12-11T16:36:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
@@ -745,7 +765,7 @@
         "date": "2026-12-11T16:31:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "刚刚，OpenAI被曝解散了数学团队",
@@ -755,7 +775,7 @@
         "date": "2026-12-11T13:29:48",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
@@ -765,7 +785,7 @@
         "date": "2026-12-11T10:50:22",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
@@ -775,7 +795,7 @@
         "date": "2026-12-11T10:35:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
@@ -785,7 +805,7 @@
         "date": "2026-12-11T09:44:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
@@ -795,7 +815,7 @@
         "date": "2026-12-11T09:35:42",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "开源社区骂开了！****“开源模型下载要实名登记”",
@@ -805,7 +825,7 @@
         "date": "2026-12-11T08:26:16",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
@@ -815,7 +835,7 @@
         "date": "2026-12-10T18:39:10",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
@@ -825,7 +845,7 @@
         "date": "2026-12-10T17:09:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
@@ -835,7 +855,7 @@
         "date": "2026-12-10T16:54:39",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
@@ -845,7 +865,7 @@
         "date": "2026-12-10T15:23:45",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
@@ -855,7 +875,7 @@
         "date": "2026-12-10T15:10:13",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
@@ -865,7 +885,7 @@
         "date": "2026-12-10T14:13:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
@@ -875,7 +895,7 @@
         "date": "2026-12-10T14:07:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
@@ -883,16 +903,6 @@
         "desc": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/d95b0ee37e188820a6fb2abb34848350.png",
         "date": "2026-12-10T11:56:41",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-        "url": "https://www.qbitai.com/2026/12/516225.html",
-        "desc": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/article-image-15.jpg",
-        "date": "2026-12-09T23:49:30",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -1152,10 +1162,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797172864301,
+    "thepaper": 1797173764517,
     "bilibili": 1797171974987,
-    "qbitai": 1797144085876,
-    "36kr": 1797144086214
+    "qbitai": 1797144980447,
+    "36kr": 1797144980820
   },
   "failures": {}
 }
