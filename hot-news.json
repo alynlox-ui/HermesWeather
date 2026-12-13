@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:56:43Z",
+  "updatedAt": "2026-12-13T04:11:46Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -142,19 +142,19 @@
         "hotTitle": "南京大屠杀死难者国家公祭日"
       },
       {
-        "title": "NAVI VS FURIA 天生赢家对决巴西军团！新加坡major决赛数据前瞻",
-        "url": "https://www.bilibili.com/video/BV1LTC1z7EZq",
+        "title": "【PGL新加坡Major】NAVI vs FURIA 12月13日 总决赛",
+        "url": "https://www.bilibili.com/video/BV1aqC2z1EJD",
         "desc": "",
         "rank": 2,
         "kind": "video",
         "platform": "bilibili",
-        "description": "视频由Gemini 4neon制作，官方网站给出的数据前瞻",
-        "content": "视频由Gemini 4neon制作，官方网站给出的数据前瞻",
-        "bvid": "BV1LTC1z7EZq",
-        "author": "M0nkeyes",
-        "duration": "4:5",
-        "cover": "//i0.hdslb.com/bfs/archive/ff5bd4fc615fd63c6e2b150df7f7269a6119fde0.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1LTC1z7EZq&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "【PGL新加坡Major】NAVI vs FURIA 12月13日 总决赛",
+        "content": "【PGL新加坡Major】NAVI vs FURIA 12月13日 总决赛",
+        "bvid": "BV1aqC2z1EJD",
+        "author": "CSGO官方赛事",
+        "duration": "78:16",
+        "cover": "//i0.hdslb.com/bfs/archive/2e7f1ae56d741de3e433f162752338116cf42233.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1aqC2z1EJD&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "NAVI vs FURIA 新加坡Major"
       },
       {
@@ -1162,10 +1162,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797162971985,
-    "bilibili": 1797162980811,
-    "qbitai": 1797134203596,
-    "36kr": 1797134203933
+    "thepaper": 1797163872414,
+    "bilibili": 1797162962613,
+    "qbitai": 1797135105983,
+    "36kr": 1797135106426
   },
   "failures": {}
 }
