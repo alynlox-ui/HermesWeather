@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:56:42Z",
+  "updatedAt": "2026-12-13T02:12:20Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -286,20 +286,10 @@
         "hotTitle": "鬼畜厨房"
       },
       {
-        "title": "逆转失败！王楚钦 3比4 不敌雨果止步香港总决赛男单半决赛",
-        "url": "https://www.bilibili.com/video/BV1jNC1zUEqo",
+        "title": "王楚钦3-4雨果止步WTT四强",
+        "url": "https://search.bilibili.com/all?keyword=%E7%8E%8B%E6%A5%9A%E9%92%A63-4%E9%9B%A8%E6%9E%9C%E6%AD%A2%E6%AD%A5WTT%E5%9B%9B%E5%BC%BA",
         "desc": "",
-        "rank": 11,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1jNC1zUEqo",
-        "author": "劳模秀昕",
-        "duration": "10:53",
-        "cover": "//i0.hdslb.com/bfs/archive/55fa2490403fa21032334bc921d1600ec9c7d514.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1jNC1zUEqo&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "王楚钦3-4雨果止步WTT四强"
+        "rank": 11
       },
       {
         "title": "星布谷地手动钓鱼鱼塘+挂机捕虫场",
@@ -1162,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797155770584,
-    "bilibili": 1797155779649,
-    "qbitai": 1797127002181,
-    "36kr": 1797127002520
+    "thepaper": 1797156675939,
+    "bilibili": 1797155742506,
+    "qbitai": 1797127940500,
+    "36kr": 1797127940773
   },
   "failures": {}
 }
