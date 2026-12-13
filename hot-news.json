@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:26:43Z",
+  "updatedAt": "2026-12-13T03:41:42Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -142,19 +142,19 @@
         "hotTitle": "南京大屠杀死难者国家公祭日"
       },
       {
-        "title": "【CSBOY弹幕录播】1W-G2丨NAVI-FURIA丨新加坡Major决赛日 2026年12月13日",
-        "url": "https://www.bilibili.com/video/BV1r5CyzXET6",
+        "title": "NAVI VS FURIA 天生赢家对决巴西军团！新加坡major决赛数据前瞻",
+        "url": "https://www.bilibili.com/video/BV1LTC1z7EZq",
         "desc": "",
         "rank": 2,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1r5CyzXET6",
-        "author": "MTC君",
-        "duration": "270:9",
-        "cover": "//i1.hdslb.com/bfs/archive/f9b1e69ea91830105689bd5664f8f04e1f202cfe.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1r5CyzXET6&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "视频由Gemini 4neon制作，官方网站给出的数据前瞻",
+        "content": "视频由Gemini 4neon制作，官方网站给出的数据前瞻",
+        "bvid": "BV1LTC1z7EZq",
+        "author": "M0nkeyes",
+        "duration": "4:5",
+        "cover": "//i0.hdslb.com/bfs/archive/ff5bd4fc615fd63c6e2b150df7f7269a6119fde0.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1LTC1z7EZq&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "NAVI vs FURIA 新加坡Major"
       },
       {
@@ -1162,10 +1162,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797161165473,
-    "bilibili": 1797161177923,
-    "qbitai": 1797132403359,
-    "36kr": 1797132403727
+    "thepaper": 1797162065754,
+    "bilibili": 1797161161727,
+    "qbitai": 1797133302448,
+    "36kr": 1797133302777
   },
   "failures": {}
 }
