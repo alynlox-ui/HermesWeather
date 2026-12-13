@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:37:55Z",
+  "updatedAt": "2026-12-13T06:41:26Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -590,20 +590,10 @@
         "hotTitle": "假如游乐王子说广西方言"
       },
       {
-        "title": "塞尔维亚军工厂特大爆炸事故",
-        "url": "https://www.bilibili.com/video/BV1ATCkzDEhB",
+        "title": "塞尔维亚UP主解读塞军工厂事故",
+        "url": "https://search.bilibili.com/all?keyword=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9AUP%E4%B8%BB%E8%A7%A3%E8%AF%BB%E5%A1%9E%E5%86%9B%E5%B7%A5%E5%8E%82%E4%BA%8B%E6%95%85",
         "desc": "",
-        "rank": 30,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "哎，今天还是国家公祭日 🖤",
-        "content": "哎，今天还是国家公祭日 🖤",
-        "bvid": "BV1ATCkzDEhB",
-        "author": "菲利蒲-Filip",
-        "duration": "38:43",
-        "cover": "//i2.hdslb.com/bfs/archive/a28f0d52f8d951d1dd4d50afc412f1dfc107017b.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ATCkzDEhB&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "塞尔维亚UP主解读塞军工厂事故"
+        "rank": 30
       }
     ],
     "qbitai": [
@@ -1162,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797172657131,
+    "thepaper": 1797172864301,
     "bilibili": 1797171974987,
-    "qbitai": 1797143874974,
-    "36kr": 1797143875396
+    "qbitai": 1797144085876,
+    "36kr": 1797144086214
   },
   "failures": {}
 }
