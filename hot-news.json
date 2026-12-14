@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:02:11Z",
+  "updatedAt": "2026-12-13T23:15:58Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -174,42 +174,66 @@
         "hotTitle": "原神冰之女皇角色预告"
       },
       {
-        "title": "《白银之城》公测PV | 破幕时刻",
-        "url": "https://www.bilibili.com/video/BV1V5CozGEua",
+        "title": "白银之城全球公测PV",
+        "url": "https://search.bilibili.com/all?keyword=%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E%E5%85%A8%E7%90%83%E5%85%AC%E6%B5%8BPV",
         "desc": "",
-        "rank": 4,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "我现在所做的事，远比曾做过的更加伟大。 我将去往的城市，远比我曾知的更加美好。 繁华不落，谜题应解，线索皆已浮现。 此刻，开始推演吧，侦探。 🎁预下载开启后追加的「开幕签到」活动现已开启，各位侦探登录游戏并解锁【城中大事】功能后即可参与活动，完成7日签到即可领取「审视弹」x 10！ ---------------------------------- 《白银之城》公测现已开启！ 前往下载：https://www.biligame.com/detail/?id=114678",
-        "content": "我现在所做的事，远比曾做过的更加伟大。 我将去往的城市，远比我曾知的更加美好。 繁华不落，谜题应解，线索皆已浮现。 此刻，开始推演吧，侦探。 🎁预下载开启后追加的「开幕签到」活动现已开启，各位侦探登录游戏并解锁【城中大事】功能后即可参与活动，完成7日签到即可领取「审视弹」x 10！ ---------------------------------- 《白银之城》公测现已开启！ 前往下载：https://www.biligame.com/detail/?id=114678",
-        "bvid": "BV1V5CozGEua",
-        "author": "白银之城",
-        "duration": "1:52",
-        "cover": "//i1.hdslb.com/bfs/archive/fb7ee7e5ee36b0d411e501c23895f35774145774.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1V5CozGEua&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "白银之城全球公测PV"
+        "rank": 4
       },
       {
-        "title": "我的年度梗藏品（doge）",
-        "url": "https://www.bilibili.com/video/BV1aGCCzKESM",
+        "title": "年度梗藏品你挖到了什么",
+        "url": "https://search.bilibili.com/all?keyword=%E5%B9%B4%E5%BA%A6%E6%A2%97%E8%97%8F%E5%93%81%E4%BD%A0%E6%8C%96%E5%88%B0%E4%BA%86%E4%BB%80%E4%B9%88",
         "desc": "",
-        "rank": 5,
+        "rank": 5
+      },
+      {
+        "title": "直击甘肃会宁地震救援",
+        "url": "https://search.bilibili.com/all?keyword=%E7%9B%B4%E5%87%BB%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E6%95%91%E6%8F%B4",
+        "desc": "",
+        "rank": 6
+      },
+      {
+        "title": "该出手就出手！《林冲：风雪山神庙》定档12月31日！",
+        "url": "https://www.bilibili.com/video/BV1ZSCmzxEC2",
+        "desc": "",
+        "rank": 7,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1aGCCzKESM",
-        "author": "鬼饱随心所欲",
-        "duration": "0:18",
-        "cover": "//i0.hdslb.com/bfs/archive/1b4d77c92b4f1d53b389ca47e4e744a96b51ebf7.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1aGCCzKESM&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "年度梗藏品你挖到了什么"
+        "description": "八十万禁军教头林冲，一生循规蹈矩，却难逃连环构陷。风雪绝境，退无可退，山神庙前他终于提枪而起，血刃奸佞，彻底掀翻这吃人的烂局......忍无可忍，不必再忍！12月31日，影院见。",
+        "content": "八十万禁军教头林冲，一生循规蹈矩，却难逃连环构陷。风雪绝境，退无可退，山神庙前他终于提枪而起，血刃奸佞，彻底掀翻这吃人的烂局......忍无可忍，不必再忍！12月31日，影院见。",
+        "bvid": "BV1ZSCmzxEC2",
+        "author": "追光动画官方账号",
+        "duration": "1:7",
+        "cover": "//i2.hdslb.com/bfs/archive/4966b7488e5f7f3d13924185d0490ab265e27a45.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ZSCmzxEC2&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "动画电影林冲风雪山神庙定档"
+      },
+      {
+        "title": "B站热梗年度总结",
+        "url": "https://search.bilibili.com/all?keyword=B%E7%AB%99%E7%83%AD%E6%A2%97%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93",
+        "desc": "",
+        "rank": 8
+      },
+      {
+        "title": "冯骥用GPT-6.3 Astra创作的动画短片《差一点》",
+        "url": "https://www.bilibili.com/video/BV1LJCQzYEY4",
+        "desc": "",
+        "rank": 9,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "https://weibo.com/tv/show/1034:5375324699951132",
+        "content": "https://weibo.com/tv/show/1034:5375324699951132",
+        "bvid": "BV1LJCQzYEY4",
+        "author": "游民星空官方",
+        "duration": "1:37",
+        "cover": "//i0.hdslb.com/bfs/archive/f37f6857e96a12953a57becd3cf79e7518c33d4b.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1LJCQzYEY4&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "冯骥用GPT-6.3制作动画短片"
       },
       {
         "title": "甘肃会宁5.8级地震已致61人遇难、121人受伤",
         "url": "https://www.bilibili.com/video/BV1HgC9z7EzB",
         "desc": "",
-        "rank": 6,
+        "rank": 10,
         "kind": "video",
         "platform": "bilibili",
         "description": "新华社北京12月14日电（记者张玉洁、邹欣媛）记者从甘肃省会宁县、宁夏回族自治区西吉县相关部门获悉，截至14日13时，甘肃会宁5.8级地震已致甘肃59人遇难、116人受伤；宁夏2人遇难、5人受伤。 目前，灾区降雪天气仍在持续，部分路面结冰，气温偏低。抢险救灾工作正在进行，救灾物资持续发往灾区。",
@@ -222,22 +246,10 @@
         "hotTitle": "甘肃5.8级地震已致61人遇难"
       },
       {
-        "title": "B站热梗年度总结",
-        "url": "https://search.bilibili.com/all?keyword=B%E7%AB%99%E7%83%AD%E6%A2%97%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93",
-        "desc": "",
-        "rank": 7
-      },
-      {
-        "title": "冯骥用GPT-6.3制作动画短片",
-        "url": "https://search.bilibili.com/all?keyword=%E5%86%AF%E9%AA%A5%E7%94%A8GPT-6.3%E5%88%B6%E4%BD%9C%E5%8A%A8%E7%94%BB%E7%9F%AD%E7%89%87",
-        "desc": "",
-        "rank": 8
-      },
-      {
         "title": "这一次，熊二踏上了一场未知的寻找。",
         "url": "https://www.bilibili.com/video/BV14bC1zAEES",
         "desc": "",
-        "rank": 9,
+        "rank": 11,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
@@ -250,76 +262,26 @@
         "hotTitle": "电影熊出没我们先导预告"
       },
       {
-        "title": "跌宕起伏！莺歌极限扳平拖入加时，文班绝杀超时后爆砍8分完成救赎！",
-        "url": "https://www.bilibili.com/video/BV1HVC9zLEEf",
+        "title": "韩国机构预测：内存下跌66% 闪存下跌79%｜显卡日报12月14日",
+        "url": "https://www.bilibili.com/video/BV1QfC1zrEhJ",
         "desc": "",
-        "rank": 10,
+        "rank": 12,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1HVC9zLEEf",
-        "author": "NBA",
-        "duration": "0:53",
-        "cover": "//i1.hdslb.com/bfs/archive/8b65db62a2d0657baf51374895e63b9fa1c818bb.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1HVC9zLEEf&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "文班绝杀超时后爆砍8分"
-      },
-      {
-        "title": "依旧无敌！文班46分15篮板8助攻3抢断3封盖",
-        "url": "https://www.bilibili.com/video/BV14ZCDzmEKD",
-        "desc": "",
-        "rank": 11,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV14ZCDzmEKD",
-        "author": "NBA",
-        "duration": "3:54",
-        "cover": "//i2.hdslb.com/bfs/archive/87b4222b0551677f74aabbeae5bea1f1f5325278.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV14ZCDzmEKD&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "文班46分15篮板8助攻"
-      },
-      {
-        "title": "机构预测内存下跌66%",
-        "url": "https://search.bilibili.com/all?keyword=%E6%9C%BA%E6%9E%84%E9%A2%84%E6%B5%8B%E5%86%85%E5%AD%98%E4%B8%8B%E8%B7%8C66%25",
-        "desc": "",
-        "rank": 12
-      },
-      {
-        "title": "直击甘肃会宁地震救援",
-        "url": "https://search.bilibili.com/all?keyword=%E7%9B%B4%E5%87%BB%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E6%95%91%E6%8F%B4",
-        "desc": "",
-        "rank": 13
-      },
-      {
-        "title": "OpenAI数学团队假死，铸就数学核战巅峰",
-        "url": "https://www.bilibili.com/video/BV1ieCUzxEn3",
-        "desc": "",
-        "rank": 14,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1ieCUzxEn3",
-        "author": "分析学爱好者",
-        "duration": "4:49",
-        "cover": "//i2.hdslb.com/bfs/archive/6999dad2710b8130aa49a40be72a8db5f91efc3e.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ieCUzxEn3&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "OpenAI数学团队该解散吗"
-      },
-      {
-        "title": "美国华人警察的真实处境",
-        "url": "https://search.bilibili.com/all?keyword=%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E8%AD%A6%E5%AF%9F%E7%9A%84%E7%9C%9F%E5%AE%9E%E5%A4%84%E5%A2%83",
-        "desc": "",
-        "rank": 15
+        "description": "日报有用记得关注哦，你的鼓励真的很重要",
+        "content": "日报有用记得关注哦，你的鼓励真的很重要",
+        "bvid": "BV1QfC1zrEhJ",
+        "author": "芝士华莱士",
+        "duration": "2:6",
+        "cover": "//i0.hdslb.com/bfs/archive/254f25d44f4e5b9bee3e7d99154be6a5aab2026a.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1QfC1zrEhJ&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "机构预测内存下跌66%"
       },
       {
         "title": "赛后情书：曼联不敌水晶宫输掉下水道德比荣获区王荣耀！",
         "url": "https://www.bilibili.com/video/BV1XrCUzDE9g",
         "desc": "",
-        "rank": 16,
+        "rank": 13,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
@@ -332,86 +294,26 @@
         "hotTitle": "王楚淇锐评曼联输掉垫底大战"
       },
       {
-        "title": "雨果登顶总决赛！先过王楚钦，再赢户上，暴力相持笑到最后",
-        "url": "https://www.bilibili.com/video/BV1tWC1ziEz4",
+        "title": "跌宕起伏！莺歌极限扳平拖入加时，文班绝杀超时后爆砍8分完成救赎！",
+        "url": "https://www.bilibili.com/video/BV1HVC9zLEEf",
         "desc": "",
-        "rank": 17,
+        "rank": 14,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
         "content": "",
-        "bvid": "BV1tWC1ziEz4",
-        "author": "乒乓Q奇",
-        "duration": "6:31",
-        "cover": "//i1.hdslb.com/bfs/archive/ac54021e35da19f3f8a4007466d4bfdb38fc0941.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1tWC1ziEz4&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "雨果获WTT男单冠军"
-      },
-      {
-        "title": "头撞球桌，连救4赛点，王楚钦3-4不敌雨果！这次对手更可怕",
-        "url": "https://www.bilibili.com/video/BV13jC1z3Em1",
-        "desc": "",
-        "rank": 18,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV13jC1z3Em1",
-        "author": "乒乓Q奇",
-        "duration": "22:7",
-        "cover": "//i1.hdslb.com/bfs/archive/74f9577911876ffbf3eaba0587124e200fc3c431.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV13jC1z3Em1&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "王楚钦3比4雨果输在哪里"
-      },
-      {
-        "title": "曼联1-2水晶宫！排名英超倒数第二，输给倒数第一，马特塔双响，海文灾难级发挥",
-        "url": "https://www.bilibili.com/video/BV1nNCSzNEi6",
-        "desc": "",
-        "rank": 19,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1nNCSzNEi6",
-        "author": "隔壁红魔",
-        "duration": "2:49",
-        "cover": "//i1.hdslb.com/bfs/archive/6483b6c13f3ad90b57ab77ce2e7b52064a538109.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1nNCSzNEi6&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "曼联1-2水晶宫仍居倒二"
-      },
-      {
-        "title": "Anthropic明确跨对话审查",
-        "url": "https://search.bilibili.com/all?keyword=Anthropic%E6%98%8E%E7%A1%AE%E8%B7%A8%E5%AF%B9%E8%AF%9D%E5%AE%A1%E6%9F%A5",
-        "desc": "",
-        "rank": 20
-      },
-      {
-        "title": "战双帕弥什卡俄斯角色PV",
-        "url": "https://search.bilibili.com/all?keyword=%E6%88%98%E5%8F%8C%E5%B8%95%E5%BC%A5%E4%BB%80%E5%8D%A1%E4%BF%84%E6%96%AF%E8%A7%92%E8%89%B2PV",
-        "desc": "",
-        "rank": 21
-      },
-      {
-        "title": "【高战士】《黑枪》有笑有活，鑫仔姚尧表现惊喜【喜夜三第一期（下）速评】",
-        "url": "https://www.bilibili.com/video/BV1TqyAzDEoD",
-        "desc": "",
-        "rank": 22,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1TqyAzDEoD",
-        "author": "高战士",
-        "duration": "10:37",
-        "cover": "//i0.hdslb.com/bfs/archive/390ac662039868c006b6b71543917d9fdf8f01c2.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1TqyAzDEoD&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "UP主评喜人奇妙夜3首期作品"
+        "bvid": "BV1HVC9zLEEf",
+        "author": "NBA",
+        "duration": "0:53",
+        "cover": "//i1.hdslb.com/bfs/archive/8b65db62a2d0657baf51374895e63b9fa1c818bb.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1HVC9zLEEf&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "文班绝杀超时后爆砍8分"
       },
       {
         "title": "考研政治抄材料（2小时速成大题）",
         "url": "https://www.bilibili.com/video/BV1EUCfzoEmC",
         "desc": "",
-        "rank": 23,
+        "rank": 15,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
@@ -424,16 +326,140 @@
         "hotTitle": "考研政治大题抄材料拿分技巧"
       },
       {
-        "title": "秦牧身世揭晓",
-        "url": "https://search.bilibili.com/all?keyword=%E7%A7%A6%E7%89%A7",
+        "title": "OpenAI数学团队假死，铸就数学核战巅峰",
+        "url": "https://www.bilibili.com/video/BV1ieCUzxEn3",
+        "desc": "",
+        "rank": 16,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1ieCUzxEn3",
+        "author": "分析学爱好者",
+        "duration": "4:49",
+        "cover": "//i2.hdslb.com/bfs/archive/6999dad2710b8130aa49a40be72a8db5f91efc3e.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ieCUzxEn3&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "OpenAI数学团队该解散吗"
+      },
+      {
+        "title": "依旧无敌！文班46分15篮板8助攻3抢断3封盖",
+        "url": "https://www.bilibili.com/video/BV14ZCDzmEKD",
+        "desc": "",
+        "rank": 17,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV14ZCDzmEKD",
+        "author": "NBA",
+        "duration": "3:54",
+        "cover": "//i2.hdslb.com/bfs/archive/87b4222b0551677f74aabbeae5bea1f1f5325278.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV14ZCDzmEKD&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "文班46分15篮板8助攻"
+      },
+      {
+        "title": "雨果登顶总决赛！先过王楚钦，再赢户上，暴力相持笑到最后",
+        "url": "https://www.bilibili.com/video/BV1tWC1ziEz4",
+        "desc": "",
+        "rank": 18,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1tWC1ziEz4",
+        "author": "乒乓Q奇",
+        "duration": "6:31",
+        "cover": "//i1.hdslb.com/bfs/archive/ac54021e35da19f3f8a4007466d4bfdb38fc0941.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1tWC1ziEz4&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "雨果获WTT男单冠军"
+      },
+      {
+        "title": "我体验了美国华人警察的一天！随时准备清空弹夹？",
+        "url": "https://www.bilibili.com/video/BV1wQyAz3ELp",
+        "desc": "",
+        "rank": 19,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "感谢王哥@王真多 的帮助！ 美国系列下一期，美国底层街区真实的一天。谁在陷入深渊，谁在走向正途？",
+        "content": "感谢王哥@王真多 的帮助！ 美国系列下一期，美国底层街区真实的一天。谁在陷入深渊，谁在走向正途？",
+        "bvid": "BV1wQyAz3ELp",
+        "author": "康哟喂",
+        "duration": "22:19",
+        "cover": "//i2.hdslb.com/bfs/archive/ba7de80d985e650fca56c9e82dbff6de9648b5ac.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1wQyAz3ELp&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "美国华人警察的真实处境"
+      },
+      {
+        "title": "[12.13]维斯塔潘拉塞尔上海同台落空！拉塞尔尴尬重走，周冠宇机智救场！",
+        "url": "https://www.bilibili.com/video/BV11QyTzdEJJ",
+        "desc": "",
+        "rank": 20,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV11QyTzdEJJ",
+        "author": "F1老杨",
+        "duration": "1:35",
+        "cover": "//i2.hdslb.com/bfs/archive/c20b7ca9de0fbcb86c60cd1bede2c45dfd17a077.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV11QyTzdEJJ&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "拉塞尔颁奖典礼尴尬重走"
+      },
+      {
+        "title": "牧神记114集：原版霸体三丹功现世，秦牧根基重铸，出关暴揍班公措，顺手夺走饕餮袋",
+        "url": "https://www.bilibili.com/video/BV1B1C1zHEbS",
+        "desc": "",
+        "rank": 21,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1B1C1zHEbS",
+        "author": "闲雨漫剪",
+        "duration": "17:55",
+        "cover": "//i0.hdslb.com/bfs/archive/cbc30f4f95128fcfacfd87354e95377ae2f2d632.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1B1C1zHEbS&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "秦牧身世揭晓"
+      },
+      {
+        "title": "Anthropic明确跨对话审查",
+        "url": "https://search.bilibili.com/all?keyword=Anthropic%E6%98%8E%E7%A1%AE%E8%B7%A8%E5%AF%B9%E8%AF%9D%E5%AE%A1%E6%9F%A5",
+        "desc": "",
+        "rank": 22
+      },
+      {
+        "title": "曼联1-2水晶宫仍居倒二",
+        "url": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E8%81%941-2%E6%B0%B4%E6%99%B6%E5%AE%AB%E4%BB%8D%E5%B1%85%E5%80%92%E4%BA%8C",
+        "desc": "",
+        "rank": 23
+      },
+      {
+        "title": "世界第一棉仓为什么是新疆",
+        "url": "https://search.bilibili.com/all?keyword=%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E6%A3%89%E4%BB%93%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF%E6%96%B0%E7%96%86",
         "desc": "",
         "rank": 24
+      },
+      {
+        "title": "头撞球桌，连救4赛点，王楚钦3-4不敌雨果！这次对手更可怕",
+        "url": "https://www.bilibili.com/video/BV13jC1z3Em1",
+        "desc": "",
+        "rank": 25,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV13jC1z3Em1",
+        "author": "乒乓Q奇",
+        "duration": "22:7",
+        "cover": "//i1.hdslb.com/bfs/archive/74f9577911876ffbf3eaba0587124e200fc3c431.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV13jC1z3Em1&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "王楚钦3比4雨果输在哪里"
       },
       {
         "title": "甘肃会宁地震已致39人遇难",
         "url": "https://www.bilibili.com/video/BV1rTCQzrE4j",
         "desc": "",
-        "rank": 25,
+        "rank": 26,
         "kind": "video",
         "platform": "bilibili",
         "description": "【甘肃会宁5.8级地震已致甘肃37人宁夏2人遇难】记者从甘肃省会宁县、宁夏回族自治区西吉县相关部门获悉，截至14日10时，甘肃会宁5.8级地震已致甘肃37人遇难、宁夏2人遇难。抢险救援工作正在进行中。",
@@ -446,32 +472,38 @@
         "hotTitle": "甘肃会宁发生5.8级地震"
       },
       {
-        "title": "塔图姆36分6篮板11助",
-        "url": "https://search.bilibili.com/all?keyword=%E5%A1%94%E5%9B%BE%E5%A7%8636%E5%88%866%E7%AF%AE%E6%9D%BF11%E5%8A%A9",
+        "title": "韩立vs云露谁的胜率更高",
+        "url": "https://search.bilibili.com/all?keyword=%E9%9F%A9%E7%AB%8Bvs%E4%BA%91%E9%9C%B2%E8%B0%81%E7%9A%84%E8%83%9C%E7%8E%87%E6%9B%B4%E9%AB%98",
         "desc": "",
-        "rank": 26
+        "rank": 27
       },
       {
-        "title": "把棉花种到世界第一，就是最好的回答",
-        "url": "https://www.bilibili.com/video/BV1rYCnzpE34",
+        "title": "假如游乐王子说广西方言",
+        "url": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E6%B8%B8%E4%B9%90%E7%8E%8B%E5%AD%90%E8%AF%B4%E5%B9%BF%E8%A5%BF%E6%96%B9%E8%A8%80",
         "desc": "",
-        "rank": 27,
+        "rank": 28
+      },
+      {
+        "title": "挑战走完世界最高大桥上的高空栈道！😱",
+        "url": "https://www.bilibili.com/video/BV1NKyNzSEiS",
+        "desc": "",
+        "rank": 29,
         "kind": "video",
         "platform": "bilibili",
-        "description": "吃土200天，我们种的棉花终于丰收啦！ 欢迎观看@星球研究所 最特别的一期节目，让我们一起沉浸式体验在新疆种棉花！",
-        "content": "吃土200天，我们种的棉花终于丰收啦！ 欢迎观看@星球研究所 最特别的一期节目，让我们一起沉浸式体验在新疆种棉花！",
-        "bvid": "BV1rYCnzpE34",
-        "author": "星球研究所",
-        "duration": "28:19",
-        "cover": "//i0.hdslb.com/bfs/archive/69b02c58bb3caff738cbfa77dcef576aaee72c76.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1rYCnzpE34&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "世界第一棉仓为什么是新疆"
+        "description": "",
+        "content": "",
+        "bvid": "BV1NKyNzSEiS",
+        "author": "ishowspeedsui",
+        "duration": "0:33",
+        "cover": "//i0.hdslb.com/bfs/archive/ca1bd8eb27913077b9e3bdf4fe3d0dd7b956bf65.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1NKyNzSEiS&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "甲亢哥体验贵州高空栈道"
       },
       {
         "title": "【STN快报第8.5季31】拉瑞安表示新神界将会非常爆",
         "url": "https://www.bilibili.com/video/BV1ZnCyzUEUg",
         "desc": "",
-        "rank": 28,
+        "rank": 30,
         "kind": "video",
         "platform": "bilibili",
         "description": "侦探的超级智慧告诉他该使用他的超级力量了",
@@ -482,41 +514,19 @@
         "cover": "//i2.hdslb.com/bfs/archive/8120f221c005fe954c6e5ff1492ff0e98a891d45.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ZnCyzUEUg&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "TGA各奖项里谁在全程陪跑"
-      },
-      {
-        "title": "云露vs韩立 胜负几几开？慕兰一方的田锺竟然不是元后！《凡人修仙传》204集逐帧解析【年度动画巡礼】",
-        "url": "https://www.bilibili.com/video/BV1PMyNzEE9n",
-        "desc": "",
-        "rank": 29,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "感谢本期视频的配音小哥@鲜氣菌",
-        "content": "感谢本期视频的配音小哥@鲜氣菌",
-        "bvid": "BV1PMyNzEE9n",
-        "author": "白马侯子",
-        "duration": "13:48",
-        "cover": "//i2.hdslb.com/bfs/archive/3f088b31a3589f2f696671f80d7a47246b62d186.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1PMyNzEE9n&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "韩立vs云露谁的胜率更高"
-      },
-      {
-        "title": "⚡️ 广 西 魔 仙 ⚡️",
-        "url": "https://www.bilibili.com/video/BV1rYCnzpEqt",
-        "desc": "",
-        "rank": 30,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "这个最近经常刷到哈哈哈哈被好多粉丝艾特过去，就搓了一个小二创 因为方言口音这种ai总是不标准的，就还是配音了一下魔仙女王！ 大家刷到什么有意思的想让我二创的都可以艾特我去看哦！！ 本期制作协力@橙子Moe-",
-        "content": "这个最近经常刷到哈哈哈哈被好多粉丝艾特过去，就搓了一个小二创 因为方言口音这种ai总是不标准的，就还是配音了一下魔仙女王！ 大家刷到什么有意思的想让我二创的都可以艾特我去看哦！！ 本期制作协力@橙子Moe-",
-        "bvid": "BV1rYCnzpEqt",
-        "author": "烛不遥",
-        "duration": "1:27",
-        "cover": "//i0.hdslb.com/bfs/archive/97aba4b5d14e254096a75732417e4c4614913de7.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1rYCnzpEqt&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "假如游乐王子说广西方言"
       }
     ],
     "qbitai": [
+      {
+        "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+        "url": "https://www.qbitai.com/2026/12/517135.html",
+        "desc": "Infra要从GPU Maxxing转向Token Maxxing",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/603c2f1fd477b617351c352dcdd9d00c.webp",
+        "date": "2026-12-14T15:10:12",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
       {
         "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
         "url": "https://www.qbitai.com/2026/12/517110.html",
@@ -525,7 +535,7 @@
         "date": "2026-12-14T14:40:07",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "华为托举，玛莎拉蒂借“尊界”重新豪华",
@@ -535,7 +545,7 @@
         "date": "2026-12-14T14:10:51",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
@@ -545,7 +555,7 @@
         "date": "2026-12-14T12:51:49",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待",
@@ -555,7 +565,7 @@
         "date": "2026-12-14T12:36:32",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "赛力斯发布物理AI品牌AIROB：让智能以更多形态与人同行",
@@ -565,7 +575,7 @@
         "date": "2026-12-14T12:28:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "ChatGPT负责人离职OpenAI，被曝转投Anthropic",
@@ -575,7 +585,7 @@
         "date": "2026-12-14T12:02:16",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "工业AI好不好用，关键看能不能改变生产结果｜第六镜科技刘闯@MEET2027",
@@ -585,7 +595,7 @@
         "date": "2026-12-14T11:57:10",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "OpenAI好大的瓜，奥特曼又要失位CEO了…",
@@ -595,7 +605,7 @@
         "date": "2026-12-14T09:08:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "百度集团副总裁王颖：从个人到组织，迈向超级智能｜MEET2027",
@@ -605,7 +615,7 @@
         "date": "2026-12-14T08:50:12",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "2026年度AI十大趋势发布｜量子位智库",
@@ -615,7 +625,7 @@
         "date": "2026-12-13T22:40:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
@@ -625,7 +635,7 @@
         "date": "2026-12-13T22:35:32",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
@@ -635,7 +645,7 @@
         "date": "2026-12-13T14:52:53",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "OpenAI证明π与e代数独立，只用21页",
@@ -645,7 +655,7 @@
         "date": "2026-12-13T14:30:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
@@ -655,7 +665,7 @@
         "date": "2026-12-13T12:00:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
@@ -665,7 +675,7 @@
         "date": "2026-12-13T11:54:26",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
@@ -675,7 +685,7 @@
         "date": "2026-12-13T11:52:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "Qwen-SVG离大谱，连声音都能Coding了",
@@ -685,7 +695,7 @@
         "date": "2026-12-12T14:51:10",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
@@ -695,7 +705,7 @@
         "date": "2026-12-12T12:21:43",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "听懂，正在成为端侧智能的“第一瓶颈”",
@@ -705,7 +715,7 @@
         "date": "2026-12-12T10:52:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "京东这个Personal Agent，已经进化到替我尽孝了",
@@ -715,7 +725,7 @@
         "date": "2026-12-12T10:40:24",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
@@ -725,7 +735,7 @@
         "date": "2026-12-11T22:12:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
@@ -735,7 +745,7 @@
         "date": "2026-12-11T21:53:48",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
@@ -745,7 +755,7 @@
         "date": "2026-12-11T18:59:39",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
@@ -755,7 +765,7 @@
         "date": "2026-12-11T16:36:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
@@ -765,7 +775,7 @@
         "date": "2026-12-11T16:31:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "刚刚，OpenAI被曝解散了数学团队",
@@ -775,7 +785,7 @@
         "date": "2026-12-11T13:29:48",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
@@ -785,7 +795,7 @@
         "date": "2026-12-11T10:50:22",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
@@ -795,7 +805,7 @@
         "date": "2026-12-11T10:35:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
@@ -803,16 +813,6 @@
         "desc": "全系标配3颗激光雷达+英伟达Thor",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/09235adf321e38e49ae439600a093db2.jpeg",
         "date": "2026-12-11T09:44:17",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
-        "url": "https://www.qbitai.com/2026/12/516452.html",
-        "desc": "通用智能正在从屏幕走向物理世界",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/95eb043b839570950ad3fa730d1a6189.webp",
-        "date": "2026-12-11T09:35:42",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -850,6 +850,36 @@
         "rank": 3
       },
       {
+        "title": "韩国将通过短信、电话及应用提供智能体AI服务",
+        "url": "https://m.36kr.com/newsflashes/4111732884784643",
+        "desc": "韩国推出全国性智能体AI服务“AI for All”，让全体国民都能使用人工智能，将这项技术融入日常生活。这类智能体AI可以替用户完成各类日常事务，包括预订火车票、申领政府证件，还能主动匹配适合个人的福利。政府计划把该服务打造为面向智能体AI时代的综合平台，目标未来拓展至全球，并依托用户反馈提升准确率与易用性。（新浪财经）",
+        "cover": "",
+        "date": 1797232259081,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 4
+      },
+      {
+        "title": "上周公募调研超400次，电子行业最受关注",
+        "url": "https://m.36kr.com/newsflashes/4111726661633794",
+        "desc": "公募排排网数据显示，上周（12月7日—12月13日）共有109家公募机构参与到A股调研活动中，覆盖到20个申万一级行业中的87只个股，合计调研达418次。其中，电子行业最受关注，公募机构上周调研覆盖到18只电子行业个股，合计调研达113次，被调研个股数量和获调研次数，均大幅领先于其余行业。（证券时报）",
+        "cover": "",
+        "date": 1797231879250,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "A股三大指数集体收涨，汽车产业链走强",
+        "url": "https://m.36kr.com/newsflashes/4111724327241478",
+        "desc": "36氪获悉，A股三大指数集体收涨，沪指涨0.1%，深成指涨0.6%，创业板指涨0.25%；汽车产业链、建筑、水务板块领涨，长城汽车、顺控发展涨停，舜宇精工涨超17%，中国交建涨超5%；半导体、零售、餐饮旅游板块跌幅居前，摩尔线程跌超6%，长白山跌超5%，中百集团跌超4%。",
+        "cover": "",
+        "date": 1797231736770,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
         "title": "私募持有ETF超32亿份，偏爱港股、科创和红利方向",
         "url": "https://m.36kr.com/newsflashes/4111719053280772",
         "desc": "私募管理人对ETF的配置热情持续升温。私募排排网数据显示，截至2026年12月13日，今年以来共计有183家私募管理人旗下产品，出现在年内披露上市交易公告书的251只ETF前十大份额持有人名单中，合计持有份额32.48亿份，较去年同期的30.55亿份增长6.32%，呈现平稳增长势头。从持有结构看，私募配置的触角既伸向港股、科创等进攻性主题，也未缺席红利等防御性品种，且大规模私募成为配置主力。（证券时报）",
@@ -857,7 +887,7 @@
         "date": 1797231414873,
         "platform": "36kr",
         "kind": "article",
-        "rank": 4
+        "rank": 7
       },
       {
         "title": "日本消费税减税法成立，食品限期2年税率降至1%",
@@ -867,7 +897,7 @@
         "date": 1797230630154,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 8
       },
       {
         "title": "和邦生物：汉源刘家山磷矿争取明年进入试生产阶段",
@@ -877,7 +907,7 @@
         "date": 1797230522469,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 9
       },
       {
         "title": "蜜雪冰城在内蒙古成立大咖国际食品公司，注册资本2500万",
@@ -887,7 +917,7 @@
         "date": 1797230064658,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 10
       },
       {
         "title": "蚂蚁集团旗下公司入股勇芯科技",
@@ -897,7 +927,7 @@
         "date": 1797229748879,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 11
       },
       {
         "title": "OpenAI拟于明年上半年完成IPO",
@@ -907,7 +937,7 @@
         "date": 1797229519570,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 12
       },
       {
         "title": "Meta旗下Instagram、Facebook和WhatsApp出现大范围服务中断",
@@ -917,7 +947,7 @@
         "date": 1797229136800,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 13
       },
       {
         "title": "华电国际全资成立湖南能源公司",
@@ -927,7 +957,7 @@
         "date": 1797228852264,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 14
       },
       {
         "title": "力拓拟以17亿美元估值出售硼酸盐业务60%股权",
@@ -937,7 +967,7 @@
         "date": 1797228620318,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 15
       },
       {
         "title": "印度法院驳回大众汽车对12亿美元税款追缴要求的异议",
@@ -947,7 +977,7 @@
         "date": 1797228458883,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 16
       },
       {
         "title": "科大讯飞星火端侧模型开源三个多月下载破1000万",
@@ -957,7 +987,7 @@
         "date": 1797227916365,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 17
       },
       {
         "title": "消息称三星MX部门下调明年智能手机产量目标至2.3亿部",
@@ -967,7 +997,7 @@
         "date": 1797227874865,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 18
       },
       {
         "title": "行云科技在横琴成立科技公司，含集成电路芯片业务",
@@ -977,7 +1007,7 @@
         "date": 1797227812730,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 19
       },
       {
         "title": "A股三大股指午后集体翻绿",
@@ -987,7 +1017,7 @@
         "date": 1797227294344,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 20
       },
       {
         "title": "山东发布软件产业新计划，五年培育省级首版次高端软件1000个以上",
@@ -997,7 +1027,7 @@
         "date": 1797226626890,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 21
       },
       {
         "title": "韩国推出免费本土AI服务，挑战海外竞争对手",
@@ -1007,7 +1037,7 @@
         "date": 1797226294133,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 22
       },
       {
         "title": "创业板指午后翻绿",
@@ -1017,45 +1047,15 @@
         "date": 1797226196052,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
-      },
-      {
-        "title": "字节跳动在北京成立萌冬科技公司，注册资本1000万",
-        "url": "https://m.36kr.com/newsflashes/4111627276191234",
-        "desc": "36氪获悉，天眼查App显示，近日，北京字节萌冬科技有限公司成立，法定代表人为王责亦，注册资本1000万人民币，经营范围包括企业管理、企业管理咨询、计算机系统服务等，由北京字跳网络技术有限公司全资持股。",
-        "cover": "",
-        "date": 1797225813244,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "现代汽车印度公司将于1月起上调车辆价格",
-        "url": "https://m.36kr.com/newsflashes/4111613823371017",
-        "desc": "现代汽车印度公司计划自1月起上调旗下全系车型的价格，不同车型及版本的涨幅不一，最高上调幅度为30,000卢比（约合325美元）。根据一份文件显示，此次涨价是由投入成本增加以及大宗商品价格上涨所推动的。现代汽车印度公司表示，公司已采取内部成本优化措施，并自行承担了大部分增加的成本。（新浪财经）",
-        "cover": "",
-        "date": 1797225347000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "特斯拉FSD订阅地区名单新增“中国” 特斯拉中国客服人员：暂未收到相关通知",
-        "url": "https://m.36kr.com/newsflashes/4111614271505925",
-        "desc": "12月14日，特斯拉官网显示，特斯拉FSD（Full Self-Driving，完全自动驾驶）监督版已开放订阅（Subscriptions）的地区名单中已包含中国（China）。不过，目前特斯拉中国官网尚未出现相关订阅页面。对此，记者向特斯拉中国方面求证，但截至发稿未获回应。特斯拉中国官方客服则向记者表示：“目前国内还没有收到相关通知，如果有新政策发布，我们也会发布相关通知的。”（每经）",
-        "cover": "",
-        "date": 1797225019501,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 23
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797231364642,
-    "bilibili": 1797229918145,
-    "qbitai": 1797202925346,
-    "36kr": 1797202931182
+    "thepaper": 1797232283783,
+    "bilibili": 1797231605958,
+    "qbitai": 1797203751167,
+    "36kr": 1797203758417
   },
   "failures": {}
 }
