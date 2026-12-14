@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:41:37Z",
+  "updatedAt": "2026-12-14T05:56:38Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -308,8 +308,8 @@
         "rank": 12,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
+        "description": "本期视频是官方约稿哦，所以是全平台同时发布呢",
+        "content": "本期视频是官方约稿哦，所以是全平台同时发布呢",
         "bvid": "BV1fcCRzGEa6",
         "author": "拉杰l",
         "duration": "7:22",
@@ -1142,10 +1142,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797255666200,
-    "bilibili": 1797255676774,
-    "qbitai": 1797226897016,
-    "36kr": 1797226897371
+    "thepaper": 1797256566294,
+    "bilibili": 1797255125318,
+    "qbitai": 1797227798668,
+    "36kr": 1797227798959
   },
   "failures": {}
 }
