@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T21:14:10Z",
-  "liveSourceCount": 3,
+  "updatedAt": "2026-12-13T21:31:00Z",
+  "liveSourceCount": 4,
   "sources": {
     "thepaper": [
       {
@@ -52,68 +52,68 @@
         "rank": 8
       },
       {
+        "title": "人民锐评：“师生互扇耳光”辞退教师，舆论为何不买账",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34691906",
+        "desc": "",
+        "rank": 9
+      },
+      {
+        "title": "央视曝光：无处方、“递暗号”，普瑞巴林等成瘾性处方药仍在偷卖",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34691533",
+        "desc": "",
+        "rank": 10
+      },
+      {
         "title": "海南自贸港封关满一年，变化看得见、摸得着、感受得到",
         "url": "https://www.thepaper.cn/newsDetail_forward_34623183",
         "desc": "",
-        "rank": 9
+        "rank": 11
       },
       {
         "title": "记者手记｜封关让海南切换了“身份”，真正的影响细水长流",
         "url": "https://www.thepaper.cn/newsDetail_forward_34494044",
         "desc": "",
-        "rank": 10
+        "rank": 12
       },
       {
         "title": "多部门会商：本轮雨雪冰冻天气影响范围广、持续时间长，具有一定极端性",
         "url": "https://www.thepaper.cn/newsDetail_forward_34691382",
         "desc": "",
-        "rank": 11
+        "rank": 13
       },
       {
         "title": "上海跨年迎新消费季启动，消费券、国补、区补叠加商场大促",
         "url": "https://www.thepaper.cn/newsDetail_forward_34691470",
         "desc": "",
-        "rank": 12
+        "rank": 14
       },
       {
         "title": "第十六届中国航展落幕，签订总值约2980亿元合作协议",
         "url": "https://www.thepaper.cn/newsDetail_forward_34691565",
         "desc": "",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "孙颖莎战胜王艺迪总决赛夺冠，国乒连续6年包揽女单冠亚军",
         "url": "https://www.thepaper.cn/newsDetail_forward_34691212",
         "desc": "",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "百亿煤企冀中能源及第二大股东同日被立案，涉未按规定披露关联交易",
         "url": "https://www.thepaper.cn/newsDetail_forward_34691734",
         "desc": "",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "中国航展｜教-15首次亮相，为何说把教练机带上航母很重要？",
         "url": "https://www.thepaper.cn/newsDetail_forward_34689201",
         "desc": "",
-        "rank": 16
-      },
-      {
-        "title": "G20@迈阿密｜“人多”却未必“势众”，欧洲的关切会被边缘化吗",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34685443",
-        "desc": "",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "视频丨中国海警达濠舰编队在黄岩岛海域举行海上公祭活动",
         "url": "https://www.thepaper.cn/newsDetail_forward_34691022",
-        "desc": "",
-        "rank": 18
-      },
-      {
-        "title": "中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式，刘国中出席并讲话",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34689726",
         "desc": "",
         "rank": 19
       },
@@ -126,10 +126,20 @@
     ],
     "bilibili": [
       {
-        "title": "习近平对甘肃会宁地震作出重要指示",
-        "url": "https://search.bilibili.com/all?keyword=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E4%BD%9C%E5%87%BA%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA",
+        "title": "习近平对甘肃白银市会宁县5.8级地震作出重要指示",
+        "url": "https://www.bilibili.com/video/BV15HCQzwExM",
         "desc": "",
-        "rank": 1
+        "rank": 1,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV15HCQzwExM",
+        "author": "新华社",
+        "duration": "0:46",
+        "cover": "//i2.hdslb.com/bfs/archive/aba2bdeb2a5274cd6e262b571576e95069beabbc.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV15HCQzwExM&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "习近平对甘肃会宁地震作出重要指示"
       },
       {
         "title": "习近平会见德国总理默茨",
@@ -154,26 +164,26 @@
         "hotTitle": "孙颖莎夺WTT女单冠军"
       },
       {
-        "title": "原神冰之女皇角色预告",
-        "url": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%86%B0%E4%B9%8B%E5%A5%B3%E7%9A%87%E8%A7%92%E8%89%B2%E9%A2%84%E5%91%8A",
+        "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
+        "url": "https://www.bilibili.com/video/BV1JGCQzMECs",
         "desc": "",
-        "rank": 4
-      },
-      {
-        "title": "我的年度梗藏品（doge）",
-        "url": "https://www.bilibili.com/video/BV1aGCCzKESM",
-        "desc": "",
-        "rank": 5,
+        "rank": 4,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1aGCCzKESM",
-        "author": "鬼饱随心所欲",
-        "duration": "0:18",
-        "cover": "//i0.hdslb.com/bfs/archive/1b4d77c92b4f1d53b389ca47e4e744a96b51ebf7.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1aGCCzKESM&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "年度梗藏品你挖到了什么"
+        "description": "黑夜啊！习惯了无边的苦寂，可还记得极星的光！ 演唱：polnalyubvi 中文CV： 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤 日文CV： 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥 《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
+        "content": "黑夜啊！习惯了无边的苦寂，可还记得极星的光！ 演唱：polnalyubvi 中文CV： 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤 日文CV： 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥 《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
+        "bvid": "BV1JGCQzMECs",
+        "author": "原神",
+        "duration": "16:34",
+        "cover": "//i0.hdslb.com/bfs/archive/aa4ddb4348489af7043fc479d2dd55ac2539d062.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1JGCQzMECs&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "原神冰之女皇角色预告"
+      },
+      {
+        "title": "年度梗藏品你挖到了什么",
+        "url": "https://search.bilibili.com/all?keyword=%E5%B9%B4%E5%BA%A6%E6%A2%97%E8%97%8F%E5%93%81%E4%BD%A0%E6%8C%96%E5%88%B0%E4%BA%86%E4%BB%80%E4%B9%88",
+        "desc": "",
+        "rank": 5
       },
       {
         "title": "《白银之城》公测PV | 破幕时刻",
@@ -192,20 +202,10 @@
         "hotTitle": "白银之城全球公测PV"
       },
       {
-        "title": "OpenAI数学团队假死，铸就数学核战巅峰",
-        "url": "https://www.bilibili.com/video/BV1ieCUzxEn3",
+        "title": "OpenAI数学团队该解散吗",
+        "url": "https://search.bilibili.com/all?keyword=OpenAI%E6%95%B0%E5%AD%A6%E5%9B%A2%E9%98%9F%E8%AF%A5%E8%A7%A3%E6%95%A3%E5%90%97",
         "desc": "",
-        "rank": 7,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1ieCUzxEn3",
-        "author": "分析学爱好者",
-        "duration": "4:49",
-        "cover": "//i2.hdslb.com/bfs/archive/6999dad2710b8130aa49a40be72a8db5f91efc3e.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ieCUzxEn3&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "OpenAI数学团队该解散吗"
+        "rank": 7
       },
       {
         "title": "甘肃会宁地震已致39人遇难",
@@ -240,36 +240,16 @@
         "hotTitle": "文班亚马三分线起步滑翔上篮"
       },
       {
-        "title": "甘肃会宁地震已致39人遇难",
-        "url": "https://www.bilibili.com/video/BV1rTCQzrE4j",
+        "title": "直击甘肃会宁地震救援",
+        "url": "https://search.bilibili.com/all?keyword=%E7%9B%B4%E5%87%BB%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E6%95%91%E6%8F%B4",
         "desc": "",
-        "rank": 10,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "【甘肃会宁5.8级地震已致甘肃37人宁夏2人遇难】记者从甘肃省会宁县、宁夏回族自治区西吉县相关部门获悉，截至14日10时，甘肃会宁5.8级地震已致甘肃37人遇难、宁夏2人遇难。抢险救援工作正在进行中。",
-        "content": "【甘肃会宁5.8级地震已致甘肃37人宁夏2人遇难】记者从甘肃省会宁县、宁夏回族自治区西吉县相关部门获悉，截至14日10时，甘肃会宁5.8级地震已致甘肃37人遇难、宁夏2人遇难。抢险救援工作正在进行中。",
-        "bvid": "BV1rTCQzrE4j",
-        "author": "新华社",
-        "duration": "0:35",
-        "cover": "//i0.hdslb.com/bfs/archive/99654f3b05e102bde2ba2b668ad5c1f6018c82a2.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1rTCQzrE4j&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "直击甘肃会宁地震救援"
+        "rank": 10
       },
       {
-        "title": "硬盘海啸！Google Antigravity 被曝疯狂刷盘，开发者眩晕瘫坐，SSD仿佛爆炸！",
-        "url": "https://www.bilibili.com/video/BV1TiCQzQEq7",
+        "title": "Anthropic明确跨对话审查",
+        "url": "https://search.bilibili.com/all?keyword=Anthropic%E6%98%8E%E7%A1%AE%E8%B7%A8%E5%AF%B9%E8%AF%9D%E5%AE%A1%E6%9F%A5",
         "desc": "",
-        "rank": 11,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1TiCQzQEq7",
-        "author": "黑鸦Heya",
-        "duration": "1:2",
-        "cover": "//i0.hdslb.com/bfs/archive/f42392ed853e7dc5a8ab6e16f2a1959a343175d8.png",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1TiCQzQEq7&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "Anthropic明确跨对话审查"
+        "rank": 11
       },
       {
         "title": "雨果登顶总决赛！先过王楚钦，再赢户上，暴力相持笑到最后",
@@ -304,20 +284,10 @@
         "hotTitle": "王楚淇锐评曼联输掉垫底大战"
       },
       {
-        "title": "火柴人 VS 索尼克（Sonic）",
-        "url": "https://www.bilibili.com/video/BV1ASyNznEx3",
+        "title": "火柴人VS索尼克",
+        "url": "https://search.bilibili.com/all?keyword=%E7%81%AB%E6%9F%B4%E4%BA%BAVS%E7%B4%A2%E5%B0%BC%E5%85%8B",
         "desc": "",
-        "rank": 14,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1ASyNznEx3",
-        "author": "火柴人AlanBecker",
-        "duration": "16:0",
-        "cover": "//i0.hdslb.com/bfs/archive/6599aa2cbff0fdb8cae5327a8cb860bcd208cc9f.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ASyNznEx3&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "火柴人VS索尼克"
+        "rank": 14
       },
       {
         "title": "我体验了美国华人警察的一天！随时准备清空弹夹？",
@@ -336,20 +306,10 @@
         "hotTitle": "美国华人警察的真实处境"
       },
       {
-        "title": "甘肃会宁地震已致39人遇难",
-        "url": "https://www.bilibili.com/video/BV1rTCQzrE4j",
+        "title": "甘肃会宁发生5.8级地震",
+        "url": "https://search.bilibili.com/all?keyword=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%8F%91%E7%94%9F5.8%E7%BA%A7%E5%9C%B0%E9%9C%87",
         "desc": "",
-        "rank": 16,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "【甘肃会宁5.8级地震已致甘肃37人宁夏2人遇难】记者从甘肃省会宁县、宁夏回族自治区西吉县相关部门获悉，截至14日10时，甘肃会宁5.8级地震已致甘肃37人遇难、宁夏2人遇难。抢险救援工作正在进行中。",
-        "content": "【甘肃会宁5.8级地震已致甘肃37人宁夏2人遇难】记者从甘肃省会宁县、宁夏回族自治区西吉县相关部门获悉，截至14日10时，甘肃会宁5.8级地震已致甘肃37人遇难、宁夏2人遇难。抢险救援工作正在进行中。",
-        "bvid": "BV1rTCQzrE4j",
-        "author": "新华社",
-        "duration": "0:35",
-        "cover": "//i0.hdslb.com/bfs/archive/99654f3b05e102bde2ba2b668ad5c1f6018c82a2.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1rTCQzrE4j&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "甘肃会宁发生5.8级地震"
+        "rank": 16
       },
       {
         "title": "韩国机构预测：内存下跌66% 闪存下跌79%｜显卡日报12月14日",
@@ -368,20 +328,10 @@
         "hotTitle": "机构预测内存下跌66%"
       },
       {
-        "title": "⚡️ 广 西 魔 仙 ⚡️",
-        "url": "https://www.bilibili.com/video/BV1rYCnzpEqt",
+        "title": "假如游乐王子说广西方言",
+        "url": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E6%B8%B8%E4%B9%90%E7%8E%8B%E5%AD%90%E8%AF%B4%E5%B9%BF%E8%A5%BF%E6%96%B9%E8%A8%80",
         "desc": "",
-        "rank": 18,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "这个最近经常刷到哈哈哈哈被好多粉丝艾特过去，就搓了一个小二创 因为方言口音这种ai总是不标准的，就还是配音了一下魔仙女王！ 大家刷到什么有意思的想让我二创的都可以艾特我去看哦！！ 本期制作协力@橙子Moe-",
-        "content": "这个最近经常刷到哈哈哈哈被好多粉丝艾特过去，就搓了一个小二创 因为方言口音这种ai总是不标准的，就还是配音了一下魔仙女王！ 大家刷到什么有意思的想让我二创的都可以艾特我去看哦！！ 本期制作协力@橙子Moe-",
-        "bvid": "BV1rYCnzpEqt",
-        "author": "烛不遥",
-        "duration": "1:27",
-        "cover": "//i0.hdslb.com/bfs/archive/97aba4b5d14e254096a75732417e4c4614913de7.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1rYCnzpEqt&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "假如游乐王子说广西方言"
+        "rank": 18
       },
       {
         "title": "头撞球桌，连救4赛点，王楚钦3-4不敌雨果！这次对手更可怕",
@@ -416,20 +366,10 @@
         "hotTitle": "韩立vs云露谁的胜率更高"
       },
       {
-        "title": "把棉花种到世界第一，就是最好的回答",
-        "url": "https://www.bilibili.com/video/BV1rYCnzpE34",
+        "title": "世界第一棉仓为什么是新疆",
+        "url": "https://search.bilibili.com/all?keyword=%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E6%A3%89%E4%BB%93%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF%E6%96%B0%E7%96%86",
         "desc": "",
-        "rank": 21,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "吃土200天，我们种的棉花终于丰收啦！ 欢迎观看@星球研究所 最特别的一期节目，让我们一起沉浸式体验在新疆种棉花！",
-        "content": "吃土200天，我们种的棉花终于丰收啦！ 欢迎观看@星球研究所 最特别的一期节目，让我们一起沉浸式体验在新疆种棉花！",
-        "bvid": "BV1rYCnzpE34",
-        "author": "星球研究所",
-        "duration": "28:19",
-        "cover": "//i0.hdslb.com/bfs/archive/69b02c58bb3caff738cbfa77dcef576aaee72c76.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1rYCnzpE34&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "世界第一棉仓为什么是新疆"
+        "rank": 21
       },
       {
         "title": "考研政治抄材料（2小时速成大题）",
@@ -464,26 +404,26 @@
         "hotTitle": "AI证明黎曼猜想的一题多解"
       },
       {
-        "title": "秦牧身世揭晓",
-        "url": "https://search.bilibili.com/all?keyword=%E7%A7%A6%E7%89%A7",
+        "title": "牧神记114集：原版霸体三丹功现世，秦牧根基重铸，出关暴揍班公措，顺手夺走饕餮袋",
+        "url": "https://www.bilibili.com/video/BV1B1C1zHEbS",
         "desc": "",
-        "rank": 24
-      },
-      {
-        "title": "【战双帕弥什】「卡俄斯」角色PV | 众生为炬",
-        "url": "https://www.bilibili.com/video/BV1k4Ctz6E5M",
-        "desc": "",
-        "rank": 25,
+        "rank": 24,
         "kind": "video",
         "platform": "bilibili",
-        "description": "万千生命，以丝相系；众生所愿，汇光成炬。 我们将为世界开辟通往明天的道路。 中文CV： 卡俄斯：沈话桑 日文CV： 卡俄斯：近貞月乃 英文CV： 卡俄斯：Ryan Bartley 「卡俄斯」 角色曲-《残翼飞向明天 (Let Wings Rise)》陆续上架QQ音乐、网易云音乐、酷狗音乐等平台，欢迎指挥官前往收听。 作词：Anderson 作曲：DALCEXY 编曲：DALCEXY 演唱：九渊VOI 混音：Bloop Studio 监制：Grass/DALCEXY 出品：战双帕弥什 录音、配唱制",
-        "content": "万千生命，以丝相系；众生所愿，汇光成炬。 我们将为世界开辟通往明天的道路。 中文CV： 卡俄斯：沈话桑 日文CV： 卡俄斯：近貞月乃 英文CV： 卡俄斯：Ryan Bartley 「卡俄斯」 角色曲-《残翼飞向明天 (Let Wings Rise)》陆续上架QQ音乐、网易云音乐、酷狗音乐等平台，欢迎指挥官前往收听。 作词：Anderson 作曲：DALCEXY 编曲：DALCEXY 演唱：九渊VOI 混音：Bloop Studio 监制：Grass/DALCEXY 出品：战双帕弥什 录音、配唱制",
-        "bvid": "BV1k4Ctz6E5M",
-        "author": "战双帕弥什",
-        "duration": "8:9",
-        "cover": "//i2.hdslb.com/bfs/archive/3effd2c55a9b6ecc961bd006aadee557c4701296.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1k4Ctz6E5M&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "战双帕弥什卡俄斯角色PV"
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1B1C1zHEbS",
+        "author": "闲雨漫剪",
+        "duration": "17:55",
+        "cover": "//i0.hdslb.com/bfs/archive/cbc30f4f95128fcfacfd87354e95377ae2f2d632.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1B1C1zHEbS&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "秦牧身世揭晓"
+      },
+      {
+        "title": "战双帕弥什卡俄斯角色PV",
+        "url": "https://search.bilibili.com/all?keyword=%E6%88%98%E5%8F%8C%E5%B8%95%E5%BC%A5%E4%BB%80%E5%8D%A1%E4%BF%84%E6%96%AF%E8%A7%92%E8%89%B2PV",
+        "desc": "",
+        "rank": 25
       },
       {
         "title": "罗平工厂废水排进溶洞，村旁天坑连块警示牌都没有，村民的山泉还能喝吗",
@@ -518,36 +458,16 @@
         "hotTitle": "塞尔维亚UP主解读塞军工厂事故"
       },
       {
-        "title": "挑战走完世界最高大桥上的高空栈道！😱",
-        "url": "https://www.bilibili.com/video/BV1NKyNzSEiS",
+        "title": "甲亢哥体验贵州高空栈道",
+        "url": "https://search.bilibili.com/all?keyword=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BD%93%E9%AA%8C%E8%B4%B5%E5%B7%9E%E9%AB%98%E7%A9%BA%E6%A0%88%E9%81%93",
         "desc": "",
-        "rank": 28,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1NKyNzSEiS",
-        "author": "ishowspeedsui",
-        "duration": "0:33",
-        "cover": "//i0.hdslb.com/bfs/archive/ca1bd8eb27913077b9e3bdf4fe3d0dd7b956bf65.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1NKyNzSEiS&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "甲亢哥体验贵州高空栈道"
+        "rank": 28
       },
       {
-        "title": "曼联1-2水晶宫！排名英超倒数第二，输给倒数第一，马特塔双响，海文灾难级发挥",
-        "url": "https://www.bilibili.com/video/BV1nNCSzNEi6",
+        "title": "曼联1-2水晶宫仍居倒二",
+        "url": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E8%81%941-2%E6%B0%B4%E6%99%B6%E5%AE%AB%E4%BB%8D%E5%B1%85%E5%80%92%E4%BA%8C",
         "desc": "",
-        "rank": 29,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1nNCSzNEi6",
-        "author": "隔壁红魔",
-        "duration": "2:49",
-        "cover": "//i1.hdslb.com/bfs/archive/6483b6c13f3ad90b57ab77ce2e7b52064a538109.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1nNCSzNEi6&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "曼联1-2水晶宫仍居倒二"
+        "rank": 29
       },
       {
         "title": "“最爽的事情就是导弹锁定敌机的声音”",
@@ -900,6 +820,66 @@
         "rank": 3
       },
       {
+        "title": "创业板指午后翻绿",
+        "url": "https://m.36kr.com/newsflashes/4111633548117510",
+        "desc": "36氪获悉，创业板指午后翻绿，早盘一度涨近1.5%。",
+        "cover": "",
+        "date": 1797226196052,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 4
+      },
+      {
+        "title": "字节跳动在北京成立萌冬科技公司，注册资本1000万",
+        "url": "https://m.36kr.com/newsflashes/4111627276191234",
+        "desc": "36氪获悉，天眼查App显示，近日，北京字节萌冬科技有限公司成立，法定代表人为王责亦，注册资本1000万人民币，经营范围包括企业管理、企业管理咨询、计算机系统服务等，由北京字跳网络技术有限公司全资持股。",
+        "cover": "",
+        "date": 1797225813244,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "现代汽车印度公司将于1月起上调车辆价格",
+        "url": "https://m.36kr.com/newsflashes/4111613823371017",
+        "desc": "现代汽车印度公司计划自1月起上调旗下全系车型的价格，不同车型及版本的涨幅不一，最高上调幅度为30,000卢比（约合325美元）。根据一份文件显示，此次涨价是由投入成本增加以及大宗商品价格上涨所推动的。现代汽车印度公司表示，公司已采取内部成本优化措施，并自行承担了大部分增加的成本。（新浪财经）",
+        "cover": "",
+        "date": 1797225347000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
+        "title": "特斯拉FSD订阅地区名单新增“中国” 特斯拉中国客服人员：暂未收到相关通知",
+        "url": "https://m.36kr.com/newsflashes/4111614271505925",
+        "desc": "12月14日，特斯拉官网显示，特斯拉FSD（Full Self-Driving，完全自动驾驶）监督版已开放订阅（Subscriptions）的地区名单中已包含中国（China）。不过，目前特斯拉中国官网尚未出现相关订阅页面。对此，记者向特斯拉中国方面求证，但截至发稿未获回应。特斯拉中国官方客服则向记者表示：“目前国内还没有收到相关通知，如果有新政策发布，我们也会发布相关通知的。”（每经）",
+        "cover": "",
+        "date": 1797225019501,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 7
+      },
+      {
+        "title": "现货黄金回落至3700美元/盎司下方",
+        "url": "https://m.36kr.com/newsflashes/4111612535096833",
+        "desc": "36氪获悉，现货黄金回落至3700美元/盎司下方，日内跌0.80%。",
+        "cover": "",
+        "date": 1797224913519,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 8
+      },
+      {
+        "title": "沪深两市成交额突破1万亿",
+        "url": "https://m.36kr.com/newsflashes/4111609143133704",
+        "desc": "36氪获悉，沪深两市成交额突破1万亿，较上一日此时放量超100亿。",
+        "cover": "",
+        "date": 1797224706490,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 9
+      },
+      {
         "title": "三只羊集团旗下旅游公司拟注销",
         "url": "https://m.36kr.com/newsflashes/4111535026685448",
         "desc": "36氪获悉，天眼查经营风险信息显示，近日，安徽三只羊旅游发展有限公司新增一则简易注销公告，公告期自2026年12月8日至12月27日。该公司成立于2023年2月，法定代表人为李亚楠，注册资本500万人民币，经营范围包括旅游业务、旅游开发项目策划咨询、休闲观光活动等，由三只羊（合肥）控股集团有限公司全资持股。",
@@ -907,7 +887,7 @@
         "date": 1797224077000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 4
+        "rank": 10
       },
       {
         "title": "“戴盟机器人”再获数亿元战略融资，半年累计融资10亿",
@@ -917,7 +897,7 @@
         "date": 1797223916155,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 11
       },
       {
         "title": "阿斯利康据报接近以超105亿美元收购Rhythm Pharmaceuticals",
@@ -927,7 +907,7 @@
         "date": 1797223588000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 12
       },
       {
         "title": "脉脉：2026年1-10月，AI岗位量同比增长173.1%",
@@ -937,7 +917,7 @@
         "date": 1797223084000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 13
       },
       {
         "title": "千问办公“应用”上线，用户可直接进入SaaS软件实现AI办公",
@@ -947,7 +927,7 @@
         "date": 1797222754009,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 14
       },
       {
         "title": "立讯精密间接全资成立昆山医疗科技公司",
@@ -957,7 +937,7 @@
         "date": 1797222636000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 15
       },
       {
         "title": "豆包手机助手宣布下线系统级智能体服务",
@@ -967,7 +947,7 @@
         "date": 1797222098324,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 16
       },
       {
         "title": "彭博经济学家：过去四个季度AI投资对美国实际GDP增速的平均贡献约0.5%",
@@ -977,7 +957,7 @@
         "date": 1797221922000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 17
       },
       {
         "title": "机构：实测GPT‑6.3 Astra使用量为前代Astra模型的三倍",
@@ -987,7 +967,7 @@
         "date": 1797221438000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 18
       },
       {
         "title": "阅文推进组织扁平化：强化负责人制，干部深入一线",
@@ -997,7 +977,7 @@
         "date": 1797221182208,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 19
       },
       {
         "title": "恒指午间休盘涨0.17%，恒生科技指数涨1.43%",
@@ -1007,7 +987,7 @@
         "date": 1797221019340,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 20
       },
       {
         "title": "半日主力资金加仓汽车板块，抛售电子板块",
@@ -1017,7 +997,7 @@
         "date": 1797220398000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 21
       },
       {
         "title": "89家私募一日集中注销，年内1146家离场",
@@ -1027,7 +1007,7 @@
         "date": 1797220060000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 22
       },
       {
         "title": "韩国总统李在明称现在可能是买入韩国股票“最便宜的时机”",
@@ -1037,76 +1017,15 @@
         "date": 1797219732000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
-      },
-      {
-        "title": "A股三大指数午间休盘集体上涨，汽车产业链领涨",
-        "url": "https://m.36kr.com/newsflashes/4111518576985609",
-        "desc": "36氪获悉，A股三大指数午间休盘集体上涨，沪指涨0.03%，深成指涨0.72%，创业板指涨0.32%；汽车产业链领涨，长城汽车、德赛西威涨停，海马汽车、浙江荣泰涨超8%；电力股走强，华电辽能、华电能源、四方股份涨停，伊戈尔涨超7%，汉缆股份涨超5%；网络安全、半导体跌幅居前，ST国晟、吉大正元跌停，摩尔线程、大普微跌超6%。",
-        "cover": "",
-        "date": 1797219178771,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 18
-      },
-      {
-        "title": "沥泉科技登顶全球黑客平台HackerOne，仅用4周",
-        "url": "https://m.36kr.com/newsflashes/4111509378876929",
-        "desc": "近日，在全球知名漏洞平台HackerOne公开的Response排行榜中，沥泉科技安全研究团队使用的账号“lichoin-tech”以2218分实现登顶，拿下全球第一。据了解，HackerOne 测的是真实世界的有效性：其排行榜不接受企业申报，也不能付费购买，积分只来源于提交被平台与项目方判定为有效。此次沥泉科技登顶，仅用4周。",
-        "cover": "",
-        "date": 1797218617363,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 19
-      },
-      {
-        "title": "松下控股撤回供应链管理业务上市计划",
-        "url": "https://m.36kr.com/newsflashes/4111499548476928",
-        "desc": "12月14日，松下控股宣布，董事会已决定撤回供应链管理（SCM）业务上市计划。松下自2022年起着手筹备该业务上市，此次决定是在重新审视集团业务模式转型战略后作出的。（界面）",
-        "cover": "",
-        "date": 1797218017363,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 20
-      },
-      {
-        "title": "资产管理公司以创纪录幅度削减澳元空头押注",
-        "url": "https://m.36kr.com/newsflashes/4111489531020809",
-        "desc": "资产管理公司以创纪录的幅度削减澳元空头押注，表明随着澳元跌至一年多来最低水平，获利了结可能正在进行。据美国商品期货交易委员会数据，截至12月8日当周，资产管理公司将澳元净空头头寸从137231份合约大幅削减至69981份合约，为空头头寸最大降幅。与此同时，数据显示，对冲基金略微增加净空头头寸至2025年12月以来的最高水平。（新浪财经）",
-        "cover": "",
-        "date": 1797217761000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "苹果计划2027年推出史上最大规模新品潮，迎接iPhone问世20周年",
-        "url": "https://m.36kr.com/newsflashes/4111488905840387",
-        "desc": "当地时间12月13日，知名科技记者马克·古尔曼发文称，苹果计划在2027年iPhone问世20周年之际推出公司史上规模最大的新品发布周期，涉及几乎所有主要产品线、多款新iPhone、新一代自研芯片及多个全新产品类别。人工智能助手Siri将成为此次产品更新的核心，苹果希望借此增强其与OpenAI、Meta等公司的AI竞争力。马克·古尔曼称，苹果预计2027年推出iPhone 18、iPhone 18e、iPhone Air 2，以及iPhone 20 Pro、Pro Max和iPhone Duo 2，全年新款iPhone数量将创纪录。（界面）",
-        "cover": "",
-        "date": 1797217367788,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "大全能源：预计四季度产量为3.5万吨—4.5万吨",
-        "url": "https://m.36kr.com/newsflashes/4111481969739273",
-        "desc": "大全能源在2026年第三季度业绩说明会上表示，根据2026年三季报，基于市场动态、产品价格及市场趋势的变化情况，公司预计2026年四季度产量为3.5万吨—4.5万吨。截至2026年9月30日，公司存货为29.09亿元。公司将结合行业供需关系、产品价格走势、市场需求及自身库存、生产成本等情况，动态优化生产经营安排，合理调整产能利用率，保持稳健经营。（证券时报）",
-        "cover": "",
-        "date": 1797216944442,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 23
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797225064775,
-    "bilibili": 1797225073408,
-    "qbitai": 1797196413846
+    "thepaper": 1797225965280,
+    "bilibili": 1797224513216,
+    "qbitai": 1797197444952,
+    "36kr": 1797197460682
   },
-  "failures": {
-    "36kr": "RuntimeError('36Kr initialState not found')"
-  }
+  "failures": {}
 }
