@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:41:52Z",
+  "updatedAt": "2026-12-15T05:56:50Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -260,8 +260,8 @@
         "rank": 9,
         "kind": "video",
         "platform": "bilibili",
-        "description": "《鳌太线模拟器》近期即将上线哔哩哔哩 Toy 平台，敬请期待！",
-        "content": "《鳌太线模拟器》近期即将上线哔哩哔哩 Toy 平台，敬请期待！",
+        "description": "《鳌太线模拟器》现已上线哔哩哔哩 Toy 平台，我在烤肠摊等你 《点击下方即可游玩： https://www.bilibili.com/toy/aotai",
+        "content": "《鳌太线模拟器》现已上线哔哩哔哩 Toy 平台，我在烤肠摊等你 《点击下方即可游玩： https://www.bilibili.com/toy/aotai",
         "bvid": "BV1z4CUzcEq5",
         "author": "胖蟹的小号",
         "duration": "1:43",
@@ -1142,10 +1142,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797342077125,
-    "bilibili": 1797342092080,
-    "qbitai": 1797313311948,
-    "36kr": 1797313312343
+    "thepaper": 1797342973853,
+    "bilibili": 1797341986678,
+    "qbitai": 1797314210022,
+    "36kr": 1797314210482
   },
   "failures": {}
 }
