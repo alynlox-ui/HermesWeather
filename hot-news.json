@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:11:45Z",
+  "updatedAt": "2026-12-16T06:26:34Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -126,19 +126,19 @@
     ],
     "bilibili": [
       {
-        "title": "BLG官方分享庆功宴队伍全员大合影！BLG庆功宴全员切蛋糕",
-        "url": "https://www.bilibili.com/video/BV1sVmDzpEDt",
+        "title": "再拍一张合影吧26碧",
+        "url": "https://www.bilibili.com/video/BV1zWmDz1ErE",
         "desc": "",
         "rank": 1,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1sVmDzpEDt",
-        "author": "灯火电竞Pro",
-        "duration": "0:55",
-        "cover": "//i2.hdslb.com/bfs/archive/c697409a3290865c6fb7646cac3fe8df9839f119.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1sVmDzpEDt&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "“3 2 1，☝️！”",
+        "content": "“3 2 1，☝️！”",
+        "bvid": "BV1zWmDz1ErE",
+        "author": "BLG布噜噜",
+        "duration": "0:9",
+        "cover": "//i0.hdslb.com/bfs/archive/886e504dd14c8337ed33659daac999730c58a226.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1zWmDz1ErE&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "BLG庆功宴全员大合影"
       },
       {
@@ -1142,10 +1142,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797430269297,
+    "thepaper": 1797431167649,
     "bilibili": 1797429577134,
-    "qbitai": 1797401505472,
-    "36kr": 1797401505886
+    "qbitai": 1797402393956,
+    "36kr": 1797402394472
   },
   "failures": {}
 }
