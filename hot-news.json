@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:41:38Z",
+  "updatedAt": "2026-12-16T02:56:39Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -190,19 +190,19 @@
         "hotTitle": "甲亢哥中国行最后一站"
       },
       {
-        "title": "我的年度梗藏品（doge）",
-        "url": "https://www.bilibili.com/video/BV1aGCCzKESM",
+        "title": "2026梗藏品/年度逆袭藏品",
+        "url": "https://www.bilibili.com/video/BV1RKmmz8ETs",
         "desc": "",
         "rank": 5,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
         "content": "-",
-        "bvid": "BV1aGCCzKESM",
-        "author": "鬼饱随心所欲",
-        "duration": "0:18",
-        "cover": "//i0.hdslb.com/bfs/archive/1b4d77c92b4f1d53b389ca47e4e744a96b51ebf7.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1aGCCzKESM&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "bvid": "BV1RKmmz8ETs",
+        "author": "AP艾登皮尔斯",
+        "duration": "1:55",
+        "cover": "//i0.hdslb.com/bfs/archive/73cd1fd06f69195d979bd3c888835878de7a79db.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1RKmmz8ETs&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "年度梗藏品你集齐了吗"
       },
       {
@@ -510,14 +510,14 @@
         "hotTitle": "林书豪来B站了"
       },
       {
-        "title": "【热门鉴定】千万级探险视频的制作原来这么简单？告别追更！想看什么自己做！",
+        "title": "【热门拆解】如何复刻千万播放的洞潜灾难视频？类似于神秘园的视频好做吗？",
         "url": "https://www.bilibili.com/video/BV1gvm2zQEwn",
         "desc": "",
         "rank": 25,
         "kind": "video",
         "platform": "bilibili",
-        "description": "千万级流量的探险向视频背后，有没有更轻量化的创作方式？ 最懂官方的还得是官方创作工具-花生Pro 全套工具、提示词、参考截图链接已丢评论区，速存！ 看成品直接跳视频对应时间点",
-        "content": "千万级流量的探险向视频背后，有没有更轻量化的创作方式？ 最懂官方的还得是官方创作工具-花生Pro 全套工具、提示词、参考截图链接已丢评论区，速存！ 看成品直接跳视频对应时间点",
+        "description": "看before：这人钻洞有什么好看的？ 看after：我来负责搅动泥沙！我来肘击队友！我来…… 全套工具、提示词、参考截图链接已丢评论区，速存！ 看成品直接跳视频对应时间点",
+        "content": "看before：这人钻洞有什么好看的？ 看after：我来负责搅动泥沙！我来肘击队友！我来…… 全套工具、提示词、参考截图链接已丢评论区，速存！ 看成品直接跳视频对应时间点",
         "bvid": "BV1gvm2zQEwn",
         "author": "Git源宝",
         "duration": "8:21",
@@ -608,6 +608,26 @@
     ],
     "qbitai": [
       {
+        "title": "李连杰，已经在用Seedance 2.6了！",
+        "url": "https://www.qbitai.com/2026/12/517567.html",
+        "desc": "用上了5年前的芯片",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/封面图-scaled.png",
+        "date": "2026-12-16T18:43:47",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
+        "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+        "url": "https://www.qbitai.com/2026/12/517585.html",
+        "desc": "早4个月的RabbitVis：能拆122层，还省一半钱",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/86bc55bc69d8b7a73663a5fa074a2837.webp",
+        "date": "2026-12-16T18:42:32",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 2
+      },
+      {
         "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
         "url": "https://www.qbitai.com/2026/12/517538.html",
         "desc": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
@@ -615,7 +635,7 @@
         "date": "2026-12-16T17:43:28",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 3
       },
       {
         "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
@@ -625,7 +645,7 @@
         "date": "2026-12-16T15:33:27",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 4
       },
       {
         "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
@@ -635,7 +655,7 @@
         "date": "2026-12-16T15:17:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 5
       },
       {
         "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
@@ -645,7 +665,7 @@
         "date": "2026-12-16T09:45:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 6
       },
       {
         "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
@@ -655,7 +675,7 @@
         "date": "2026-12-16T09:18:27",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 7
       },
       {
         "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
@@ -665,7 +685,7 @@
         "date": "2026-12-16T08:30:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 8
       },
       {
         "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
@@ -675,7 +695,7 @@
         "date": "2026-12-15T21:06:02",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 9
       },
       {
         "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
@@ -685,7 +705,7 @@
         "date": "2026-12-15T19:05:05",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 10
       },
       {
         "title": "国产超节点，“旗舰”来了！",
@@ -695,7 +715,7 @@
         "date": "2026-12-15T18:59:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 11
       },
       {
         "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
@@ -705,7 +725,7 @@
         "date": "2026-12-15T17:41:45",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 12
       },
       {
         "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
@@ -715,7 +735,7 @@
         "date": "2026-12-15T16:49:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 13
       },
       {
         "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
@@ -725,7 +745,7 @@
         "date": "2026-12-15T16:30:13",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 14
       },
       {
         "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
@@ -735,7 +755,7 @@
         "date": "2026-12-15T15:36:40",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
@@ -745,7 +765,7 @@
         "date": "2026-12-15T13:58:57",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
@@ -755,7 +775,7 @@
         "date": "2026-12-15T12:17:01",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
@@ -765,7 +785,7 @@
         "date": "2026-12-15T09:58:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "2万+大学生涌入CANN开源社区搞开发",
@@ -775,7 +795,7 @@
         "date": "2026-12-14T16:29:25",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 19
       },
       {
         "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
@@ -785,7 +805,7 @@
         "date": "2026-12-14T15:38:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 20
       },
       {
         "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
@@ -795,7 +815,7 @@
         "date": "2026-12-14T15:28:29",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 21
       },
       {
         "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
@@ -805,7 +825,7 @@
         "date": "2026-12-14T15:27:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 22
       },
       {
         "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
@@ -815,7 +835,7 @@
         "date": "2026-12-14T15:20:58",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 23
       },
       {
         "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
@@ -825,7 +845,7 @@
         "date": "2026-12-14T15:10:12",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 24
       },
       {
         "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
@@ -835,7 +855,7 @@
         "date": "2026-12-14T14:40:07",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 25
       },
       {
         "title": "华为托举，玛莎拉蒂借“尊界”重新豪华",
@@ -845,7 +865,7 @@
         "date": "2026-12-14T14:10:51",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 26
       },
       {
         "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
@@ -855,7 +875,7 @@
         "date": "2026-12-14T12:51:49",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 27
       },
       {
         "title": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待",
@@ -865,7 +885,7 @@
         "date": "2026-12-14T12:36:32",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 28
       },
       {
         "title": "赛力斯发布物理AI品牌AIROB：让智能以更多形态与人同行",
@@ -875,7 +895,7 @@
         "date": "2026-12-14T12:28:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 29
       },
       {
         "title": "ChatGPT负责人离职OpenAI，被曝转投Anthropic",
@@ -883,26 +903,6 @@
         "desc": "产品「一号位」",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/qbit-31f926c6-04ff-41b1-8f63-89a3cbf7289c.jpg",
         "date": "2026-12-14T12:02:16",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 28
-      },
-      {
-        "title": "工业AI好不好用，关键看能不能改变生产结果｜第六镜科技刘闯@MEET2027",
-        "url": "https://www.qbitai.com/2026/12/516984.html",
-        "desc": "AI正在深入高端制造的核心环节：工艺决策与生产控制",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/article-image-1-22.png",
-        "date": "2026-12-14T11:57:10",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "OpenAI好大的瓜，奥特曼又要失位CEO了…",
-        "url": "https://www.qbitai.com/2026/12/516972.html",
-        "desc": "连接班人的名字都有了",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/article-image-1-3.gif",
-        "date": "2026-12-14T09:08:21",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -940,6 +940,26 @@
         "rank": 3
       },
       {
+        "title": "10月以来沪市新增330余家次公司增持回购，合计金额上限超650亿",
+        "url": "https://m.36kr.com/newsflashes/4114780264777474",
+        "desc": "自11月27日国常会以来，沪市新增近80家次公司披露增持回购计划，合计金额上限超120亿元；约440家公司通过披露业绩情况、经营亮点、并购重组、研发进展等释放利好信号；58家沪市上市公司合计实施现金分红超1400亿元。10月以来，沪市新增330余家次公司披露增持回购计划，合计金额上限超650亿元；近1700家公司通过披露业绩情况、经营亮点、并购重组、研发进展等释放利好信号；278家沪市上市公司合计实施现金分红超4143亿元。（财联社）",
+        "cover": "",
+        "date": 1797418256395,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 4
+      },
+      {
+        "title": "*ST亿晶：股价连续6个交易日收盘价低于1元，可能存在因股价低于面值被终止上市的风险",
+        "url": "https://m.36kr.com/newsflashes/4114763108828674",
+        "desc": "36氪获悉，*ST亿晶公告，公司股票于2026年12月16日收盘价为0.65元/股，已连续6个交易日收盘价低于1元。根据《上海证券交易所股票上市规则》第9.2.1条第一款第（一）项的规定，若公司股票连续20个交易日的每日股票收盘价均低于1元，公司股票可能存在因股价低于面值被终止上市的风险。根据《股票上市规则》第9.6.1条第二款规定，交易类强制退市公司股票不进入退市整理期交易。截至目前，公司尚未收到江苏省常州市中级人民法院受理重整申请的文件，公司能否被法院受理重整、后续是否进入重整程序均存在重大不确定性。",
+        "cover": "",
+        "date": 1797417925000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
         "title": "京仪装备：科创半导体ETF华夏持股比例达5%",
         "url": "https://m.36kr.com/newsflashes/4114761377580545",
         "desc": "36氪获悉，京仪装备公告，公司股东华夏基金旗下科创半导体ETF华夏于2026年12月15日通过集中竞价增持公司股份66.48万股。本次权益变动后，该基金持有公司股份840万股，占公司总股本的5.00%。本次权益变动不触及要约收购，不会导致公司控股股东及实际控制人发生变化。",
@@ -947,7 +967,7 @@
         "date": 1797417697000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 4
+        "rank": 6
       },
       {
         "title": "三星、SK 海力士前9个月纳税占韩国受访大企业57.7%，占比升至三倍",
@@ -957,7 +977,7 @@
         "date": 1797417467000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 7
       },
       {
         "title": "福龙马携手华为云发布全新一代环卫机器人",
@@ -967,7 +987,7 @@
         "date": 1797417215359,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 8
       },
       {
         "title": "仕佳光子：拟定增募资不超28亿元投向光芯片等项目",
@@ -977,7 +997,7 @@
         "date": 1797417174000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 9
       },
       {
         "title": "沐曦股份：拟1.00亿元至2.00亿元回购公司股份",
@@ -987,7 +1007,7 @@
         "date": 1797416912000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 10
       },
       {
         "title": "宁德时代与CIP签约，拿下墨西哥首个GWh级储能大单",
@@ -997,7 +1017,7 @@
         "date": 1797416679000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 11
       },
       {
         "title": "寒武纪回应“网络流传文章”：目前公司经营、研发工作有序推进",
@@ -1007,7 +1027,7 @@
         "date": 1797416676162,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 12
       },
       {
         "title": "机构预计2027年逾5000万部智能手机将搭载翻新存储芯片",
@@ -1017,7 +1037,7 @@
         "date": 1797416421000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 13
       },
       {
         "title": "抖音：加强治理“伪造专业资质、仿冒专业形象”行为",
@@ -1027,7 +1047,7 @@
         "date": 1797416159000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 14
       },
       {
         "title": "西部矿业：子公司取得茶亭铜多金属矿采矿许可证",
@@ -1037,7 +1057,7 @@
         "date": 1797415985000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "国城矿业：全资子公司取得金平县老虎冲铜矿采矿权与采矿许可证",
@@ -1047,7 +1067,7 @@
         "date": 1797415780000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "广宇集团：股票交易异常波动，澄清不涉及机器人研发生产",
@@ -1057,7 +1077,7 @@
         "date": 1797415616539,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "华能水电：收购HNYL公司100%股权完成交割",
@@ -1067,7 +1087,7 @@
         "date": 1797415548000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "盈富基金获南向资金净买入17.01亿港元",
@@ -1077,7 +1097,7 @@
         "date": 1797415118154,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 19
       },
       {
         "title": "Anthropic联合创始人称明年AI带来的冲击感将是今年的十倍",
@@ -1087,7 +1107,7 @@
         "date": 1797414973000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 20
       },
       {
         "title": "数字政通：上游设备供应紧张，终止5.76亿元服务器采购合同",
@@ -1097,7 +1117,7 @@
         "date": 1797414798000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 21
       },
       {
         "title": "源杰科技：12月21日15.96万股股权激励股份解除限售",
@@ -1107,7 +1127,7 @@
         "date": 1797414402377,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 22
       },
       {
         "title": "充电宝乘机新规征求意见，旧的还能上飞机吗？专家解读",
@@ -1117,35 +1137,15 @@
         "date": 1797414075194,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "上交所上市委：胜华波首发获通过",
-        "url": "https://m.36kr.com/newsflashes/4114706173969920",
-        "desc": "36氪获悉，上交所上市委公告，浙江胜华波电器股份有限公司首发获通过。",
-        "cover": "",
-        "date": 1797413734251,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "英国首相称英国家庭每户将缴纳150英镑用于资助BBC",
-        "url": "https://m.36kr.com/newsflashes/4114696768751365",
-        "desc": "英国首相安迪·伯纳姆表示，英国每户家庭将缴纳150英镑，用于资助英国广播公司（BBC）。伯纳姆在G20峰会尾声受访时称这项调整对大多数民众而言是一则好消息，150英镑的收费相比原先180英镑的收视费下调了两成。他确认，文化大臣莉萨·南迪将于今日晚些时候在下议院发表声明，公布更多细节。（新浪财经）",
-        "cover": "",
-        "date": 1797413160202,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 23
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797417666083,
-    "bilibili": 1797417674437,
-    "qbitai": 1797388897793,
-    "36kr": 1797388898139
+    "thepaper": 1797418566632,
+    "bilibili": 1797417456624,
+    "qbitai": 1797389798686,
+    "36kr": 1797389799128
   },
   "failures": {}
 }
