@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:11:46Z",
+  "updatedAt": "2026-12-17T07:26:46Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -142,19 +142,19 @@
         "hotTitle": "羊年春晚吉祥物发布"
       },
       {
-        "title": "我超，盒！GPT 6.3 Astra可以通过照片找到拍摄地点",
-        "url": "https://www.bilibili.com/video/BV1Z1UgzwERV",
+        "title": "我给 GPT-6.3 Astra 发了四张从未公开的照片，让它找到我拍照的位置",
+        "url": "https://www.bilibili.com/video/BV1GTUKzkE3R",
         "desc": "",
         "rank": 2,
         "kind": "video",
         "platform": "bilibili",
-        "description": "龙语叠甲环节：本视频纯属娱乐与视觉效果创作，部分分析过程、模型界面及推理画面经过艺术化演绎，仅供观赏。能把效果做出来，不代表模型真的拥有视频中展示的全部能力，也不代表它真的在这样思考。实际体验请以真实模型表现为准。 GPT会魔法，但也请各位相信科学。杠就是你对，诶嘿～",
-        "content": "龙语叠甲环节：本视频纯属娱乐与视觉效果创作，部分分析过程、模型界面及推理画面经过艺术化演绎，仅供观赏。能把效果做出来，不代表模型真的拥有视频中展示的全部能力，也不代表它真的在这样思考。实际体验请以真实模型表现为准。 GPT会魔法，但也请各位相信科学。杠就是你对，诶嘿～",
-        "bvid": "BV1Z1UgzwERV",
-        "author": "并非吉米",
-        "duration": "1:22",
-        "cover": "//i0.hdslb.com/bfs/archive/1b662efbfb0bdda11218e6badfcffb4e1c7254f7.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Z1UgzwERV&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1GTUKzkE3R",
+        "author": "matiksのあい",
+        "duration": "13:8",
+        "cover": "//i2.hdslb.com/bfs/archive/2091531d4f0eefb10105f9f335bccf7adfdbb9cd.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1GTUKzkE3R&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "GPT6.3 Astra真能找到拍摄地吗"
       },
       {
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797520266890,
-    "bilibili": 1797520275508,
-    "qbitai": 1797491505776,
-    "36kr": 1797491506048
+    "thepaper": 1797521167629,
+    "bilibili": 1797519783477,
+    "qbitai": 1797492406233,
+    "36kr": 1797492406577
   },
   "failures": {}
 }
