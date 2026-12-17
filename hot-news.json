@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:56:41Z",
+  "updatedAt": "2026-12-17T02:11:41Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -158,19 +158,19 @@
         "hotTitle": "羊年春晚主题主标识发布"
       },
       {
-        "title": "今天二次元发生了啥？（26年12月17日）",
-        "url": "https://www.bilibili.com/video/BV1iRmQzVE8X",
+        "title": "第一序列第二季明天终于要开播了",
+        "url": "https://www.bilibili.com/video/BV1BsmUzTEZw",
         "desc": "",
         "rank": 3,
         "kind": "video",
         "platform": "bilibili",
-        "description": "我为你的三连和关注而喜悦! 年度大会员每月可以白嫖5B币券，为UP充电为UP加油吧 https://account.bilibili.com/account/big/myPackage 1. 新海诚将在12月17日晚举行新作动画发布会。 2. 奶龙版权方发布律师声明，肯定二创角色奶蛙的个性化创作，但将对部分商业化行为进行维权。 3. 《超辉夜姬》成为2026年日本网络流行语第一名。 4. 国产动画《雪中悍刀行》、《第一序列第二季》今日开播。 5.漫改游戏《异人之下》今日公测。 6.小说《无名记忆 终局之",
-        "content": "我为你的三连和关注而喜悦! 年度大会员每月可以白嫖5B币券，为UP充电为UP加油吧 https://account.bilibili.com/account/big/myPackage 1. 新海诚将在12月17日晚举行新作动画发布会。 2. 奶龙版权方发布律师声明，肯定二创角色奶蛙的个性化创作，但将对部分商业化行为进行维权。 3. 《超辉夜姬》成为2026年日本网络流行语第一名。 4. 国产动画《雪中悍刀行》、《第一序列第二季》今日开播。 5.漫改游戏《异人之下》今日公测。 6.小说《无名记忆 终局之",
-        "bvid": "BV1iRmQzVE8X",
-        "author": "芊莜-每日二次元速递",
-        "duration": "0:52",
-        "cover": "//i2.hdslb.com/bfs/archive/94232046f9cd84307263ee403b15f6ab00f3bca8.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1iRmQzVE8X&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1BsmUzTEZw",
+        "author": "小唐漫画解说",
+        "duration": "1:26",
+        "cover": "//i1.hdslb.com/bfs/archive/3fcdfee6d20a9245eab7039da763ff1d19ac7189.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1BsmUzTEZw&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "第一序列第二季开播"
       },
       {
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+        "url": "https://www.qbitai.com/2026/12/517786.html",
+        "desc": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/c4d4557954914b95140777b8f567b05e.jpeg",
+        "date": "2026-12-17T18:00:11",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "AIROB消费级四足机器人Brio首次公开亮相",
         "url": "https://www.qbitai.com/2026/12/517780.html",
         "desc": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
@@ -615,7 +625,7 @@
         "date": "2026-12-17T17:49:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
@@ -625,7 +635,7 @@
         "date": "2026-12-17T17:34:39",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
@@ -635,7 +645,7 @@
         "date": "2026-12-17T15:50:00",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
@@ -645,7 +655,7 @@
         "date": "2026-12-17T14:04:03",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
@@ -655,7 +665,7 @@
         "date": "2026-12-17T13:39:59",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
@@ -665,7 +675,7 @@
         "date": "2026-12-17T11:24:00",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "浙大博士的JEPA还没发，开源复现版本都有2个了",
@@ -675,7 +685,7 @@
         "date": "2026-12-17T09:59:08",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
@@ -685,7 +695,7 @@
         "date": "2026-12-17T07:59:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "李连杰，已经在用Seedance 2.6了！",
@@ -695,7 +705,7 @@
         "date": "2026-12-16T18:43:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
@@ -705,7 +715,7 @@
         "date": "2026-12-16T18:42:32",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
@@ -715,7 +725,7 @@
         "date": "2026-12-16T17:43:28",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
@@ -725,7 +735,7 @@
         "date": "2026-12-16T15:33:27",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
@@ -735,7 +745,7 @@
         "date": "2026-12-16T15:17:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
@@ -745,7 +755,7 @@
         "date": "2026-12-16T09:45:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
@@ -755,7 +765,7 @@
         "date": "2026-12-16T09:18:27",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
@@ -765,7 +775,7 @@
         "date": "2026-12-16T08:30:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
@@ -775,7 +785,7 @@
         "date": "2026-12-15T21:06:02",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
@@ -785,7 +795,7 @@
         "date": "2026-12-15T19:05:05",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "国产超节点，“旗舰”来了！",
@@ -795,7 +805,7 @@
         "date": "2026-12-15T18:59:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
@@ -805,7 +815,7 @@
         "date": "2026-12-15T17:41:45",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
@@ -815,7 +825,7 @@
         "date": "2026-12-15T16:49:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
@@ -825,7 +835,7 @@
         "date": "2026-12-15T16:30:13",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
@@ -835,7 +845,7 @@
         "date": "2026-12-15T15:36:40",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
@@ -845,7 +855,7 @@
         "date": "2026-12-15T13:58:57",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
@@ -855,7 +865,7 @@
         "date": "2026-12-15T12:17:01",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
@@ -865,7 +875,7 @@
         "date": "2026-12-15T09:58:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "2万+大学生涌入CANN开源社区搞开发",
@@ -875,7 +885,7 @@
         "date": "2026-12-14T16:29:25",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
@@ -885,7 +895,7 @@
         "date": "2026-12-14T15:38:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
@@ -893,16 +903,6 @@
         "desc": "“智效比”是模型落地的关键",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/article-image-2-4-e1797233292736.jpg",
         "date": "2026-12-14T15:28:29",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
-        "url": "https://www.qbitai.com/2026/12/517193.html",
-        "desc": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/541e91281695b5fb0729b4786d05b6a5.png",
-        "date": "2026-12-14T15:27:50",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -950,6 +950,56 @@
         "rank": 4
       },
       {
+        "title": "机构今日买入广和通等16股，卖出电科网安1.97亿元",
+        "url": "https://m.36kr.com/newsflashes/4116156792784646",
+        "desc": "盘后数据显示，12月17日龙虎榜中，共33只个股出现了机构的身影，有16只股票呈现机构净买入，17只股票呈现机构净卖出。当天机构净买入前三的股票分别是广和通、二六三、思特奇，净买入金额分别为1.8亿元、6375万元、2465万元。当天机构净卖出前三的股票分别是电科网安、协鑫能科、凡拓数创，净卖出金额分别为1.97亿元、1.61亿元、8070万元。（第一财经）",
+        "cover": "",
+        "date": 1797502272997,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "十大WPS Comate先锋组织出炉：中集集团、保利置业、德邦证券等企业在榜",
+        "url": "https://m.36kr.com/newsflashes/4116156567045632",
+        "desc": "近日， WPS Comate先锋先行年终峰会在广东珠海发布Comate先锋组织榜单，来自制造、地产、医药、金融、法律服务和供应链等行业的十家企业及机构凭借出色的AI应用成效入选，包括中集集团、保利置业、国药数科、大成律所、日立电梯、德邦证券、万家基金、长安信托和卓志集团等知名企业。据了解，WPS Comate是金山办公今年7月面向企业和机构推出的组织级AI办公智能体。它能够连接企业内部的知识库、数据和业务系统，在授权范围内调取业务信息、调用工具，按企业既有岗位规则执行多步骤任务，直接交付业务结果。",
+        "cover": "",
+        "date": 1797502259219,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
+        "title": "巴克莱同意收购Investec Bank英国企业经纪业务",
+        "url": "https://m.36kr.com/newsflashes/4116154094847748",
+        "desc": "据12月17日声明，巴克莱同意收购Investec Bank旗下英国企业经纪及股票业务，包括企业经纪、股权资本市场、研究以及销售和交易业务。交易预计将在2027年初尽快完成。巴克莱表示，这笔交易将使其英国股票研究覆盖范围扩大至300多只股票。交易财务条款未披露。（界面）",
+        "cover": "",
+        "date": 1797502108328,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 7
+      },
+      {
+        "title": "涉“幽灵外卖”，快手平台被罚没4.17亿元",
+        "url": "https://m.36kr.com/newsflashes/4116151851959814",
+        "desc": "近期，市场监管总局对快手平台未履行入网食品经营者资质审查义务的行为依法组织开展调查。经查，快手平台对3740家入网餐饮店铺未依法履行资质审查义务，平台企业法定代表人和食品安全总监未全面履行有关食品安全管理职责。上述行为违反了《中华人民共和国食品安全法》《中华人民共和国食品安全法实施条例》《网络餐饮服务经营者落实食品安全主体责任监督管理规定》有关规定。依据《中华人民共和国食品安全法》第一百三十一条及《中华人民共和国食品安全法实施条例》第七十五条等规定，市场监管总局组织对快手平台和相关责任人依法实施行政处罚。其中，对快手平台责令暂停新增网络餐饮外卖店铺业务3个月，并处以罚没款共计4.17亿元；对平台企业法定代表人和食品安全总监处以罚款合计327.29万元。案件涉及的网络餐饮店铺已全部下架。（央视新闻）",
+        "cover": "",
+        "date": 1797501971433,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 8
+      },
+      {
+        "title": "钛能化学：12月17日首次回购600万股",
+        "url": "https://m.36kr.com/newsflashes/4116145795859971",
+        "desc": "36氪获悉，钛能化学公告，公司于12月17日首次通过回购专用证券账户以集中竞价交易方式回购公司股份600万股，占公司目前总股本的0.16%，最高成交价为3.89元/股，最低成交价为3.82元/股，成交总金额为2320.36万元（不含交易费用）。",
+        "cover": "",
+        "date": 1797501601798,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 9
+      },
+      {
         "title": "盈富基金逆势遭南向资金净卖出17.72亿港元",
         "url": "https://m.36kr.com/newsflashes/4116138615457543",
         "desc": "南向资金净买入22.35亿港元，建设银行、长飞光纤光缆、MINIMAX-W净买入额位列前三，分别获净买入11.88亿港元、5.07亿港元、1.67亿港元。净卖出方面，盈富基金、智谱、中芯国际分别遭净卖出17.72亿港元、5.16亿港元、3.20亿港元。（第一财经）",
@@ -957,7 +1007,7 @@
         "date": 1797501163541,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 10
       },
       {
         "title": "韩国明年将在5至6座城市投入3000辆汽车开展自动驾驶测试",
@@ -967,7 +1017,7 @@
         "date": 1797501061570,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 11
       },
       {
         "title": "协鑫能科：间接控股股东、实控人被立案调查事项与公司无关",
@@ -977,7 +1027,7 @@
         "date": 1797500935521,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 12
       },
       {
         "title": "现代汽车AI项目获13亿美元贷款，用于采购芯片",
@@ -987,7 +1037,7 @@
         "date": 1797500577363,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 13
       },
       {
         "title": "太极集团：全资子公司获得政府补助1539.82万元",
@@ -997,7 +1047,7 @@
         "date": 1797499775561,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 14
       },
       {
         "title": "大韩航空与韩亚航空正式完成合并",
@@ -1007,7 +1057,7 @@
         "date": 1797499688870,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 15
       },
       {
         "title": "幸运咖中国大区CEO潘国飞卸任，蜜雪老将王伟龙接任负责人",
@@ -1017,7 +1067,7 @@
         "date": 1797499291865,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 16
       },
       {
         "title": "泰国前三季度外国买家公寓过户量下降12.7%",
@@ -1027,7 +1077,7 @@
         "date": 1797498841011,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 17
       },
       {
         "title": "沪市ETF年内累计分红达285亿元",
@@ -1037,7 +1087,7 @@
         "date": 1797498701435,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 18
       },
       {
         "title": "香港贵金属市场协会成立，预计明年内全面运作",
@@ -1047,7 +1097,7 @@
         "date": 1797498637120,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 19
       },
       {
         "title": "泰国批准对金属废料征50%出口税，保障国内原料供应",
@@ -1057,7 +1107,7 @@
         "date": 1797498328080,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 20
       },
       {
         "title": "华秦科技：签订1.56亿元航空发动机用特种功能材料产品销售合同",
@@ -1067,7 +1117,7 @@
         "date": 1797497899797,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 21
       },
       {
         "title": "中国建筑：1—11月新签合同总额40095亿元，同比下降0.8%",
@@ -1077,7 +1127,7 @@
         "date": 1797497766222,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 22
       },
       {
         "title": "恒瑞医药：SHR-4461注射液药物临床试验获批准",
@@ -1087,7 +1137,7 @@
         "date": 1797497497152,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 23
       },
       {
         "title": "大众汽车集团监事会批准奥迪在美国建厂，计划投资40亿美元",
@@ -1097,65 +1147,15 @@
         "date": 1797497384247,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
-      },
-      {
-        "title": "AI催生的论文通胀冲击同行评审，多家期刊被迫暂停投稿",
-        "url": "https://m.36kr.com/newsflashes/4116065276167684",
-        "desc": "AI驱动的论文投稿浪潮给传统同行评审正带来前所未有的压力。多家期刊近期宣布暂时关闭投稿，顶会考虑投稿收费、设置投稿上限。而投稿过载背后，既有AI技术带来的生产力变革，也折射出学术评价体系的深层矛盾。成立于1979年的国际人工智能协会（AAAI）是人工智能领域的全球性学术共同体，旗下国际人工智能大会是机器学习领域的顶级会议之一。12月15日，AAAI披露大会投稿规模暴涨，投稿数量已超5万篇，因评审体系承压，计划未来转向投稿收费模式，并使用大模型工具辅助审查。（财联社）",
-        "cover": "",
-        "date": 1797496687266,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 20
-      },
-      {
-        "title": "鲸鸿动能携手 G-Media 举办大健康私享会，共探效果增长新路径",
-        "url": "https://m.36kr.com/newsflashes/4116019500713737",
-        "desc": "12月17日，在第三届G-Media大健康行业营销峰会期间，鲸鸿动能联合G-Media组委会举办“品效共生”私享会。云南白药、燕之屋等知名品牌高层齐聚，围绕大健康合规营销、全场景人群经营、电商品效闭环、AI技术落地等核心议题深度研讨。会上，鲸鸿动能发布面向2027年的大健康商品效果解决方案，打造从需求洞察、信任构建、决策转化到效果评估的完整全链路体系，助力大健康品牌实现长效可持续增长。",
-        "cover": "",
-        "date": 1797496200000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "美团医药健康服务超8000万家庭，同比增长20%",
-        "url": "https://m.36kr.com/newsflashes/4116056942593792",
-        "desc": "近日，美团医药健康披露了最新业务进展。截至今年11月底，其建档家庭已突破8000万户，同比增长20%，相当于每六户中国家庭中就有一户在使用美团的医药健康服务。同期，会员产品“家庭健康卡”付费用户破300万；今年4月上线的AI助手“小团健康管家”，在未做推广的情况下月活用户破1500万。从24小时看病买药向家庭健康管理延伸，美团医药健康正加速拓宽业务边界。",
-        "cover": "",
-        "date": 1797496178625,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "Humain计划2027年一季度启用大型AI集群",
-        "url": "https://m.36kr.com/newsflashes/4116053326939913",
-        "desc": "Humain首席执行官塔里克·阿明在接受采访时表示，公司正准备从基础设施建设阶段转入商业化运营，首个大型AI集群定于2027年一季度上线。Humain目前正在利雅得的该集群开展基础设施测试，服务客户包括亚马逊、SpaceX、xAI以及Luma。阿明称，该集群是沙特规划建设的七个同类项目中的首个，占地约为曼哈顿的三分之一。公司目标在2026年底推出基于AMD和英伟达算力、参数规模达2.7万亿的本土大模型及算力平台。（新浪财经）",
-        "cover": "",
-        "date": 1797495957943,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "寒武纪：公司相关芯片支持超节点技术",
-        "url": "https://m.36kr.com/newsflashes/4116052659340803",
-        "desc": "36氪获悉，寒武纪在互动平台表示，公司相关芯片支持超节点技术。公司围绕面向大模型的芯片平台项目、面向大模型的软件平台项目等重点方向，保持高质量研发投入，持续推动智能芯片产品、基础系统软件平台的迭代升级与优化，深化软硬件协同优化能力，巩固并扩大公司在人工智能算力领域的技术领先优势。",
-        "cover": "https://img.36krcdn.com/hsossms/20261217/v2_e2ae58d78d0d4c7aabf0f7f2e1859426@5892437_oswg15570oswg698oswg317_img_png",
-        "date": 1797495917196,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 24
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797501368268,
+    "thepaper": 1797502268228,
     "bilibili": 1797500510797,
-    "qbitai": 1797472600815,
-    "36kr": 1797472601116
+    "qbitai": 1797473500645,
+    "36kr": 1797473501076
   },
   "failures": {}
 }
