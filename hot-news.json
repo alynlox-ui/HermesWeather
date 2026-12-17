@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:41:43Z",
+  "updatedAt": "2026-12-17T03:56:43Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -608,6 +608,26 @@
     ],
     "qbitai": [
       {
+        "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+        "url": "https://www.qbitai.com/2026/12/517829.html",
+        "desc": "跨本体跨任务零样本泛化",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/46842c7c554ef6a82e7eceea306c441e.webp",
+        "date": "2026-12-17T19:50:19",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
+        "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+        "url": "https://www.qbitai.com/2026/12/517821.html",
+        "desc": "24小时AI自主科研系统，完全开源",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/828e81c6659c152243be99be35feed53.webp",
+        "date": "2026-12-17T19:48:44",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 2
+      },
+      {
         "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
         "url": "https://www.qbitai.com/2026/12/517805.html",
         "desc": "国产算力生态迎来新变量",
@@ -615,7 +635,7 @@
         "date": "2026-12-17T18:54:26",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 3
       },
       {
         "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
@@ -625,7 +645,7 @@
         "date": "2026-12-17T18:00:11",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 4
       },
       {
         "title": "AIROB消费级四足机器人Brio首次公开亮相",
@@ -635,7 +655,7 @@
         "date": "2026-12-17T17:49:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 5
       },
       {
         "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
@@ -645,7 +665,7 @@
         "date": "2026-12-17T17:34:39",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 6
       },
       {
         "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
@@ -655,7 +675,7 @@
         "date": "2026-12-17T15:50:00",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 7
       },
       {
         "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
@@ -665,7 +685,7 @@
         "date": "2026-12-17T14:04:03",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 8
       },
       {
         "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
@@ -675,7 +695,7 @@
         "date": "2026-12-17T13:39:59",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 9
       },
       {
         "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
@@ -685,7 +705,7 @@
         "date": "2026-12-17T11:24:00",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 10
       },
       {
         "title": "浙大博士的JEPA还没发，开源复现版本都有2个了",
@@ -695,7 +715,7 @@
         "date": "2026-12-17T09:59:08",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 11
       },
       {
         "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
@@ -705,7 +725,7 @@
         "date": "2026-12-17T07:59:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 12
       },
       {
         "title": "李连杰，已经在用Seedance 2.6了！",
@@ -715,7 +735,7 @@
         "date": "2026-12-16T18:43:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 13
       },
       {
         "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
@@ -725,7 +745,7 @@
         "date": "2026-12-16T18:42:32",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 14
       },
       {
         "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
@@ -735,7 +755,7 @@
         "date": "2026-12-16T17:43:28",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
@@ -745,7 +765,7 @@
         "date": "2026-12-16T15:33:27",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
@@ -755,7 +775,7 @@
         "date": "2026-12-16T15:17:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
@@ -765,7 +785,7 @@
         "date": "2026-12-16T09:45:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
@@ -775,7 +795,7 @@
         "date": "2026-12-16T09:18:27",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 19
       },
       {
         "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
@@ -785,7 +805,7 @@
         "date": "2026-12-16T08:30:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 20
       },
       {
         "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
@@ -795,7 +815,7 @@
         "date": "2026-12-15T21:06:02",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 21
       },
       {
         "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
@@ -805,7 +825,7 @@
         "date": "2026-12-15T19:05:05",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 22
       },
       {
         "title": "国产超节点，“旗舰”来了！",
@@ -815,7 +835,7 @@
         "date": "2026-12-15T18:59:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 23
       },
       {
         "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
@@ -825,7 +845,7 @@
         "date": "2026-12-15T17:41:45",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 24
       },
       {
         "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
@@ -835,7 +855,7 @@
         "date": "2026-12-15T16:49:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 25
       },
       {
         "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
@@ -845,7 +865,7 @@
         "date": "2026-12-15T16:30:13",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 26
       },
       {
         "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
@@ -855,7 +875,7 @@
         "date": "2026-12-15T15:36:40",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 27
       },
       {
         "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
@@ -865,7 +885,7 @@
         "date": "2026-12-15T13:58:57",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 28
       },
       {
         "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
@@ -875,7 +895,7 @@
         "date": "2026-12-15T12:17:01",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 29
       },
       {
         "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
@@ -883,26 +903,6 @@
         "desc": "AI动作戏迈入专业影视级",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/34913f592e1780a7fcb1320248233abf.webp",
         "date": "2026-12-15T09:58:15",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 28
-      },
-      {
-        "title": "2万+大学生涌入CANN开源社区搞开发",
-        "url": "https://www.qbitai.com/2026/12/517230.html",
-        "desc": "调库侠的尽头是手搓算子",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/46276fcf2c88716ac4c6f925e83cdced.jpeg",
-        "date": "2026-12-14T16:29:25",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
-        "url": "https://www.qbitai.com/2026/12/517224.html",
-        "desc": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/8e1a10456bf842fea36c0ec008b3912a-e1797233891759.png",
-        "date": "2026-12-14T15:38:20",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -950,6 +950,26 @@
         "rank": 4
       },
       {
+        "title": "永贵智能：控股子公司中标中车唐山智能3.0动车蓄电池采购项目",
+        "url": "https://m.36kr.com/newsflashes/4116256374851847",
+        "desc": "36氪获悉，永贵智能公告，公司控股子公司江苏永贵新能源科技有限公司近日中标中车唐山机车车辆有限公司（简称“中车唐山”）智能3.0动车蓄电池采购项目，中标金额4556.16万元（含税）。",
+        "cover": "",
+        "date": 1797508351004,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "可口可乐与CCEP签署北欧装瓶特许经营权扩张意向书，拟于2029年接管丹麦与芬兰业务",
+        "url": "https://m.36kr.com/newsflashes/4116246538700809",
+        "desc": "当地时间12月17日，可口可乐公司与可口可乐欧太合作伙伴（简称CCEP）发布联合新闻稿称，双方已签署一份非约束性意向书，拟将丹麦和芬兰（包括格陵兰岛及法罗群岛）的装瓶特许经营权转让给CCEP。若该交易顺利落地，CCEP将正式成为覆盖整个北欧地区的唯一可口可乐装瓶商，进一步整合其在北欧市场的生产与分销网络。根据意向书安排，CCEP预计将于2029年1月1日正式接管丹麦、芬兰、格陵兰岛及法罗群岛的装瓶特许经营权，并承诺在协议框架下对当地业务进行持续投资。（新浪财经）",
+        "cover": "",
+        "date": 1797507750653,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
         "title": "中赋科技：实控人提议公司6000万元—1.2亿元回购股份",
         "url": "https://m.36kr.com/newsflashes/4116237237864455",
         "desc": "36氪获悉，中赋科技公告，公司实控人、董事长兼总裁刘杨提议回购公司部分股份，回购的股份约40%拟用于股权激励计划或员工持股计划，约60%拟用于注销并减少公司注册资本，回购资金总额不低于6000万元（含），不超过1.2亿元（含）。",
@@ -957,7 +977,7 @@
         "date": 1797507182975,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 7
       },
       {
         "title": "全国铁路今年发送旅游旅客14.4亿人次",
@@ -967,7 +987,7 @@
         "date": 1797506911895,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 8
       },
       {
         "title": "川润股份：向特定对象发行股票申请获得深交所审核通过",
@@ -977,7 +997,7 @@
         "date": 1797506727472,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 9
       },
       {
         "title": "千里科技：“WA-JEPA”相关研究尚处于初步探索阶段",
@@ -987,7 +1007,7 @@
         "date": 1797506172337,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 10
       },
       {
         "title": "健友股份：注射用高血糖素获得美国FDA批准上市",
@@ -997,7 +1017,7 @@
         "date": 1797505675247,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 11
       },
       {
         "title": "宁波东力：控股股东增持计划完成，耗资约1.45亿元增持公司1.95%股份",
@@ -1007,7 +1027,7 @@
         "date": 1797505246260,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 12
       },
       {
         "title": "“歌渡科技”完成数百万元天使轮融资",
@@ -1017,7 +1037,7 @@
         "date": 1797504794647,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 13
       },
       {
         "title": "维通利：拟6000万元—1亿元回购公司股份",
@@ -1027,7 +1047,7 @@
         "date": 1797504541452,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 14
       },
       {
         "title": "ST龙元：存在可能因股价低于1元被终止上市的风险",
@@ -1037,7 +1057,7 @@
         "date": 1797504258437,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "成都银行今起调降三年期、五年期定存利率15个BP",
@@ -1047,17 +1067,17 @@
         "date": 1797503835057,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "长安汽车或主动暂缓阿维塔10%股权转让项目，拟延期至2027年交易",
         "url": "https://m.36kr.com/newsflashes/4116181241841159",
-        "desc": "长安汽车公开挂牌转让阿维塔10%股权项目，双方交易细节已经基本确认，但意向投资⼈的内部合规流程仍需进一步完善。“考虑到年底时间节点紧张，及其他战略考量，长安汽车与意向投资⼈协商拟延后至2027年交易。” （财联社）",
+        "desc": "长安汽车公开挂牌转让阿维塔10%股权项目，双方交易细节已经基本确认，但意向投资人的内部合规流程仍需进一步完善。“考虑到年底时间节点紧张，及其他战略考量，长安汽车与意向投资人协商拟延后至2027年交易。” （财联社）",
         "cover": "",
         "date": 1797503765249,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "中兴架构调整：终端业务市场化独立运作，发力端侧AI",
@@ -1067,7 +1087,7 @@
         "date": 1797503607141,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "挪威央行维持利率不变，暗示未来可能加息",
@@ -1077,7 +1097,7 @@
         "date": 1797503167869,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 19
       },
       {
         "title": "广发证券：拟申请结售汇业务试点资格",
@@ -1087,7 +1107,7 @@
         "date": 1797502930476,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 20
       },
       {
         "title": "ST棕榈：股票收盘价低于1元，存在被终止上市风险",
@@ -1097,7 +1117,7 @@
         "date": 1797502760794,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 21
       },
       {
         "title": "机构今日买入广和通等16股，卖出电科网安1.97亿元",
@@ -1107,7 +1127,7 @@
         "date": 1797502272997,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 22
       },
       {
         "title": "十大WPS Comate先锋组织出炉：中集集团、保利置业、德邦证券等企业在榜",
@@ -1117,7 +1137,7 @@
         "date": 1797502259219,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 23
       },
       {
         "title": "巴克莱同意收购Investec Bank英国企业经纪业务",
@@ -1127,35 +1147,15 @@
         "date": 1797502108328,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "钛能化学：12月17日首次回购600万股",
-        "url": "https://m.36kr.com/newsflashes/4116145795859971",
-        "desc": "36氪获悉，钛能化学公告，公司于12月17日首次通过回购专用证券账户以集中竞价交易方式回购公司股份600万股，占公司目前总股本的0.16%，最高成交价为3.89元/股，最低成交价为3.82元/股，成交总金额为2320.36万元（不含交易费用）。",
-        "cover": "",
-        "date": 1797501601798,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "盈富基金逆势遭南向资金净卖出17.72亿港元",
-        "url": "https://m.36kr.com/newsflashes/4116138615457543",
-        "desc": "南向资金净买入22.35亿港元，建设银行、长飞光纤光缆、MINIMAX-W净买入额位列前三，分别获净买入11.88亿港元、5.07亿港元、1.67亿港元。净卖出方面，盈富基金、智谱、中芯国际分别遭净卖出17.72亿港元、5.16亿港元、3.20亿港元。（第一财经）",
-        "cover": "",
-        "date": 1797501163541,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 24
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797507668582,
+    "thepaper": 1797508568618,
     "bilibili": 1797506894855,
-    "qbitai": 1797478903129,
-    "36kr": 1797478903459
+    "qbitai": 1797479803275,
+    "36kr": 1797479803579
   },
   "failures": {}
 }
