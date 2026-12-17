@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:41:48Z",
+  "updatedAt": "2026-12-17T04:56:41Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -430,19 +430,19 @@
         "hotTitle": "大巴黎球星K77入驻B站"
       },
       {
-        "title": "大兴西北！第一序列第二季开播！讲了怎样的末世故事？",
-        "url": "https://www.bilibili.com/video/BV16pmDzjEQ3",
+        "title": "我命由谢不由天！最抽象的末世动画回来了！《第一序列》第二季开播杂谈",
+        "url": "https://www.bilibili.com/video/BV1m4mSz9E3S",
         "desc": "",
         "rank": 20,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV16pmDzjEQ3",
-        "author": "月影同学呀",
-        "duration": "7:5",
-        "cover": "//i2.hdslb.com/bfs/archive/74b7ae6568f3db38fe8831deaa7dc8669c88cba8.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV16pmDzjEQ3&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "来了聊聊第一序列",
+        "content": "来了聊聊第一序列",
+        "bvid": "BV1m4mSz9E3S",
+        "author": "未知老D",
+        "duration": "9:43",
+        "cover": "//i1.hdslb.com/bfs/archive/7b715c00b088fc9fa99069d37a1323148e1c30f6.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1m4mSz9E3S&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "第一序列第二季开播"
       },
       {
@@ -950,6 +950,36 @@
         "rank": 4
       },
       {
+        "title": "热门中概股美股盘前普涨，阿里巴巴涨超1%",
+        "url": "https://m.36kr.com/newsflashes/4116319053203721",
+        "desc": "36氪获悉，热门中概股美股盘前普涨，截至发稿，小鹏集团涨超3%，百度、爱奇艺、富途控股、名创优品涨超2%，阿里巴巴、京东、理想汽车、蔚来涨超1%。",
+        "cover": "",
+        "date": 1797512176587,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "美股大型科技股盘前普涨，英伟达涨超4%",
+        "url": "https://m.36kr.com/newsflashes/4116317270673670",
+        "desc": "36氪获悉，美股大型科技股盘前普涨，截至发稿，英伟达涨超4%，英特尔、特斯拉、谷歌涨超2%，微软、亚马逊、Meta涨超1%，苹果涨0.54%，奈飞涨0.34%。",
+        "cover": "",
+        "date": 1797512067790,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
+        "title": "*ST美谷：拟使用不超3亿元闲置自有资金开展委托理财",
+        "url": "https://m.36kr.com/newsflashes/4116310811985926",
+        "desc": "36氪获悉，*ST美谷公告，公司及纳入合并报表范围的下属子公司拟使用不超过3亿元的闲置自有资金开展理财业务。公司将按照相关规定严格控制风险，拟投资国债逆回购、银行及其下属理财子公司发行的安全性高、中低风险收益型理财产品，流动性好、稳健的短期理财产品，包括银行理财产品、银行结构性存款等。",
+        "cover": "",
+        "date": 1797511673583,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 7
+      },
+      {
         "title": "英国政府考虑投资本土AI企业及项目，目标构建自主AI能力",
         "url": "https://m.36kr.com/newsflashes/4116304616146944",
         "desc": "据英国政府12月17日声明，英国首相伯纳姆当日公布一项为期十年的计划。其中提到，英国将构建自主AI能力，并通过新建数据中心，确保英国国家医疗服务体系（NHS）等关键公共服务部门能够可靠地获取英国本土的计算资源。英国政府表示，将对符合上述国家战略目标的英国AI企业及项目进行战略性投资；同时，政府在公共采购中将进一步加大对本土AI产品和服务的采购份额。（界面）",
@@ -957,7 +987,7 @@
         "date": 1797511295419,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 8
       },
       {
         "title": "日本央行召开货币政策会议，预计将加息至1.5%",
@@ -967,7 +997,7 @@
         "date": 1797510828005,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 9
       },
       {
         "title": "昇兴股份：向特定对象发行股票申请获得深交所审核通过",
@@ -977,7 +1007,7 @@
         "date": 1797510659500,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 10
       },
       {
         "title": "振芯科技：获得政府补助，预计增加2026年度利润1679万元",
@@ -987,7 +1017,7 @@
         "date": 1797510379000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 11
       },
       {
         "title": "英国央行暗示最早明年2月再次加息，下次利率决定定于2月4日公布",
@@ -997,7 +1027,7 @@
         "date": 1797510103000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 12
       },
       {
         "title": "大晟文化：收到控股股东业绩补偿款4500万元",
@@ -1007,7 +1037,7 @@
         "date": 1797509859000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 13
       },
       {
         "title": "豫能控股：拟延长2023年度向特定对象发行A股股票股东会决议有效期",
@@ -1017,7 +1047,7 @@
         "date": 1797509341888,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 14
       },
       {
         "title": "国家发展改革委召开支持民营企业参与场景建设对接会",
@@ -1027,7 +1057,7 @@
         "date": 1797509082535,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 15
       },
       {
         "title": "默克与Moderna联合开发的个体化mRNA癌症疗法II期试验达到扩展标准",
@@ -1037,7 +1067,7 @@
         "date": 1797508998733,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 16
       },
       {
         "title": "同方股份：拟1亿元—2亿元回购股份",
@@ -1047,7 +1077,7 @@
         "date": 1797508954647,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 17
       },
       {
         "title": "英国央行意外维持基准利率在4%不变",
@@ -1057,7 +1087,7 @@
         "date": 1797508900372,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 18
       },
       {
         "title": "埃森哲一季度营收194.4亿美元，同比增加4%",
@@ -1067,7 +1097,7 @@
         "date": 1797508883220,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 19
       },
       {
         "title": "泡泡玛特旗下IP星星人成为春晚官方吉祥物",
@@ -1077,7 +1107,7 @@
         "date": 1797508872828,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 20
       },
       {
         "title": "永贵智能：控股子公司中标中车唐山智能3.0动车蓄电池采购项目",
@@ -1087,7 +1117,7 @@
         "date": 1797508351004,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 21
       },
       {
         "title": "可口可乐与CCEP签署北欧装瓶特许经营权扩张意向书，拟于2029年接管丹麦与芬兰业务",
@@ -1097,7 +1127,7 @@
         "date": 1797507750653,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 22
       },
       {
         "title": "中赋科技：实控人提议公司6000万元—1.2亿元回购股份",
@@ -1107,7 +1137,7 @@
         "date": 1797507182975,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 23
       },
       {
         "title": "全国铁路今年发送旅游旅客14.4亿人次",
@@ -1117,45 +1147,15 @@
         "date": 1797506911895,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "川润股份：向特定对象发行股票申请获得深交所审核通过",
-        "url": "https://m.36kr.com/newsflashes/4116229774886918",
-        "desc": "36氪获悉，川润股份公告，公司向特定对象发行股票申请获得深交所上市审核中心审核通过，该事项尚需获得中国证监会同意注册的批复后方可实施。",
-        "cover": "",
-        "date": 1797506727472,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "千里科技：“WA-JEPA”相关研究尚处于初步探索阶段",
-        "url": "https://m.36kr.com/newsflashes/4116220679555332",
-        "desc": "36氪获悉，千里科技发布股票交易异常波动公告，公司关注到近期市场对“JEPA”（Joint-Embedding Predictive Architecture）模型关注度较高。“WA-JEPA”系将视频自监督学习模型V-JEPA改造为面向自动驾驶规划的世界-动作模型，属于世界模型与智能驾驶规划研究的一种技术路径，多家汽车企业均围绕该技术路线开展研发探索。公司子公司亦开展相关研究，但仅属于公司智能驾驶主营业务下的前沿技术学习与探索方向。截至本公告披露日，公司相关研究尚处于初步探索阶段，尚未落地应用于具体车型，未实现商业化，对公司当期及未来一段时期经营业绩无积极影响。",
-        "cover": "",
-        "date": 1797506172337,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "健友股份：注射用高血糖素获得美国FDA批准上市",
-        "url": "https://m.36kr.com/newsflashes/4116212535248393",
-        "desc": "36氪获悉，健友股份公告，公司于近日收到美国食品药品监督管理局（简称“美国FDA”）签发的注射用高血糖素的ANDA批准信。注射用高血糖素作为一种诊断辅助药物，在放射学检查中用于暂时抑制成年患者胃肠道的运动。",
-        "cover": "",
-        "date": 1797505675247,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 24
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797511268264,
-    "bilibili": 1797511277331,
-    "qbitai": 1797482508634,
-    "36kr": 1797482508973
+    "thepaper": 1797512167298,
+    "bilibili": 1797511188144,
+    "qbitai": 1797483400809,
+    "36kr": 1797483401154
   },
   "failures": {}
 }
