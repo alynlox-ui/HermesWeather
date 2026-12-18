@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:41:43Z",
+  "updatedAt": "2026-12-18T05:56:46Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -206,19 +206,19 @@
         "hotTitle": "你的年度挚爱UP主是谁"
       },
       {
-        "title": "翅羽金尊s的2026年度报告",
-        "url": "https://www.bilibili.com/video/BV1obUezcE6N",
+        "title": "2026年度报告",
+        "url": "https://www.bilibili.com/video/BV1MFUazVEbH",
         "desc": "",
         "rank": 6,
         "kind": "video",
         "platform": "bilibili",
-        "description": "我的2026年度报告",
-        "content": "我的2026年度报告",
-        "bvid": "BV1obUezcE6N",
-        "author": "翅羽金尊s",
-        "duration": "3:21",
-        "cover": "//i2.hdslb.com/bfs/archive/2a9a3336685a0088715bac97ac94744eeda4f7c9.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1obUezcE6N&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1MFUazVEbH",
+        "author": "在主世界的小白",
+        "duration": "1:35",
+        "cover": "//i2.hdslb.com/bfs/archive/40b26604b3b0bb19452792da66f5d0a3106c2efa.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1MFUazVEbH&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "2026年度报告结尾有彩蛋"
       },
       {
@@ -1142,10 +1142,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797601268686,
+    "thepaper": 1797602168946,
     "bilibili": 1797600669799,
-    "qbitai": 1797572502871,
-    "36kr": 1797572503248
+    "qbitai": 1797573406537,
+    "36kr": 1797573406830
   },
   "failures": {}
 }
