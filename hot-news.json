@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:11:40Z",
+  "updatedAt": "2026-12-18T05:26:50Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -286,19 +286,19 @@
         "hotTitle": "马嘉祺B站独家直播"
       },
       {
-        "title": "2026-11-26 异人之下首届鬼人杯!罗天大醮！决赛开始！-弹幕版",
-        "url": "https://www.bilibili.com/video/BV1Fx17zEEfG",
+        "title": "⚡异人之下这样就敢公测了！？⚡绷不住了！",
+        "url": "https://www.bilibili.com/video/BV1hRUhz2EQn",
         "desc": "",
         "rank": 11,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1Fx17zEEfG",
-        "author": "理解与喇叭",
-        "duration": "309:51",
-        "cover": "//i0.hdslb.com/bfs/archive/d31f54da9586a38f5a32da3c901bb9bfb1093bce.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Fx17zEEfG&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "关注花猪，每天享受又快又全的游戏资讯和福利~ 祝点赞投币三连的朋友抽卡不歪，十连多金",
+        "content": "关注花猪，每天享受又快又全的游戏资讯和福利~ 祝点赞投币三连的朋友抽卡不歪，十连多金",
+        "bvid": "BV1hRUhz2EQn",
+        "author": "游戏大猪猪",
+        "duration": "3:6",
+        "cover": "//i1.hdslb.com/bfs/archive/1bdb075ba78bf92c8258fcabf6bc7b39fef87d9f.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1hRUhz2EQn&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "异人之下游戏原谅雀巢了"
       },
       {
@@ -1142,10 +1142,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797599468192,
+    "thepaper": 1797600373103,
     "bilibili": 1797598867268,
-    "qbitai": 1797570700280,
-    "36kr": 1797570700705
+    "qbitai": 1797571610396,
+    "36kr": 1797571610797
   },
   "failures": {}
 }
