@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:11:35Z",
+  "updatedAt": "2026-12-18T23:26:40Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -142,19 +142,19 @@
         "hotTitle": "2026你登陆B站多少天"
       },
       {
-        "title": "韩立依旧起手阴魔斩，比魔宗还纯正， 韩立被困血罗罩",
-        "url": "https://www.bilibili.com/video/BV1oqUBz3EWr",
+        "title": "韩立被困血罗罩为何没有立刻破禁？六位元婴后期正式开打！韩立又是如何破除血罗罩？凡人206集剧情前瞻",
+        "url": "https://www.bilibili.com/video/BV1sRUVzXEdA",
         "desc": "",
         "rank": 2,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1oqUBz3EWr",
-        "author": "梦分Quagmire",
-        "duration": "2:3",
-        "cover": "//i1.hdslb.com/bfs/archive/f547676441e7d78a91e913f1b9dbdf89856d1fcf.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1oqUBz3EWr&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "每周更新凡人剧情前瞻 第三十六期预告后续剧情解说， 周一到周五不定期跟新凡人人物功法等解读 求点赞关注，非常感谢观众老爷们了！ 求推流，求求各位道友点赞 视频才能更好的被推荐",
+        "content": "每周更新凡人剧情前瞻 第三十六期预告后续剧情解说， 周一到周五不定期跟新凡人人物功法等解读 求点赞关注，非常感谢观众老爷们了！ 求推流，求求各位道友点赞 视频才能更好的被推荐",
+        "bvid": "BV1sRUVzXEdA",
+        "author": "那就叫王不留行",
+        "duration": "17:7",
+        "cover": "//i1.hdslb.com/bfs/archive/0588592583d9184b9fa2278c5c8d73c47dee7286.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1sRUVzXEdA&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "韩立被困血罗罩"
       },
       {
@@ -950,6 +950,16 @@
         "rank": 4
       },
       {
+        "title": "国家能源局：2026年11月份全社会用电量同比增长4.3%",
+        "url": "https://m.36kr.com/newsflashes/4118822736760839",
+        "desc": "36氪获悉，据国家能源局，11月份，全社会用电量达到8720亿千瓦时，同比增长4.3%，较9、10月份明显回升，分别提高3.1和2.8个百分点，为下半年来最高增速。",
+        "cover": "",
+        "date": 1797664989304,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
         "title": "有意出售麦当劳中国部分股权？中信资本回应：不对市场传闻置评",
         "url": "https://m.36kr.com/newsflashes/4118758463688963",
         "desc": "入股麦当劳中国逾九年，中信资本传出考虑出售部分股权的消息。12月18日，据外媒报道，中信资本正考虑出售麦当劳中国业务股权，并预期从出售所得中动用约5000万美元偿还债务。对于上述传闻，中信资本方面12月18日回应称，不对市场传闻置评。另有消息人士称，麦当劳中国的控股股东依然会是中信资本联合体。（澎湃）",
@@ -957,7 +967,7 @@
         "date": 1797664000000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "Prozo完成33亿印度卢比C轮融资",
@@ -967,7 +977,7 @@
         "date": 1797662442000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "腾讯WorkBuddy内置模型已接入Qwen4-Max",
@@ -977,7 +987,7 @@
         "date": 1797661897821,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "追觅确认退出2027 CES",
@@ -987,7 +997,7 @@
         "date": 1797660940269,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "河南：支持符合条件的企业发行绿色债券，引导保险机构推广绿色保险产品",
@@ -997,7 +1007,7 @@
         "date": 1797660752612,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "美韩同意继续磋商如何应对贸易逆差扩大",
@@ -1007,7 +1017,7 @@
         "date": 1797659708000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "深圳召开全市金融系统工作会议",
@@ -1017,7 +1027,7 @@
         "date": 1797658036000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "中核三门核电3号机组开始首次装料",
@@ -1027,7 +1037,7 @@
         "date": 1797657019000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "韩国将把AI补贴与用户数量挂钩，三家企业角逐市场份额",
@@ -1037,7 +1047,7 @@
         "date": 1797656117000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "2条上证REITs指数将于12月21日发布",
@@ -1047,7 +1057,7 @@
         "date": 1797654852000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "首批主动ETF上市近一月，部分基金持仓结构变动快",
@@ -1057,7 +1067,7 @@
         "date": 1797653662000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "iPhone 6s Plus、XS Max列入停产名单，苹果不再提供维修服务",
@@ -1067,7 +1077,7 @@
         "date": 1797652712000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "消费电子板块16只超跌股业绩有望持续高增长",
@@ -1077,7 +1087,7 @@
         "date": 1797651680000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "美官员私下推动AI接管部分空中交通管制工作",
@@ -1087,7 +1097,7 @@
         "date": 1797651428932,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "巴西计划在2027年发行新的人民币债券并回购外债",
@@ -1097,7 +1107,7 @@
         "date": 1797650800000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "江淮汽车：经初步评估，召回车辆对公司当期经营业绩不产生重大影响",
@@ -1107,7 +1117,7 @@
         "date": 1797649653729,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "微软将后量子加密防御目标提前至2027年底",
@@ -1117,7 +1127,7 @@
         "date": 1797649556000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "11月份国家铁路日均装车数突破20万，创历史新高",
@@ -1127,7 +1137,7 @@
         "date": 1797649142674,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "台积电：将持续为中国车企以及地平线等芯片设计伙伴提供车规级先进工艺和产能支持",
@@ -1137,25 +1147,15 @@
         "date": 1797648595977,
         "platform": "36kr",
         "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "多因素驱动电网设备板块景气度提升",
-        "url": "https://m.36kr.com/newsflashes/4118552346791945",
-        "desc": "12月17日，国家发展改革委发布消息称，受超强厄尔尼诺带来的寒潮天气影响，电力负荷持续快速攀升。12月15日至16日，全国用电负荷连创冬季历史新高，最高达到14.64亿千瓦，较上个冬季极值提高3100万千瓦。“寒潮带来的用电尖峰，叠加算力配套、特高压建设、海外市场等需求，电网设备正迎来一轮供需共振窗口，短期保供压力和中长期电网建设需求共同推升板块景气度。”苏商银行特约研究员武泽伟表示。（证券日报）",
-        "cover": "",
-        "date": 1797648486010,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 24
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797664269622,
-    "bilibili": 1797664271823,
-    "qbitai": 1797635495409,
-    "36kr": 1797635495711
+    "thepaper": 1797665169326,
+    "bilibili": 1797663940599,
+    "qbitai": 1797636400394,
+    "36kr": 1797636400704
   },
   "failures": {}
 }
