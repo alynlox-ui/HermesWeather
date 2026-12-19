@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:41:44Z",
+  "updatedAt": "2026-12-18T22:56:34Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -142,19 +142,19 @@
         "hotTitle": "2026你登陆B站多少天"
       },
       {
-        "title": "赌斗开始，还有回蓝丹用，韩立开心坏了，韩立被困血罗罩",
-        "url": "https://www.bilibili.com/video/BV1EeUBz5EU7",
+        "title": "韩立依旧起手阴魔斩，比魔宗还纯正， 韩立被困血罗罩",
+        "url": "https://www.bilibili.com/video/BV1oqUBz3EWr",
         "desc": "",
         "rank": 2,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
         "content": "",
-        "bvid": "BV1EeUBz5EU7",
+        "bvid": "BV1oqUBz3EWr",
         "author": "梦分Quagmire",
-        "duration": "1:55",
-        "cover": "//i1.hdslb.com/bfs/archive/7884bd686407f0a442545bbcd533591b74930df2.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1EeUBz5EU7&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "duration": "2:3",
+        "cover": "//i1.hdslb.com/bfs/archive/f547676441e7d78a91e913f1b9dbdf89856d1fcf.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1oqUBz3EWr&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "韩立被困血罗罩"
       },
       {
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797662472167,
-    "bilibili": 1797662480615,
-    "qbitai": 1797633704455,
-    "36kr": 1797633704760
+    "thepaper": 1797663368798,
+    "bilibili": 1797662135150,
+    "qbitai": 1797634593956,
+    "36kr": 1797634594225
   },
   "failures": {}
 }
