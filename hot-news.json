@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-19T03:26:45Z",
+  "updatedAt": "2026-12-19T03:41:41Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
       {
-        "title": "证监会贯彻中央经济工作会议精神，召开专家企业家座谈会",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34732706",
-        "desc": "",
-        "rank": 1
-      },
-      {
         "title": "周大福回应内地门店数量减少：更注重质量而非数量，不同产品组合应对金价波动",
         "url": "https://www.thepaper.cn/newsDetail_forward_34730481",
         "desc": "",
-        "rank": 2
+        "rank": 1
       },
       {
         "title": "2027年硕士研究生考试今日开考，这些新变化值得关注",
         "url": "https://www.thepaper.cn/newsDetail_forward_34732981",
         "desc": "",
-        "rank": 3
+        "rank": 2
       },
       {
         "title": "言短意长丨要求学生直播带货到晚上10点？教学改革不能跑偏",
         "url": "https://www.thepaper.cn/newsDetail_forward_34734335",
+        "desc": "",
+        "rank": 3
+      },
+      {
+        "title": "同曦男篮投资人实名举报黑哨，相关人士：或面临重罚",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34740134",
         "desc": "",
         "rank": 4
       },
@@ -34,8 +34,8 @@
         "rank": 5
       },
       {
-        "title": "同曦男篮投资人实名举报黑哨，相关人士：或面临重罚",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34740134",
+        "title": "言短意长｜大学生如何得体处置“突发事件”",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34740897",
         "desc": "",
         "rank": 6
       },
@@ -46,14 +46,14 @@
         "rank": 7
       },
       {
-        "title": "言短意长｜大学生如何得体处置“突发事件”",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34740897",
+        "title": "人民锐评：心疼骑手而不点外卖，有错吗？",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34733434",
         "desc": "",
         "rank": 8
       },
       {
-        "title": "人民锐评：心疼骑手而不点外卖，有错吗？",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34733434",
+        "title": "日本将引进运输机发射的远程导弹，专家：打造“准战略轰炸机”",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34732802",
         "desc": "",
         "rank": 9
       },
@@ -76,8 +76,8 @@
         "rank": 12
       },
       {
-        "title": "博主举报货车违法被交警质问“你这样很正义吗”，苏州12345：已启动调查",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34732293",
+        "title": "儿童被男子抱着踩调料台，门店怀疑是策划",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34731918",
         "desc": "",
         "rank": 13
       },
@@ -118,8 +118,8 @@
         "rank": 19
       },
       {
-        "title": "解读｜中央农村工作会议：守护“舌尖上的安全”，高标准农田建设向建管运并重转变",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34730584",
+        "title": "释疑｜想废除700多年历史上议院，拆解伯纳姆的“十年计划”：他想如何重塑英国？",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34734200",
         "desc": "",
         "rank": 20
       }
@@ -440,7 +440,7 @@
         "content": "游玩/素材时间： 对应直播回放： 凉哈皮：https://space.bilibili.com/8618005 直播间：https://live.bilibili.com/1695 --- 使用的设备鸣谢： 1️⃣硬盘：达墨Aries白羊座@达墨官方 2️⃣鼠标：雷柏VT1PRO MAX无线鼠标@RAPOO雷柏",
         "bvid": "BV1ekULzzE4F",
         "author": "录屏奇侠",
-        "duration": "193:11",
+        "duration": "293:20",
         "cover": "//i0.hdslb.com/bfs/archive/26871e5596a7ca0526c51bc932e6e03f965ce15e.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ekULzzE4F&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "TE vs FPX.ZQ IVL秋季赛"
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797679569045,
+    "thepaper": 1797680469233,
     "bilibili": 1797678888803,
-    "qbitai": 1797650805015,
-    "36kr": 1797650805328
+    "qbitai": 1797651701169,
+    "36kr": 1797651701523
   },
   "failures": {}
 }
