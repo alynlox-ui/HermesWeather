@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:56:59Z",
+  "updatedAt": "2026-12-19T06:12:04Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -82,44 +82,44 @@
         "rank": 13
       },
       {
-        "title": "一场悲剧，三重视角：美国华人、韩裔与东南亚裔如何谈论梁杰财案",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34733057",
-        "desc": "",
-        "rank": 14
-      },
-      {
         "title": "儿童被男子抱着踩调料台，门店怀疑是策划",
         "url": "https://www.thepaper.cn/newsDetail_forward_34731918",
         "desc": "",
-        "rank": 15
+        "rank": 14
       },
       {
         "title": "阴雨天持续，上海地铁回应限速疑问：不会常态化限速，视情采取措施",
         "url": "https://www.thepaper.cn/newsDetail_forward_34733634",
         "desc": "",
-        "rank": 16
+        "rank": 15
       },
       {
         "title": "现场｜规模空前的八大山人大展：筹备七年，全球精品九成都来了",
         "url": "https://www.thepaper.cn/newsDetail_forward_34732381",
         "desc": "",
-        "rank": 17
+        "rank": 16
       },
       {
         "title": "塞尔维亚军工厂爆炸的背后：巴尔干的军工强国、灰色通道与脆弱平衡",
         "url": "https://www.thepaper.cn/newsDetail_forward_34731715",
         "desc": "",
-        "rank": 18
+        "rank": 17
       },
       {
         "title": "外交部发言人就日本政府通过新版“安保三文件”答记者问",
         "url": "https://www.thepaper.cn/newsDetail_forward_34734069",
         "desc": "",
-        "rank": 19
+        "rank": 18
       },
       {
         "title": "直播丨南方大暴雪，下到“顶”了！四预警齐发，雨雪最强时段全监看",
         "url": "https://www.thepaper.cn/newsDetail_forward_34739569",
+        "desc": "",
+        "rank": 19
+      },
+      {
+        "title": "商务部：对美韩欧进口三元乙丙橡胶反倾销措施延长5年",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34741215",
         "desc": "",
         "rank": 20
       }
@@ -174,19 +174,19 @@
         "hotTitle": "S赛纪录片风起今朝"
       },
       {
-        "title": "住楼房买真钢琴，晚上能弹到几点？雅马哈YZ1SC3静音钢琴",
-        "url": "https://www.bilibili.com/video/BV19BUVzeEHi",
+        "title": "科级队长硬刚省厅厅长，市委书记“越权”双开：拆解陈清泉案背后的权力暗战！《人民名义19》",
+        "url": "https://www.bilibili.com/video/BV171UYzhEvC",
         "desc": "",
         "rank": 4,
         "kind": "video",
         "platform": "bilibili",
-        "description": "住楼房想买真钢琴，最怕晚上弹琴被邻居敲门。 今天送到客户家的是一台雅马哈 YZ1SC3，立式真钢琴，带静音系统：平时就是正常真钢琴；想晚上练琴，切到静音模式、戴上耳机，声音走耳机，不打扰家人和邻居，键盘的机械手感还是真钢琴那套。 它不是电钢琴——不戴耳机时，它就是一架原声立式钢琴。 视频是送货实拍。北京海淀西三环店里有样琴，想听可以来店里弹。 #雅马哈钢琴 #YZ1SC3 #静音钢琴 #北京买钢琴 #钢琴选购 #立式钢琴 #钢琴推荐",
-        "content": "住楼房想买真钢琴，最怕晚上弹琴被邻居敲门。 今天送到客户家的是一台雅马哈 YZ1SC3，立式真钢琴，带静音系统：平时就是正常真钢琴；想晚上练琴，切到静音模式、戴上耳机，声音走耳机，不打扰家人和邻居，键盘的机械手感还是真钢琴那套。 它不是电钢琴——不戴耳机时，它就是一架原声立式钢琴。 视频是送货实拍。北京海淀西三环店里有样琴，想听可以来店里弹。 #雅马哈钢琴 #YZ1SC3 #静音钢琴 #北京买钢琴 #钢琴选购 #立式钢琴 #钢琴推荐",
-        "bvid": "BV19BUVzeEHi",
-        "author": "北京雅马哈钢琴总部",
-        "duration": "0:32",
-        "cover": "//i0.hdslb.com/bfs/archive/bf9775bcd200b4044116897451b5ab1bedf7eb7a.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV19BUVzeEHi&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "",
+        "content": "",
+        "bvid": "BV171UYzhEvC",
+        "author": "一条闲木鱼",
+        "duration": "38:48",
+        "cover": "//i1.hdslb.com/bfs/archive/329881594d9218ba7a99bee046843b2f280fbd52.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV171UYzhEvC&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "一条闲木鱼弹钢琴感谢年度挚爱"
       },
       {
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797688568612,
+    "thepaper": 1797689469684,
     "bilibili": 1797687903618,
-    "qbitai": 1797659819109,
-    "36kr": 1797659819438
+    "qbitai": 1797660724327,
+    "36kr": 1797660724647
   },
   "failures": {}
 }
