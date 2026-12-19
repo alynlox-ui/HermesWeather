@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:56:40Z",
+  "updatedAt": "2026-12-18T21:11:37Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -423,7 +423,7 @@
         "description": "一键三连推荐给更多朋友！",
         "content": "一键三连推荐给更多朋友！",
         "bvid": "BV1X6UizhE2r",
-        "author": "",
+        "author": "小王Albert",
         "duration": "31:27",
         "cover": "//i1.hdslb.com/bfs/archive/b73b7db10084229e71d63de14db2cb7914982c48.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1X6UizhE2r&p=1&high_quality=1&danmaku=0&autoplay=0",
@@ -574,19 +574,19 @@
         "hotTitle": "BLG庆功宴上有哪些趣事"
       },
       {
-        "title": "【独家】《良药》定档：一个动画从pv到上线需要多久？",
-        "url": "https://www.bilibili.com/video/BV1jJU8zQExt",
+        "title": "《良药》定档：一个动画从pv到上线需要多久？",
+        "url": "https://www.bilibili.com/video/BV1dBUBz6Ebd",
         "desc": "",
         "rank": 29,
         "kind": "video",
         "platform": "bilibili",
         "description": "原创动画《良药》定档PV正式发布。1月14日，诚邀各位一同开启这段旅程。",
         "content": "原创动画《良药》定档PV正式发布。1月14日，诚邀各位一同开启这段旅程。",
-        "bvid": "BV1jJU8zQExt",
-        "author": "哔哩哔哩国创",
+        "bvid": "BV1dBUBz6Ebd",
+        "author": "良药_official",
         "duration": "2:14",
-        "cover": "//i0.hdslb.com/bfs/archive/ac4e69d01b9bbabbcc7099d2f93f4b59655fd746.png",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1jJU8zQExt&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "cover": "//i0.hdslb.com/bfs/archive/ca3f3b3341c3ca393431ec8201bd97d67c24c46f.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1dBUBz6Ebd&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "原创动画良药定档"
       },
       {
@@ -950,6 +950,16 @@
         "rank": 4
       },
       {
+        "title": "中核三门核电3号机组开始首次装料",
+        "url": "https://m.36kr.com/newsflashes/4118667659333634",
+        "desc": "记者从中核集团了解到，12月18日15时10分，中核集团旗下中国核电投资控股的三门核电3号机组首次核燃料装载工作正式开始，三门核电二期工程向建成投产发电的目标迈出关键一步。（央视新闻）",
+        "cover": "",
+        "date": 1797657019000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
         "title": "韩国将把AI补贴与用户数量挂钩，三家企业角逐市场份额",
         "url": "https://m.36kr.com/newsflashes/4118562511704065",
         "desc": "由韩国政府与SK电讯、KT和Kakao牵头的三大财团共同打造的公共人工智能服务“AI for All”，在上线三天内录得累计应用下载量120万次，平均日活跃用户203万。政府计划根据各服务的使用数据和表现，对明年用于“AI for All”图形处理器（GPU）租赁成本的1700亿韩元预算在企业间进行差异化分配。（新浪财经）",
@@ -957,7 +967,7 @@
         "date": 1797656117000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "2条上证REITs指数将于12月21日发布",
@@ -967,7 +977,7 @@
         "date": 1797654852000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "首批主动ETF上市近一月，部分基金持仓结构变动快",
@@ -977,7 +987,7 @@
         "date": 1797653662000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "iPhone 6s Plus、XS Max列入停产名单，苹果不再提供维修服务",
@@ -987,7 +997,7 @@
         "date": 1797652712000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "消费电子板块16只超跌股业绩有望持续高增长",
@@ -997,7 +1007,7 @@
         "date": 1797651680000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "美官员私下推动AI接管部分空中交通管制工作",
@@ -1007,7 +1017,7 @@
         "date": 1797651428932,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "巴西计划在2027年发行新的人民币债券并回购外债",
@@ -1017,7 +1027,7 @@
         "date": 1797650800000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "江淮汽车：经初步评估，召回车辆对公司当期经营业绩不产生重大影响",
@@ -1027,7 +1037,7 @@
         "date": 1797649653729,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "微软将后量子加密防御目标提前至2027年底",
@@ -1037,7 +1047,7 @@
         "date": 1797649556000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "11月份国家铁路日均装车数突破20万，创历史新高",
@@ -1047,7 +1057,7 @@
         "date": 1797649142674,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "台积电：将持续为中国车企以及地平线等芯片设计伙伴提供车规级先进工艺和产能支持",
@@ -1057,7 +1067,7 @@
         "date": 1797648595977,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "多因素驱动电网设备板块景气度提升",
@@ -1067,7 +1077,7 @@
         "date": 1797648486010,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "OpenAI推出面向营销领域的ChatGPT",
@@ -1077,7 +1087,7 @@
         "date": 1797647848000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "Anthropic扩大Claude AI研究安全防护，将限制下一代Opus模型参与大模型预训练研究",
@@ -1087,7 +1097,7 @@
         "date": 1797647202707,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "本周具身智能概念股接待调研机构数量较为集中",
@@ -1097,7 +1107,7 @@
         "date": 1797646654248,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "融资新规落地后房企发债再提速",
@@ -1107,7 +1117,7 @@
         "date": 1797646548330,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "据悉Waymo游说纽约重启自动驾驶出租车落地计划",
@@ -1117,7 +1127,7 @@
         "date": 1797646267000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "TCL：已上线超1万个AI Agent，2026年Token消耗量超过14万亿",
@@ -1127,7 +1137,7 @@
         "date": 1797646021000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "Stellantis计划明年上调其美国全系车型售价",
@@ -1137,25 +1147,15 @@
         "date": 1797645245000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "谷歌正式推出Gemini Helium",
-        "url": "https://m.36kr.com/newsflashes/4118488433496071",
-        "desc": "当地时间12月18日，谷歌正式推出Gemini Helium。据介绍，Helium擅长端到端处理定点代码修改、Bug修复、后端Pull Request、UI迭代以及代码库排查。Helium的定价为每百万输入token 1.50美元，每百万输出token 7.50美元，支持100万token的上下文窗口。即日起，它将在Gemini API、Google AI Studio、Google Antigravity、Gemini企业版、Gemini应用中全面上线，并面向Google AI Pro和Ultra订阅用户在Google搜索的AI Mode中推出。（界面）",
-        "cover": "",
-        "date": 1797644585052,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 24
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797656169629,
-    "bilibili": 1797656178757,
-    "qbitai": 1797627399837,
-    "36kr": 1797627400154
+    "thepaper": 1797657068747,
+    "bilibili": 1797655798831,
+    "qbitai": 1797628296839,
+    "36kr": 1797628297199
   },
   "failures": {}
 }
