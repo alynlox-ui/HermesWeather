@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:41:36Z",
+  "updatedAt": "2026-12-20T01:56:35Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -88,7 +88,7 @@
         "rank": 14
       },
       {
-        "title": "国家文物局原党组成员、副局长胡冰被查",
+        "title": "卸任国家文物局副局长4年后，胡冰通报被查",
         "url": "https://www.thepaper.cn/newsDetail_forward_34748002",
         "desc": "",
         "rank": 15
@@ -142,19 +142,19 @@
         "hotTitle": "今年你在B站全勤了吗"
       },
       {
-        "title": "2026.12.18单依纯北京演唱会150分钟完整版",
-        "url": "https://www.bilibili.com/video/BV1APUzz9Ehi",
+        "title": "12月20日欢迎登陆蛋岛，我们直播见！",
+        "url": "https://www.bilibili.com/video/BV1WGmUzLEza",
         "desc": "",
         "rank": 2,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
         "content": "-",
-        "bvid": "BV1APUzz9Ehi",
-        "author": "90岁还爱听摇滚",
-        "duration": "148:49",
-        "cover": "//i0.hdslb.com/bfs/archive/ccb5433c6877320e02ab372e55ede60e1f5c7b41.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1APUzz9Ehi&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "bvid": "BV1WGmUzLEza",
+        "author": "单依纯工作室",
+        "duration": "1:10",
+        "cover": "//i2.hdslb.com/bfs/archive/e0e76e80af3fe9c89a3d2fc63946fa86c001bd73.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1WGmUzLEza&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "单依纯演唱会蛋岛幕后超前直播"
       },
       {
@@ -910,20 +910,20 @@
     ],
     "36kr": [
       {
-        "title": "尊界“刹车门”水落石出，懂车帝：“唉”",
-        "url": "https://m.36kr.com/p/4119155897716740",
+        "title": "为什么说2030年前通用人工智能（AGI）就将实现？",
+        "url": "https://m.36kr.com/p/4081970420847753",
         "desc": "",
-        "cover": "https://img.36krcdn.com/hsossms/20261219/v2_84d2a65635d14da2bc275000a1c221e9@000000@ai_oswg209764oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
-        "date": 1797725671208,
+        "cover": "https://img.36krcdn.com/hsossms/20261123/v2_87428c6e0f424cfe81ebbf85d01f87c2@1694@ai_oswg746795oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
+        "date": 1797760292610,
         "platform": "36kr",
         "kind": "article",
         "rank": 1
       },
       {
-        "title": "Seedance 2.6更强了，但HappyWan更香？",
-        "url": "https://m.36kr.com/p/4119515991971713",
+        "title": "尊界“刹车门”水落石出，懂车帝：“唉”",
+        "url": "https://m.36kr.com/p/4119155897716740",
         "desc": "",
-        "cover": "https://img.36krcdn.com/hsossms/20261220/v2_3fdd9241ae9a4d4d9fa0a0441dbabca4@000000_oswg63928oswg1280oswg545_img_000?x-oss-process=image/resize,m_mfit,w_960,h_400,limit_0/crop,w_960,h_400,g_center",
+        "cover": "https://img.36krcdn.com/hsossms/20261219/v2_84d2a65635d14da2bc275000a1c221e9@000000@ai_oswg209764oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
         "date": 1797725671208,
         "platform": "36kr",
         "kind": "article",
@@ -940,11 +940,11 @@
         "rank": 3
       },
       {
-        "title": "AI短剧，吃不了IP这碗“饭”",
-        "url": "https://m.36kr.com/p/4118658869563401",
+        "title": "Seedance 2.6更强了，但HappyWan更香？",
+        "url": "https://m.36kr.com/p/4119515991971713",
         "desc": "",
-        "cover": "https://img.36krcdn.com/hsossms/20261219/v2_08cd3f84aeb0448cbab8a0b157366478@000000@ai_oswg22769oswg1080oswg460_img_000~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
-        "date": 1797670853800,
+        "cover": "https://img.36krcdn.com/hsossms/20261220/v2_3fdd9241ae9a4d4d9fa0a0441dbabca4@000000_oswg63928oswg1280oswg545_img_000?x-oss-process=image/resize,m_mfit,w_960,h_400,limit_0/crop,w_960,h_400,g_center",
+        "date": 1797725671208,
         "platform": "36kr",
         "kind": "article",
         "rank": 4
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797759671383,
-    "bilibili": 1797759679870,
-    "qbitai": 1797730895757,
-    "36kr": 1797730896109
+    "thepaper": 1797760571518,
+    "bilibili": 1797759250436,
+    "qbitai": 1797731795316,
+    "36kr": 1797731795709
   },
   "failures": {}
 }
