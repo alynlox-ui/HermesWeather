@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:41:39Z",
+  "updatedAt": "2026-12-19T20:56:34Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -142,19 +142,19 @@
         "hotTitle": "今年你在B站全勤了吗"
       },
       {
-        "title": "秦牧与秦汉珍父子相认",
-        "url": "https://www.bilibili.com/video/BV1pjUpz6EQH",
+        "title": "秦牧父子相认了",
+        "url": "https://www.bilibili.com/video/BV1CjUpz6Epz",
         "desc": "",
         "rank": 2,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
         "content": "-",
-        "bvid": "BV1pjUpz6EQH",
-        "author": "BE动漫",
-        "duration": "2:17",
-        "cover": "//i0.hdslb.com/bfs/archive/9a9bb011e4e9e3484fa126ed6a50c226d426d515.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1pjUpz6EQH&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "bvid": "BV1CjUpz6Epz",
+        "author": "大橘漫剪",
+        "duration": "1:19",
+        "cover": "//i0.hdslb.com/bfs/archive/35fb8129fa7ccf9dae46245eb477c64e974f0e0a.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1CjUpz6Epz&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "秦牧父子相认"
       },
       {
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797741671523,
-    "bilibili": 1797741679755,
-    "qbitai": 1797712899416,
-    "36kr": 1797712899785
+    "thepaper": 1797742572045,
+    "bilibili": 1797741224041,
+    "qbitai": 1797713793791,
+    "36kr": 1797713794161
   },
   "failures": {}
 }
