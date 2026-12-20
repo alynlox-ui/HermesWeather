@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:26:40Z",
+  "updatedAt": "2026-12-19T19:41:40Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -142,19 +142,19 @@
         "hotTitle": "再看亿遍你的B站年度报告"
       },
       {
-        "title": "秦牧和父亲相认太感人了",
-        "url": "https://www.bilibili.com/video/BV1iyUJz9Eso",
+        "title": "秦牧父子相认了",
+        "url": "https://www.bilibili.com/video/BV1CjUpz6Epz",
         "desc": "",
         "rank": 2,
         "kind": "video",
         "platform": "bilibili",
-        "description": "秦牧和父亲相认太感人了",
-        "content": "秦牧和父亲相认太感人了",
-        "bvid": "BV1iyUJz9Eso",
-        "author": "范范漫馆",
-        "duration": "1:48",
-        "cover": "//i2.hdslb.com/bfs/archive/0a94178614fb7cc81c64496cb477177fa0741125.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1iyUJz9Eso&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1CjUpz6Epz",
+        "author": "大橘漫剪",
+        "duration": "1:19",
+        "cover": "//i0.hdslb.com/bfs/archive/35fb8129fa7ccf9dae46245eb477c64e974f0e0a.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1CjUpz6Epz&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "秦牧父子相认"
       },
       {
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797737171998,
+    "thepaper": 1797738071740,
     "bilibili": 1797736509315,
-    "qbitai": 1797708400386,
-    "36kr": 1797708400806
+    "qbitai": 1797709300443,
+    "36kr": 1797709300724
   },
   "failures": {}
 }
