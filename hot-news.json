@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:11:41Z",
+  "updatedAt": "2026-12-19T21:26:41Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -190,19 +190,19 @@
         "hotTitle": "如何辨别真海外直邮"
       },
       {
-        "title": "老板的声音太甜了，勇哥都怕她被骚扰！出餐太慢，学生排队等到哭！",
-        "url": "https://www.bilibili.com/video/BV1qCUJzsEwE",
+        "title": "SCP049 vsSCP343 基金会",
+        "url": "https://www.bilibili.com/video/BV1RXuM63Ekn",
         "desc": "",
         "rank": 5,
         "kind": "video",
         "platform": "bilibili",
-        "description": "时间：未开播，库存补档 地点：老板保密",
-        "content": "时间：未开播，库存补档 地点：老板保密",
-        "bvid": "BV1qCUJzsEwE",
-        "author": "爱炸毛的小煤球",
-        "duration": "23:4",
-        "cover": "//i1.hdslb.com/bfs/archive/a05f837fd1f5712d419e5cdff5e6d73f4a515128.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1qCUJzsEwE&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "来自油管",
+        "content": "来自油管",
+        "bvid": "BV1RXuM63Ekn",
+        "author": "19860426",
+        "duration": "4:8",
+        "cover": "//i1.hdslb.com/bfs/archive/88a437cdaab8741a2dd66b9013e8483a7a7dcc22.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1RXuM63Ekn&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "秃秃看了勇哥8452分钟"
       },
       {
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797743471553,
-    "bilibili": 1797743480059,
-    "qbitai": 1797714700759,
-    "36kr": 1797714701089
+    "thepaper": 1797744371824,
+    "bilibili": 1797743025920,
+    "qbitai": 1797715600849,
+    "36kr": 1797715601208
   },
   "failures": {}
 }
