@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:42:21Z",
+  "updatedAt": "2026-12-20T03:56:36Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -158,10 +158,20 @@
         "hotTitle": "单依纯演唱会收官场"
       },
       {
-        "title": "终末地狂肘之渊火热进行中",
-        "url": "https://search.bilibili.com/all?keyword=%E7%BB%88%E6%9C%AB%E5%9C%B0%E7%8B%82%E8%82%98%E4%B9%8B%E6%B8%8A%E7%81%AB%E7%83%AD%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+        "title": "【终末地一条龙全收集】旧水坝/宝箱/醚质/调查点/机器人/采录桩/工业点数/旧水坝/塔晶/武陵/明日方舟终末地1.7",
+        "url": "https://www.bilibili.com/video/BV1VXy6zNEyJ",
         "desc": "",
-        "rank": 3
+        "rank": 3,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "有帮助的话还请三连支持一下！ 明日方舟：终末地的攻略导航：https://www.bilibili.com/read/cv45034194",
+        "content": "有帮助的话还请三连支持一下！ 明日方舟：终末地的攻略导航：https://www.bilibili.com/read/cv45034194",
+        "bvid": "BV1VXy6zNEyJ",
+        "author": "你的影月月",
+        "duration": "87:4",
+        "cover": "//i0.hdslb.com/bfs/archive/c2090041255c9ea285c6f11b8d9a550e681e228e.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1VXy6zNEyJ&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "终末地狂肘之渊火热进行中"
       },
       {
         "title": "“三、二、一——”再次珍藏独属于我们的时光碎片",
@@ -276,19 +286,19 @@
         "hotTitle": "UP主自制复联5前传"
       },
       {
-        "title": "【WBG英雄联盟分部】欢迎Ming!",
-        "url": "https://www.bilibili.com/video/BV1SFUpzHEZx",
+        "title": "WBG官宣Hang加入！Hang回归WBG！WBG官方：辅助选手付明航（ID：Hang）即日起正式回归WBG",
+        "url": "https://www.bilibili.com/video/BV1cgXpB8EPE",
         "desc": "",
         "rank": 11,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1SFUpzHEZx",
-        "author": "WBG英雄联盟分部",
-        "duration": "2:48",
-        "cover": "//i0.hdslb.com/bfs/archive/5c4af33dc0ae349897c88911aafc0b723a8ad7cd.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1SFUpzHEZx&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "",
+        "content": "",
+        "bvid": "BV1cgXpB8EPE",
+        "author": "灯火电竞Pro",
+        "duration": "1:2",
+        "cover": "//i2.hdslb.com/bfs/archive/8a43dcbda9dd92b56af7d2b2465e1b39056f86cc.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1cgXpB8EPE&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "WBG官宣Ming加盟"
       },
       {
@@ -1142,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797766871309,
-    "bilibili": 1797766880109,
-    "qbitai": 1797738139515,
-    "36kr": 1797738141642
+    "thepaper": 1797767771736,
+    "bilibili": 1797766456685,
+    "qbitai": 1797738995760,
+    "36kr": 1797738996183
   },
   "failures": {}
 }
