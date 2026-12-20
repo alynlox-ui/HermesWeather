@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:11:36Z",
+  "updatedAt": "2026-12-20T01:26:36Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -46,80 +46,80 @@
         "rank": 7
       },
       {
+        "title": "上澎湃新闻@国务院，为政府工作报告提建议",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34743028",
+        "desc": "",
+        "rank": 8
+      },
+      {
         "title": "内塔尼亚胡呼吁推翻以色列新政府，特拉维夫再爆反政府示威活动",
         "url": "https://www.thepaper.cn/newsDetail_forward_34746640",
         "desc": "",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "三年亏超1300亿，光伏还要熬多久？",
         "url": "https://www.thepaper.cn/newsDetail_forward_34743134",
         "desc": "",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "撕下“专守防卫”伪装，加快“再军事化”进程，日本再开历史倒车",
         "url": "https://www.thepaper.cn/newsDetail_forward_34745794",
         "desc": "",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "白岩松：查清疑似病猪肉去向，尽最大努力封存扣留，提升大家的安全感",
         "url": "https://www.thepaper.cn/newsDetail_forward_34746308",
         "desc": "",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "朋友圈只敢晒“二级快乐”？央媒：幸福何须退让，攀比心才该退场",
         "url": "https://www.thepaper.cn/newsDetail_forward_34745624",
         "desc": "",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "专访｜被喊“大喜”的金晨：内心向往安静，这点跟杨昭很像",
         "url": "https://www.thepaper.cn/newsDetail_forward_34730538",
         "desc": "",
-        "rank": 13
+        "rank": 14
+      },
+      {
+        "title": "国家文物局原党组成员、副局长胡冰被查",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34748002",
+        "desc": "",
+        "rank": 15
+      },
+      {
+        "title": "黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34748120",
+        "desc": "",
+        "rank": 16
       },
       {
         "title": "异域采风录｜20多年前韩国人觉得一个人吃饭很尴尬，为什么现在不“尬”了？",
         "url": "https://www.thepaper.cn/newsDetail_forward_34740995",
         "desc": "",
-        "rank": 14
+        "rank": 17
       },
       {
         "title": "图世绘｜无端之恶 —— 梁杰财遇害事件回顾",
         "url": "https://www.thepaper.cn/newsDetail_forward_34727482",
         "desc": "",
-        "rank": 15
+        "rank": 18
       },
       {
         "title": "最前“研”｜二手存储产品价格普遍回落，服务器内存最高跌五成",
         "url": "https://www.thepaper.cn/newsDetail_forward_34646676",
         "desc": "",
-        "rank": 16
+        "rank": 19
       },
       {
         "title": "日本各界持续发声批评新“安保三文件”",
         "url": "https://www.thepaper.cn/newsDetail_forward_34742699",
-        "desc": "",
-        "rank": 17
-      },
-      {
-        "title": "上澎湃新闻@国务院，为政府工作报告提建议",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34743028",
-        "desc": "",
-        "rank": 18
-      },
-      {
-        "title": "言短意长｜相机手机“变”电源线，顺丰一句“误取”难服众",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34746224",
-        "desc": "",
-        "rank": 19
-      },
-      {
-        "title": "新华社评论员：把准经济工作正确政治方向——论学习贯彻中央经济工作会议精神",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34744419",
         "desc": "",
         "rank": 20
       }
@@ -608,6 +608,26 @@
     ],
     "qbitai": [
       {
+        "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+        "url": "https://www.qbitai.com/2026/12/518027.html",
+        "desc": "",
+        "cover": "",
+        "date": "2026-12-20T17:23:58",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
+        "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+        "url": "https://www.qbitai.com/2026/12/518025.html",
+        "desc": "",
+        "cover": "",
+        "date": "2026-12-20T17:19:59",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 2
+      },
+      {
         "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
         "url": "https://www.qbitai.com/2026/12/518022.html",
         "desc": "",
@@ -615,7 +635,7 @@
         "date": "2026-12-20T15:11:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 3
       },
       {
         "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
@@ -625,7 +645,7 @@
         "date": "2026-12-20T15:04:25",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 4
       },
       {
         "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
@@ -635,7 +655,7 @@
         "date": "2026-12-20T15:02:36",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 5
       },
       {
         "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
@@ -645,7 +665,7 @@
         "date": "2026-12-19T23:59:08",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 6
       },
       {
         "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
@@ -655,7 +675,7 @@
         "date": "2026-12-19T23:56:44",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 7
       },
       {
         "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
@@ -665,7 +685,7 @@
         "date": "2026-12-19T15:39:59",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 8
       },
       {
         "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
@@ -675,7 +695,7 @@
         "date": "2026-12-19T08:48:24",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 9
       },
       {
         "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
@@ -685,7 +705,7 @@
         "date": "2026-12-19T08:44:48",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 10
       },
       {
         "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
@@ -695,7 +715,7 @@
         "date": "2026-12-19T08:38:55",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 11
       },
       {
         "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
@@ -705,7 +725,7 @@
         "date": "2026-12-18T22:40:25",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 12
       },
       {
         "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
@@ -715,7 +735,7 @@
         "date": "2026-12-18T21:33:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 13
       },
       {
         "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
@@ -725,7 +745,7 @@
         "date": "2026-12-18T17:38:37",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 14
       },
       {
         "title": "对话陈安妮：搞破产了都要做仿生Agent",
@@ -735,7 +755,7 @@
         "date": "2026-12-18T17:38:27",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
@@ -745,7 +765,7 @@
         "date": "2026-12-18T17:32:41",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
@@ -755,7 +775,7 @@
         "date": "2026-12-18T08:55:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
@@ -765,7 +785,7 @@
         "date": "2026-12-17T19:50:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
@@ -775,7 +795,7 @@
         "date": "2026-12-17T19:48:44",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 19
       },
       {
         "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
@@ -785,7 +805,7 @@
         "date": "2026-12-17T18:54:26",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 20
       },
       {
         "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
@@ -795,7 +815,7 @@
         "date": "2026-12-17T18:00:11",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 21
       },
       {
         "title": "AIROB消费级四足机器人Brio首次公开亮相",
@@ -805,7 +825,7 @@
         "date": "2026-12-17T17:49:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 22
       },
       {
         "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
@@ -815,7 +835,7 @@
         "date": "2026-12-17T17:34:39",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 23
       },
       {
         "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
@@ -825,7 +845,7 @@
         "date": "2026-12-17T15:50:00",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 24
       },
       {
         "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
@@ -835,7 +855,7 @@
         "date": "2026-12-17T14:04:03",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 25
       },
       {
         "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
@@ -845,7 +865,7 @@
         "date": "2026-12-17T13:39:59",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 26
       },
       {
         "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
@@ -855,7 +875,7 @@
         "date": "2026-12-17T11:24:00",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 27
       },
       {
         "title": "浙大博士的JEPA还没发，开源复现版本都有2个了",
@@ -865,7 +885,7 @@
         "date": "2026-12-17T09:59:08",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 28
       },
       {
         "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
@@ -875,7 +895,7 @@
         "date": "2026-12-17T07:59:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 29
       },
       {
         "title": "李连杰，已经在用Seedance 2.6了！",
@@ -883,26 +903,6 @@
         "desc": "用上了5年前的芯片",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/封面图-scaled.png",
         "date": "2026-12-16T18:43:47",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 28
-      },
-      {
-        "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
-        "url": "https://www.qbitai.com/2026/12/517585.html",
-        "desc": "早4个月的RabbitVis：能拆122层，还省一半钱",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/86bc55bc69d8b7a73663a5fa074a2837.webp",
-        "date": "2026-12-16T18:42:32",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-        "url": "https://www.qbitai.com/2026/12/517538.html",
-        "desc": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/48c701819d4353a77e7677f49055d43e.webp",
-        "date": "2026-12-16T17:43:28",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797757870930,
-    "bilibili": 1797757879731,
-    "qbitai": 1797729095984,
-    "36kr": 1797729096336
+    "thepaper": 1797758771405,
+    "bilibili": 1797757444651,
+    "qbitai": 1797729995649,
+    "36kr": 1797729996054
   },
   "failures": {}
 }
