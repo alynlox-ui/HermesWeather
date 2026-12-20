@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:42:26Z",
+  "updatedAt": "2026-12-19T21:56:43Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -126,19 +126,19 @@
     ],
     "bilibili": [
       {
-        "title": "来看看我的2026 bilibili年度报告吧，五年全勤哦",
-        "url": "https://www.bilibili.com/video/BV12ZUBzoEdZ",
+        "title": "你在b站全勤了吗？",
+        "url": "https://www.bilibili.com/video/BV1UAUpzJEqc",
         "desc": "",
         "rank": 1,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
         "content": "-",
-        "bvid": "BV12ZUBzoEdZ",
-        "author": "天之崇",
-        "duration": "4:9",
-        "cover": "//i1.hdslb.com/bfs/archive/2e7e03acfecd2ad9384e9daf95beeb8a1e6518a7.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV12ZUBzoEdZ&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "bvid": "BV1UAUpzJEqc",
+        "author": "江江半个",
+        "duration": "0:12",
+        "cover": "//i1.hdslb.com/bfs/archive/ce028c076045e589f8103e6e69a0e6eb42f94bd6.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1UAUpzJEqc&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "今年你在B站全勤了吗"
       },
       {
@@ -478,19 +478,19 @@
         "hotTitle": "电诈团伙为何向马达加斯加转移"
       },
       {
-        "title": "【凡人修仙传206集】韩立被困血罗罩不慌不忙，反复测试破罩之法，雷珠一出成功脱困，转头对上元婴后期田锺",
-        "url": "https://www.bilibili.com/video/BV1STULzYEL1",
+        "title": "凡人修仙传 206 集：被困血罗罩危局压顶！破禁珠无效，韩立另藏辟邪神雷底牌",
+        "url": "https://www.bilibili.com/video/BV1CZUVzDE2T",
         "desc": "",
         "rank": 23,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1STULzYEL1",
-        "author": "时雨漫馆",
-        "duration": "20:56",
-        "cover": "//i0.hdslb.com/bfs/archive/9098e6ba150996001631fdcacfccf29389126008.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1STULzYEL1&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "预告解析，希望大家喜欢！",
+        "content": "预告解析，希望大家喜欢！",
+        "bvid": "BV1CZUVzDE2T",
+        "author": "山河动漫社",
+        "duration": "36:26",
+        "cover": "//i2.hdslb.com/bfs/archive/4890f531a45b75b490cf54673dae82dd3819591d.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1CZUVzDE2T&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "韩立被困血罗罩"
       },
       {
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797745279162,
-    "bilibili": 1797745294103,
-    "qbitai": 1797716545885,
-    "36kr": 1797716546230
+    "thepaper": 1797746172362,
+    "bilibili": 1797744827019,
+    "qbitai": 1797717403313,
+    "36kr": 1797717403659
   },
   "failures": {}
 }
