@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:26:40Z",
+  "updatedAt": "2026-12-21T02:41:41Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+        "url": "https://www.qbitai.com/2026/12/518337.html",
+        "desc": "一场实操、六场分享，全景透视大模型高性能推理",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/f9fc38cfd0637d71c88c9584e7c5c02f.webp",
+        "date": "2026-12-21T18:35:36",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
         "url": "https://www.qbitai.com/2026/12/518311.html",
         "desc": "行业首个RUA实时动态操作评测基准",
@@ -615,7 +625,7 @@
         "date": "2026-12-21T16:34:59",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
@@ -625,7 +635,7 @@
         "date": "2026-12-21T16:12:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
@@ -635,7 +645,7 @@
         "date": "2026-12-21T14:39:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
@@ -645,7 +655,7 @@
         "date": "2026-12-21T12:16:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "李斌回应单电机「违背祖训」：打脸就打吧！",
@@ -655,7 +665,7 @@
         "date": "2026-12-21T09:00:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
@@ -665,7 +675,7 @@
         "date": "2026-12-20T21:21:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
@@ -675,7 +685,7 @@
         "date": "2026-12-20T21:10:09",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
@@ -685,7 +695,7 @@
         "date": "2026-12-20T20:53:41",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
@@ -695,7 +705,7 @@
         "date": "2026-12-20T20:47:42",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
@@ -705,7 +715,7 @@
         "date": "2026-12-20T17:23:58",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
@@ -715,7 +725,7 @@
         "date": "2026-12-20T17:19:59",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
@@ -725,7 +735,7 @@
         "date": "2026-12-20T15:11:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
@@ -735,7 +745,7 @@
         "date": "2026-12-20T15:04:25",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
@@ -745,7 +755,7 @@
         "date": "2026-12-20T15:02:36",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
@@ -755,7 +765,7 @@
         "date": "2026-12-19T23:59:08",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
@@ -765,7 +775,7 @@
         "date": "2026-12-19T23:56:44",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "王云鹤首次系统拆解基元律动：Token商品化后，Agent Infra要做什么？丨@MEET2027",
@@ -775,7 +785,7 @@
         "date": "2026-12-19T21:24:14",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
@@ -785,7 +795,7 @@
         "date": "2026-12-19T15:39:59",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
@@ -795,7 +805,7 @@
         "date": "2026-12-19T08:48:24",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
@@ -805,7 +815,7 @@
         "date": "2026-12-19T08:44:48",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
@@ -815,7 +825,7 @@
         "date": "2026-12-19T08:38:55",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
@@ -825,7 +835,7 @@
         "date": "2026-12-18T22:40:25",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
@@ -835,7 +845,7 @@
         "date": "2026-12-18T21:33:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
@@ -845,7 +855,7 @@
         "date": "2026-12-18T17:38:37",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "对话陈安妮：搞破产了都要做仿生Agent",
@@ -855,7 +865,7 @@
         "date": "2026-12-18T17:38:27",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
@@ -865,7 +875,7 @@
         "date": "2026-12-18T17:32:41",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
@@ -875,7 +885,7 @@
         "date": "2026-12-18T08:55:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
@@ -885,7 +895,7 @@
         "date": "2026-12-17T19:50:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
@@ -895,35 +905,25 @@
         "date": "2026-12-17T19:48:44",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-        "url": "https://www.qbitai.com/2026/12/517805.html",
-        "desc": "国产算力生态迎来新变量",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/c428f981d1a24d1046158148f0c7ac9c.png",
-        "date": "2026-12-17T18:54:26",
-        "platform": "qbitai",
-        "kind": "article",
         "rank": 30
       }
     ],
     "36kr": [
       {
-        "title": "OpenAI智能体大失控，让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
-        "url": "https://m.36kr.com/p/4121456704475144",
+        "title": "AI 硬件「Echo知音豆」：形态是媒介，记忆与上下文才是价值 | 早期项目",
+        "url": "https://m.36kr.com/p/4094800338911751",
         "desc": "",
-        "cover": "https://img.36krcdn.com/hsossms/20261221/v2_3b23f8d957da409c9b3ac00716db244e@000000@ai_oswg400431oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
-        "date": 1797846380451,
+        "cover": "https://img.36krcdn.com/hsossms/20261202/v2_1754e523f0f4496fa4217a2d5c30d3b6@242988687_oswg515576oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_960,h_400,limit_0/crop,w_960,h_400,g_center",
+        "date": 1797849442837,
         "platform": "36kr",
         "kind": "article",
         "rank": 1
       },
       {
-        "title": "5000 万新手机将装上「二手内存」， 但你先别慌",
-        "url": "https://m.36kr.com/p/4121461470171401",
+        "title": "OpenAI智能体大失控，让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+        "url": "https://m.36kr.com/p/4121456704475144",
         "desc": "",
-        "cover": "https://img.36krcdn.com/hsossms/20261221/v2_5550098735134b499a267830d79573bf@000000@ai_oswg371838oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
+        "cover": "https://img.36krcdn.com/hsossms/20261221/v2_3b23f8d957da409c9b3ac00716db244e@000000@ai_oswg400431oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
         "date": 1797846380451,
         "platform": "36kr",
         "kind": "article",
@@ -940,6 +940,26 @@
         "rank": 3
       },
       {
+        "title": "通化金马：拟1亿元-2亿元回购公司股份，回购价不超18.73元/股",
+        "url": "https://m.36kr.com/newsflashes/4121837695340545",
+        "desc": "36氪获悉，通化金马公告，拟以集中竞价交易方式回购公司股份，回购总金额不低于1亿元且不超过2亿元。回购价格不超过18.73元/股。回购股份将用于股权激励或员工持股计划。回购期限为自董事会审议通过回购股份方案之日起12个月内。",
+        "cover": "",
+        "date": 1797849593000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 4
+      },
+      {
+        "title": "东阳光：控股股东一致行动人增持股份 权益变动触及1%",
+        "url": "https://m.36kr.com/newsflashes/4121833974599939",
+        "desc": "36氪获悉，东阳光公告，公司控股股东之一致行动人宜昌东阳光药业股份有限公司于2026年12月16日至12月21日通过集中竞价方式累计增持公司股份1579.70万股，占总股本0.52%，累计增持金额3.42亿元。本次权益变动后，深圳东阳光实业及其一致行动人合计持股比例由55.59%增至56.11%，触及1%刻度。本次增持为履行此前披露的增持计划，该计划拟自2026年12月2日起6个月内增持5亿元-10亿元，目前尚未实施完毕，不会导致公司控股股东及实控人发生变化。",
+        "cover": "",
+        "date": 1797849255000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
         "title": "汇丰拟合并香港资产管理业务与恒生投资管理",
         "url": "https://m.36kr.com/newsflashes/4121821736620038",
         "desc": "据报道，汇丰控股12月21日表示，拟合并旗下两项香港资产管理业务，包括汇丰环球投资管理（香港）及恒生投资管理，预计于2027年完成合并。合并后的业务将以汇丰环球投资管理（香港）有限公司名义运营。截至今年9月，汇丰投资管理与恒生投资在全球的管理资产规模合计9480亿美元。合并后的资产管理机构将整合恒生的被动投资及指数投资平台，以及汇丰在主动管理型固定收益、股票及另类投资领域的专长。汇丰表示，恒生银行将继续以独立牌照银行形式运营，保留独立治理架构、品牌、客户定位及分行网络。（界面）",
@@ -947,7 +967,7 @@
         "date": 1797848802000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 4
+        "rank": 6
       },
       {
         "title": "我国建立新药首发价格形成机制，新规将于明年1月1日起实施",
@@ -957,7 +977,7 @@
         "date": 1797848569402,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 7
       },
       {
         "title": "针对英国公司的大型收购要约数量已创下25年新高",
@@ -967,7 +987,7 @@
         "date": 1797848407000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 8
       },
       {
         "title": "亚信集团：不存在量子密码、量子技术等相关的在手订单",
@@ -977,7 +997,7 @@
         "date": 1797848143000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 9
       },
       {
         "title": "山鹰国际：股票收盘价连续12个交易日低于1元，第四次提示可能终止上市风险",
@@ -987,7 +1007,7 @@
         "date": 1797847910000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 10
       },
       {
         "title": "中文传媒：全资子公司蓝海国投认缴4800万元认购中文柒号基金份额",
@@ -997,7 +1017,7 @@
         "date": 1797847633000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 11
       },
       {
         "title": "汤臣倍健：已正式签署F轮《增资协议》 以7000万元认购北京月之暗面科技股份有限公司股份",
@@ -1007,7 +1027,7 @@
         "date": 1797847374000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 12
       },
       {
         "title": "传艺科技：董事会审议通过确保定增募集资金全部用于消费电子板块业务的措施",
@@ -1017,7 +1037,7 @@
         "date": 1797847022000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 13
       },
       {
         "title": "章鱼动力都大龙：押注绳驱灵巧手，正积极推进规模化量产能力",
@@ -1027,7 +1047,7 @@
         "date": 1797846789000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 14
       },
       {
         "title": "上海亚虹：飞科投资要约收购期限届满，预受要约股份占总股本24.83%",
@@ -1037,7 +1057,7 @@
         "date": 1797846547000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "挪威主权基金创始CEO吁削减美国敞口，占比已达53%",
@@ -1047,7 +1067,7 @@
         "date": 1797846338000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "腾讯控股逆势遭南向资金净卖出13.77亿港元",
@@ -1057,7 +1077,7 @@
         "date": 1797846148000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "德意志银行拟将财富管理部门部分员工转入资产管理子公司",
@@ -1067,7 +1087,7 @@
         "date": 1797845951000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "新疆火炬：股票交易异常波动，无应披露未披露重大事项",
@@ -1077,7 +1097,7 @@
         "date": 1797845651000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 19
       },
       {
         "title": "安恒信息：抗量子密码收入占公司总收入较低，短期内对公司营业收入和利润贡献有限",
@@ -1087,7 +1107,7 @@
         "date": 1797845433000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 20
       },
       {
         "title": "百傲化学：收到行政处罚事先告知书，公司股票将被实施其他风险警示",
@@ -1097,7 +1117,7 @@
         "date": 1797845339666,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 21
       },
       {
         "title": "名创优品MINISO FRIENDS新店开业，试营业两月销售额超850万元",
@@ -1107,7 +1127,7 @@
         "date": 1797845333379,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 22
       },
       {
         "title": "国家能源局：11月全国新增建档立卡新能源发电项目2125个",
@@ -1117,35 +1137,15 @@
         "date": 1797844752863,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "港交所：完成有关香港现货市场过渡至T+1交收的谘询，正与市场共同推进在2028年下半年实施",
-        "url": "https://m.36kr.com/newsflashes/4121750436417800",
-        "desc": "36氪获悉，港交所今日发布2026年回顾，香港交易所在推动产品创新的同时，亦推出多项市场优化措施，提升交易效率及便利市场参与。结构性产品上市制度的优化措施自5月起生效，为产品开发提供更大弹性；而首阶段的每手买卖单位优化措施及第二阶段下调最低上落价位的措施分别于7月及8月实施。与此同时，集团持续推进交易后基础设施的发展，并完成有关香港现货市场过渡至T+1交收的谘询，正与市场共同推进在2028年下半年实施的目标。为进一步协助市场参与者管理跨时区风险，香港交易所已宣布计划由2027年3月起延长衍生产品收市后交易时段，收市时间将由香港时间凌晨3时延至凌晨4时15分。香港交易所亦于年底刊发讨论文件，就现货市场交易时间征询市场意见，内容包括增设早段及晚段交易时段的可行性，以及维持现行安排的选项，同时探讨各方案的潜在裨益及对营运的影响。",
-        "cover": "",
-        "date": 1797844515000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "港交所：2026年前11个月，沪深股通北日均成交额按年增长50%至人民币3185亿元",
-        "url": "https://m.36kr.com/newsflashes/4121749539279108",
-        "desc": "36氪获悉，港交所今日发布2026年回顾，香港与中国内地市场的互联互通进一步深化。首11个月，沪深股通北日均成交额按年增长50%，至人民币3185亿元。内地保险资金亦获准透过港股通投资合资格的香港上市ETF，让更多内地投资者参与香港的交易所买卖产品市场。",
-        "cover": "",
-        "date": 1797844342000,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 23
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797848771933,
+    "thepaper": 1797849671999,
     "bilibili": 1797848102088,
-    "qbitai": 1797820000033,
-    "36kr": 1797820000384
+    "qbitai": 1797820901473,
+    "36kr": 1797820901829
   },
   "failures": {}
 }
