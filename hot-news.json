@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:56:44Z",
+  "updatedAt": "2026-12-22T06:11:44Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -238,19 +238,19 @@
         "hotTitle": "实测Kimi新Flash模型前端能力"
       },
       {
-        "title": "GPT6.3评最伟大的20项学术成果",
-        "url": "https://www.bilibili.com/video/BV19wU7zyEH3",
+        "title": "Opus5.6对比GPT-Ada、6.3实测！OpenAI推出新计划开放GPT-Ada，GPT‑Ada四小时制作超写实FPS！另附Claude会员官网订阅教程",
+        "url": "https://www.bilibili.com/video/BV1C9SKzPEmv",
         "desc": "",
         "rank": 8,
         "kind": "video",
         "platform": "bilibili",
-        "description": "应我的强烈要求，GPT终于把自己的祖师爷《Attention Is All You Need》排进了前二十。 从公元前300年左右的《几何原本》，到2017年的《Attention Is All You Need》，我让GPT跨越两千多年的历史，给人类的学术成果排了个名。 【评选范围】 数学、自然科学与社会科学领域的学术著作及论文，允许同一作者多次入选。 【评分标准】 ① 思想突破 ② 解释广度 ③ 研究启发 ④ 跨学科影响 ⑤ 文明影响 ⑥ 历史持久性 六项等权，采用入选作品之间的相对评分。 选目及排",
-        "content": "应我的强烈要求，GPT终于把自己的祖师爷《Attention Is All You Need》排进了前二十。 从公元前300年左右的《几何原本》，到2017年的《Attention Is All You Need》，我让GPT跨越两千多年的历史，给人类的学术成果排了个名。 【评选范围】 数学、自然科学与社会科学领域的学术著作及论文，允许同一作者多次入选。 【评分标准】 ① 思想突破 ② 解释广度 ③ 研究启发 ④ 跨学科影响 ⑤ 文明影响 ⑥ 历史持久性 六项等权，采用入选作品之间的相对评分。 选目及排",
-        "bvid": "BV19wU7zyEH3",
-        "author": "一般相对论-",
-        "duration": "4:0",
-        "cover": "//i2.hdslb.com/bfs/archive/c6e8cd086ddedb8b2269794e6388770ca40ca754.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV19wU7zyEH3&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1C9SKzPEmv",
+        "author": "AI塑造未来",
+        "duration": "1:32",
+        "cover": "//i2.hdslb.com/bfs/archive/a96b71f1fde7a5bdbfd81c8c77a1e19d1791f498.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1C9SKzPEmv&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "GPT6.3给学术成果排名可信吗"
       },
       {
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+        "url": "https://www.qbitai.com/2026/12/518871.html",
+        "desc": "允悲！",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/article-first-image-3.jpg",
+        "date": "2026-12-22T22:06:26",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
         "url": "https://www.qbitai.com/2026/12/518852.html",
         "desc": "",
@@ -615,7 +625,7 @@
         "date": "2026-12-22T20:54:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
@@ -625,7 +635,7 @@
         "date": "2026-12-22T19:40:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "腾势Z9S预售，迪迪虾也要上车了",
@@ -635,7 +645,7 @@
         "date": "2026-12-22T17:50:34",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
@@ -645,7 +655,7 @@
         "date": "2026-12-22T14:31:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "5系报价跌破23万？！宝马降价降出热搜了",
@@ -655,7 +665,7 @@
         "date": "2026-12-22T14:18:37",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
@@ -665,7 +675,7 @@
         "date": "2026-12-22T13:49:31",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
@@ -675,7 +685,7 @@
         "date": "2026-12-22T13:18:11",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
@@ -685,7 +695,7 @@
         "date": "2026-12-22T13:02:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
@@ -695,7 +705,7 @@
         "date": "2026-12-22T11:41:04",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
@@ -705,7 +715,7 @@
         "date": "2026-12-22T11:36:11",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
@@ -715,7 +725,7 @@
         "date": "2026-12-22T11:30:30",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
@@ -725,7 +735,7 @@
         "date": "2026-12-22T11:25:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
@@ -735,7 +745,7 @@
         "date": "2026-12-22T09:43:14",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
@@ -745,7 +755,7 @@
         "date": "2026-12-22T09:33:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
@@ -755,7 +765,7 @@
         "date": "2026-12-22T08:34:48",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
@@ -765,7 +775,7 @@
         "date": "2026-12-22T02:42:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
@@ -775,7 +785,7 @@
         "date": "2026-12-22T02:26:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
@@ -785,7 +795,7 @@
         "date": "2026-12-21T18:55:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
@@ -795,7 +805,7 @@
         "date": "2026-12-21T18:35:36",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
@@ -805,7 +815,7 @@
         "date": "2026-12-21T16:34:59",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
@@ -815,7 +825,7 @@
         "date": "2026-12-21T16:12:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
@@ -825,7 +835,7 @@
         "date": "2026-12-21T14:39:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
@@ -835,7 +845,7 @@
         "date": "2026-12-21T12:16:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "李斌回应单电机「违背祖训」：打脸就打吧！",
@@ -845,7 +855,7 @@
         "date": "2026-12-21T09:00:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
@@ -855,7 +865,7 @@
         "date": "2026-12-20T21:21:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
@@ -865,7 +875,7 @@
         "date": "2026-12-20T21:10:09",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
@@ -875,7 +885,7 @@
         "date": "2026-12-20T20:53:41",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
@@ -885,7 +895,7 @@
         "date": "2026-12-20T20:47:42",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
@@ -893,16 +903,6 @@
         "desc": "科学大模型正在突破人类感知极限",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/c9b5429e19a145b6043e9b5ffaf92bf3.webp",
         "date": "2026-12-20T17:23:58",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
-        "url": "https://www.qbitai.com/2026/12/518025.html",
-        "desc": "一方客厅养一方机器人，专治买完吃灰",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/f3ecd9a313e2f5bee473f64a60fb59ab.webp",
-        "date": "2026-12-20T17:19:59",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -1142,10 +1142,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797947773635,
-    "bilibili": 1797947782252,
-    "qbitai": 1797919004175,
-    "36kr": 1797919004527
+    "thepaper": 1797948672777,
+    "bilibili": 1797947287276,
+    "qbitai": 1797919903771,
+    "36kr": 1797919904085
   },
   "failures": {}
 }
