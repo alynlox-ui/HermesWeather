@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:26:43Z",
+  "updatedAt": "2026-12-22T05:41:42Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -270,19 +270,19 @@
         "hotTitle": "2027VCTCN启点赛抽签出炉"
       },
       {
-        "title": "BLG.Diable已提前官宣",
-        "url": "https://www.bilibili.com/video/BV1gdUkz1EVy",
+        "title": "BLG官宣李清华（ID:Keshi）正式加入，官方：上单选手即日起加入队伍",
+        "url": "https://www.bilibili.com/video/BV1tpUkzMEb9",
         "desc": "",
         "rank": 10,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1gdUkz1EVy",
-        "author": "世一联盟",
-        "duration": "1:1",
-        "cover": "//i2.hdslb.com/bfs/archive/772eea28b6870b9edf6d7db5b75286e6e1fcdc72.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1gdUkz1EVy&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "BLG上单官宣了，Keshi正式回归。BLG今晚19:58发公告，上单选手李清华（ID：Keshi）即日起加入队伍。他本来就是BLG青训出来的，这次算是回家；上赛季他在TT打了一整年LPL，不是纯新人，TT在12月17日就官宣他离队，去向一直悬着。Wenbo前脚刚走，Keshi后脚就补上上路，虎扑21分钟浏览1.1万多，评论都在说长得像Bin，还有人调侃经典腹泻式官宣、憋到最后一天。但公告没说他打首发，也没提Bin去留；据此前媒体报道，Bin第一赛段可能休整，联赛杯BLG名单上路写的就是Keshi。Dia",
+        "content": "BLG上单官宣了，Keshi正式回归。BLG今晚19:58发公告，上单选手李清华（ID：Keshi）即日起加入队伍。他本来就是BLG青训出来的，这次算是回家；上赛季他在TT打了一整年LPL，不是纯新人，TT在12月17日就官宣他离队，去向一直悬着。Wenbo前脚刚走，Keshi后脚就补上上路，虎扑21分钟浏览1.1万多，评论都在说长得像Bin，还有人调侃经典腹泻式官宣、憋到最后一天。但公告没说他打首发，也没提Bin去留；据此前媒体报道，Bin第一赛段可能休整，联赛杯BLG名单上路写的就是Keshi。Dia",
+        "bvid": "BV1tpUkzMEb9",
+        "author": "友宇豪",
+        "duration": "0:52",
+        "cover": "//i0.hdslb.com/bfs/archive/c678c2c978f85c55003b738986e1bd179b399295.png",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1tpUkzMEb9&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "BLG官宣Keshi加入"
       },
       {
@@ -1142,10 +1142,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797945973398,
-    "bilibili": 1797945981816,
-    "qbitai": 1797917203473,
-    "36kr": 1797917203822
+    "thepaper": 1797946872783,
+    "bilibili": 1797945486777,
+    "qbitai": 1797918102204,
+    "36kr": 1797918102482
   },
   "failures": {}
 }
