@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:56:45Z",
+  "updatedAt": "2026-12-22T07:11:39Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -158,19 +158,19 @@
         "hotTitle": "BLG官宣Diable加入"
       },
       {
-        "title": "全球掀起抵制Claude浪潮！AI公司封锁科研，终于引发众怒！",
-        "url": "https://www.bilibili.com/video/BV1hjUkzGEER",
+        "title": "AI圈炸锅！Claude审查引退订潮，混元3D世界杀疯",
+        "url": "https://www.bilibili.com/video/BV1rXUrzZEyZ",
         "desc": "",
         "rank": 3,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1hjUkzGEER",
-        "author": "钰子一",
-        "duration": "5:36",
-        "cover": "//i0.hdslb.com/bfs/archive/eefc3911124f790c124f403bca17bc560f2b9511.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1hjUkzGEER&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "Kimi K3.2双榜开源登顶成本低94.5%；Claude 5.6审查翻车，Anthropic研发自动化破51%；混元Hy World 3发布；Intel获200万颗大单。",
+        "content": "Kimi K3.2双榜开源登顶成本低94.5%；Claude 5.6审查翻车，Anthropic研发自动化破51%；混元Hy World 3发布；Intel获200万颗大单。",
+        "bvid": "BV1rXUrzZEyZ",
+        "author": "咕噜y007",
+        "duration": "6:31",
+        "cover": "//i2.hdslb.com/bfs/archive/90f6e43a059280f584647eba9ee4fb8f0462f420.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1rXUrzZEyZ&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "AI圈为何掀起Claude退订潮"
       },
       {
@@ -1142,10 +1142,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1797951372869,
-    "bilibili": 1797951381815,
-    "qbitai": 1797922605451,
-    "36kr": 1797922605816
+    "thepaper": 1797952272696,
+    "bilibili": 1797950901100,
+    "qbitai": 1797923499046,
+    "36kr": 1797923499360
   },
   "failures": {}
 }
