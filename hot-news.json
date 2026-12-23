@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:26:33Z",
+  "updatedAt": "2026-12-22T22:41:33Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+        "url": "https://www.qbitai.com/2026/12/519046.html",
+        "desc": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/38ee2bac755b9e53dd8e1612c0b6c91e.webp",
+        "date": "2026-12-23T14:35:16",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
         "url": "https://www.qbitai.com/2026/12/519021.html",
         "desc": "李开复2027最新AI认知分享。",
@@ -615,7 +625,7 @@
         "date": "2026-12-23T13:52:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
@@ -625,7 +635,7 @@
         "date": "2026-12-23T13:39:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
@@ -635,7 +645,7 @@
         "date": "2026-12-23T13:21:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
@@ -645,7 +655,7 @@
         "date": "2026-12-23T12:53:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
@@ -655,7 +665,7 @@
         "date": "2026-12-23T12:46:10",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
@@ -665,7 +675,7 @@
         "date": "2026-12-23T08:07:51",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
@@ -675,7 +685,7 @@
         "date": "2026-12-23T07:38:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
@@ -685,7 +695,7 @@
         "date": "2026-12-22T22:06:26",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
@@ -695,7 +705,7 @@
         "date": "2026-12-22T20:54:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
@@ -705,7 +715,7 @@
         "date": "2026-12-22T19:40:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "腾势Z9S预售，迪迪虾也要上车了",
@@ -715,7 +725,7 @@
         "date": "2026-12-22T17:50:34",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
@@ -725,7 +735,7 @@
         "date": "2026-12-22T14:31:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "5系报价跌破23万？！宝马降价降出热搜了",
@@ -735,7 +745,7 @@
         "date": "2026-12-22T14:18:37",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
@@ -745,7 +755,7 @@
         "date": "2026-12-22T13:49:31",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
@@ -755,7 +765,7 @@
         "date": "2026-12-22T13:18:11",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
@@ -765,7 +775,7 @@
         "date": "2026-12-22T13:02:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
@@ -775,7 +785,7 @@
         "date": "2026-12-22T11:41:04",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
@@ -785,7 +795,7 @@
         "date": "2026-12-22T11:36:11",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
@@ -795,7 +805,7 @@
         "date": "2026-12-22T11:30:30",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
@@ -805,7 +815,7 @@
         "date": "2026-12-22T11:25:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
@@ -815,7 +825,7 @@
         "date": "2026-12-22T09:43:14",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
@@ -825,7 +835,7 @@
         "date": "2026-12-22T09:33:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
@@ -835,7 +845,7 @@
         "date": "2026-12-22T08:34:48",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
@@ -845,7 +855,7 @@
         "date": "2026-12-22T02:42:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
@@ -855,7 +865,7 @@
         "date": "2026-12-22T02:26:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
@@ -865,7 +875,7 @@
         "date": "2026-12-21T18:55:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
@@ -875,7 +885,7 @@
         "date": "2026-12-21T18:35:36",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
@@ -885,7 +895,7 @@
         "date": "2026-12-21T16:34:59",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
@@ -893,16 +903,6 @@
         "desc": "五款Agent中仅一款通过率超50%",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/64acbf22cd97039f71b5c94a64aaea0e.webp",
         "date": "2026-12-21T16:12:50",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
-        "url": "https://www.qbitai.com/2026/12/518289.html",
-        "desc": "把“人机共生社会”装进一个手机App",
-        "cover": "",
-        "date": "2026-12-21T14:39:21",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -940,6 +940,36 @@
         "rank": 3
       },
       {
+        "title": "亮度超太阳万亿倍，亚洲首个第四代同步辐射光源面向全球开放",
+        "url": "https://m.36kr.com/newsflashes/4124443381977092",
+        "desc": "12月23日，国家重大科技基础设施——高能同步辐射光源（HEPS）顺利通过国家验收，启动正式运行并面向全球开放共享。作为中国首个高能量同步辐射光源、亚洲首个第四代同步辐射光源，HEPS是目前全球实测亮度最高的同步辐射光源。它的建成运行，标志着我国同步辐射光源实现代际跨越。（央视新闻）",
+        "cover": "",
+        "date": 1798008046263,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 4
+      },
+      {
+        "title": "累计无人驾驶里程破4.2亿英里，Alphabet旗下Waymo运营城市增至15座",
+        "url": "https://m.36kr.com/newsflashes/4124439272247554",
+        "desc": "据Waymo官网12月22日发布的年度回顾，这家Alphabet旗下自动驾驶公司在2026年迎来了成立十年以来扩张最快的一年，其无人驾驶出租车服务的城市数量增至原来的三倍，累计完全无人驾驶里程突破4.2亿英里，其中超过一半的里程是在2026年跑出来的。（新浪财经）",
+        "cover": "",
+        "date": 1798007795426,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "OpenAI强制推理研究安全审批，三个月暂停输出41次",
+        "url": "https://m.36kr.com/newsflashes/4124438246051848",
+        "desc": "12月22日，OpenAI发布技术更新称，公司所有涉及人工智能（AI）推理的研究任务在执行前，均须获得经批准的安全论证（safety case），并由内部“控制室”（Control Room）系统强制执行。同日，OpenAI公开了一份未发布前沿模型IM2的删节版训练安全论证，并披露9月至11月期间，主力前沿强化学习及后训练任务共记录至少41次模型输出暂停，其中33次源于监控或控制故障，占比达80.5%。（新浪财经）",
+        "cover": "",
+        "date": 1798007732791,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
         "title": "2026年消费品以旧换新政策惠及超3亿人次",
         "url": "https://m.36kr.com/newsflashes/4124425924268040",
         "desc": "记者从商务部了解到，今年以来，消费品以旧换新政策质效大幅提升，惠及超3亿人次，持续发挥扩消费、促转型、惠民生等多重效能。商务部数据显示，截至12月22日，2026年消费品以旧换新累计带动相关商品销售额超2.4万亿元，惠及超3亿人次。以旧换新持续发挥对消费市场的稳定支撑作用，带动1—11月限额以上通信器材类、文化办公用品类零售额同比分别增长15.1%､5.5%。（央视新闻）",
@@ -947,7 +977,7 @@
         "date": 1798006980729,
         "platform": "36kr",
         "kind": "article",
-        "rank": 4
+        "rank": 7
       },
       {
         "title": "新加坡11月通胀率回升至2.3%，核心通胀升至1.9%",
@@ -957,7 +987,7 @@
         "date": 1798006648239,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 8
       },
       {
         "title": "外资今年抛售韩国股票规模创新纪录，半导体股占净卖出总额87%",
@@ -967,7 +997,7 @@
         "date": 1798006484813,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 9
       },
       {
         "title": "促进新技术规范应用，汽车强制性国家标准发布",
@@ -977,7 +1007,7 @@
         "date": 1798006420327,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 10
       },
       {
         "title": "沪深两市成交额突破1万亿元",
@@ -987,7 +1017,7 @@
         "date": 1798006086367,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 11
       },
       {
         "title": "韩国央行：网络威胁、AI投资放缓和私营部门债务可能带来金融稳定风险",
@@ -997,7 +1027,7 @@
         "date": 1798005311000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 12
       },
       {
         "title": "创业板指跌超2%",
@@ -1007,7 +1037,7 @@
         "date": 1798005195211,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 13
       },
       {
         "title": "澳大利亚反垄断监管机构出台网络攻击集体豁免，免除企业联合应对合规顾虑",
@@ -1017,7 +1047,7 @@
         "date": 1798004627000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 14
       },
       {
         "title": "深证成指跌超1%",
@@ -1027,7 +1057,7 @@
         "date": 1798003928702,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 15
       },
       {
         "title": "无忧传媒增资至约7997.7万",
@@ -1037,7 +1067,7 @@
         "date": 1798003916000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 16
       },
       {
         "title": "理想前“智驾一号位”郎咸朋已加入新石器，获合伙人级别待遇",
@@ -1047,7 +1077,7 @@
         "date": 1798003342000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 17
       },
       {
         "title": "中国互联网金融协会发布两项团体标准",
@@ -1057,7 +1087,7 @@
         "date": 1798003268387,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 18
       },
       {
         "title": "美国加州拟就运送未成年人对Waymo罚款250万美元",
@@ -1067,7 +1097,7 @@
         "date": 1798002722000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 19
       },
       {
         "title": "商务部新闻发言人就两起行政处罚案答记者问",
@@ -1077,7 +1107,7 @@
         "date": 1798002324581,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 20
       },
       {
         "title": "30年来最高法审结各类知识产权案件5万余件，年均增长25%",
@@ -1087,7 +1117,7 @@
         "date": 1798002212000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 21
       },
       {
         "title": "长三角标准一体化，计划到明年底联合研制20项以上国际标准",
@@ -1097,7 +1127,7 @@
         "date": 1798001678293,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 22
       },
       {
         "title": "丰田计划2027年全球生产1000万辆汽车，逾半为混动车型",
@@ -1107,45 +1137,15 @@
         "date": 1798001672000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
-      },
-      {
-        "title": "机构：三星电子预计将在明年以40%份额领跑全球HBM出货量",
-        "url": "https://m.36kr.com/newsflashes/4124299482501378",
-        "desc": "36氪获悉，据Counterpoint Research预测，三星电子在全球高带宽内存（HBM）市场的出货量份额将在2027年达到40%，超越SK海力士的37%，跃居第一。2026年，SK海力士预计将以46%的份额领先，三星电子预计以31%位居第二。预计美光的出货量份额将从2026年的22%小幅升至2027年的23%。同期，三星电子的份额预计将上升9个百分点，SK海力士的份额预计将下降9个百分点。",
-        "cover": "",
-        "date": 1798000933000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "康宁杰瑞制药：安尼妥单抗获美国FDA批准开展一项用于德曲妥珠单抗经治HER2阳性乳腺癌的II期临床研究",
-        "url": "https://m.36kr.com/newsflashes/4124324157804549",
-        "desc": "36氪获悉，康宁杰瑞制药港交所公告，公司自主研发的人类表皮生长因子受体2（HER2）双特异性抗体安尼妥单抗（商品名：恩尼妥®，研发代号：KN026）已获美国食品药品监督管理局（FDA）批准，将开展一项II期临床研究，用于既往接受过德曲妥珠单抗（T-DXd）治疗的不可切除或转移性HER2阳性（HER2+）乳腺癌。",
-        "cover": "",
-        "date": 1798000769397,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "凯龙股份：公司目前不存在军工产品",
-        "url": "https://m.36kr.com/newsflashes/4124303566147590",
-        "desc": "36氪获悉，凯龙股份在互动平台表示，公司目前不存在军工产品；公司硝酸铵产品以工业级为主，主要用于民爆炸药、硝基复合肥等领域。截至目前，公司不存在电子级硝酸铵产品，亦无相关研发及产业化安排。",
-        "cover": "https://img.36krcdn.com/hsossms/20261223/v2_0b08c01d92734383bab9b006b024f32c@6433421_oswg28914oswg670oswg185_img_png",
-        "date": 1798000704000,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 23
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798007174033,
-    "bilibili": 1798007182590,
-    "qbitai": 1797978393466,
-    "36kr": 1797978393758
+    "thepaper": 1798008073995,
+    "bilibili": 1798006628348,
+    "qbitai": 1797979293061,
+    "36kr": 1797979293341
   },
   "failures": {}
 }
