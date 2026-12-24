@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:56:34Z",
+  "updatedAt": "2026-12-24T00:11:33Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+        "url": "https://www.qbitai.com/2026/12/519293.html",
+        "desc": "售价20万元一台",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/bab620a40b1caa1243068177447f1726.png",
+        "date": "2026-12-24T16:09:12",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "Claude Code之父自曝已告别命令行",
         "url": "https://www.qbitai.com/2026/12/519147.html",
         "desc": "95%任务在云端运行",
@@ -615,7 +625,7 @@
         "date": "2026-12-24T15:39:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
@@ -625,7 +635,7 @@
         "date": "2026-12-24T14:59:29",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
@@ -635,7 +645,7 @@
         "date": "2026-12-24T14:45:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
@@ -645,7 +655,7 @@
         "date": "2026-12-24T12:46:27",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
@@ -655,7 +665,7 @@
         "date": "2026-12-24T12:05:53",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
@@ -665,7 +675,7 @@
         "date": "2026-12-23T22:10:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
@@ -675,7 +685,7 @@
         "date": "2026-12-23T18:32:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
@@ -685,7 +695,7 @@
         "date": "2026-12-23T14:35:16",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
@@ -695,7 +705,7 @@
         "date": "2026-12-23T13:52:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
@@ -705,7 +715,7 @@
         "date": "2026-12-23T13:39:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
@@ -715,7 +725,7 @@
         "date": "2026-12-23T13:21:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
@@ -725,7 +735,7 @@
         "date": "2026-12-23T12:53:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
@@ -735,7 +745,7 @@
         "date": "2026-12-23T12:46:10",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
@@ -745,7 +755,7 @@
         "date": "2026-12-23T08:07:51",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
@@ -755,7 +765,7 @@
         "date": "2026-12-23T07:38:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
@@ -765,7 +775,7 @@
         "date": "2026-12-22T22:06:26",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
@@ -775,7 +785,7 @@
         "date": "2026-12-22T20:54:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
@@ -785,7 +795,7 @@
         "date": "2026-12-22T19:40:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "腾势Z9S预售，迪迪虾也要上车了",
@@ -795,7 +805,7 @@
         "date": "2026-12-22T17:50:34",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
@@ -805,7 +815,7 @@
         "date": "2026-12-22T14:31:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "5系报价跌破23万？！宝马降价降出热搜了",
@@ -815,7 +825,7 @@
         "date": "2026-12-22T14:18:37",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
@@ -825,7 +835,7 @@
         "date": "2026-12-22T13:49:31",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
@@ -835,7 +845,7 @@
         "date": "2026-12-22T13:18:11",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
@@ -845,7 +855,7 @@
         "date": "2026-12-22T13:02:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
@@ -855,7 +865,7 @@
         "date": "2026-12-22T11:41:04",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
@@ -865,7 +875,7 @@
         "date": "2026-12-22T11:36:11",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
@@ -875,7 +885,7 @@
         "date": "2026-12-22T11:30:30",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
@@ -885,7 +895,7 @@
         "date": "2026-12-22T11:25:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
@@ -893,16 +903,6 @@
         "desc": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/fdb71f4b06be7b62332cbef4af3e3bdb.png",
         "date": "2026-12-22T09:43:14",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
-        "url": "https://www.qbitai.com/2026/12/518576.html",
-        "desc": "座舱和辅助驾驶，各配一套VLA",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/59d37cb017ed0b95cb2a9d2a56051676.png",
-        "date": "2026-12-22T09:33:20",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -940,6 +940,36 @@
         "rank": 3
       },
       {
+        "title": "派斯林：签订约5.09亿元仓储自动化销售订单",
+        "url": "https://m.36kr.com/newsflashes/4125914217632513",
+        "desc": "36氪获悉，派斯林公告，公司全资子公司Paslin近日与某客户签订销售订单，为其提供仓储自动化输送与搬运系统，订单金额约5.09亿元。订单交付周期自2027年至2029年1月，预计不会对公司2026年度经营业绩产生重大影响，但将对未来年度业绩产生影响。",
+        "cover": "",
+        "date": 1798099428000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 4
+      },
+      {
+        "title": "4家“纸面巨人”被列入经营异常名录",
+        "url": "https://m.36kr.com/newsflashes/4125923161379592",
+        "desc": "截至目前，报道所涉公司中，绵阳呼呼智算、山东中企万通、湖北财门科技、德天发展（广东）均被列入经营异常名录；内蒙古明汇一建注册资本则由5186.69亿元大幅调减至518.67万元。（财联社）",
+        "cover": "",
+        "date": 1798099138000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务",
+        "url": "https://m.36kr.com/newsflashes/4125934235079176",
+        "desc": "我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务，任务标识向社会公开征集。（新华社）",
+        "cover": "",
+        "date": 1798099040715,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
         "title": "奥来德：全资子公司签署5.76亿元日常经营重大合同",
         "url": "https://m.36kr.com/newsflashes/4125912866050822",
         "desc": "36氪获悉，奥来德公告，公司全资子公司上海升翕光电科技向成都京东方显示技术提供线性蒸镀源，合同金额5.76亿元（含税）。预计对2027年度、2028年度业绩产生积极影响，但不排除确认收入时间有延后的可能。",
@@ -947,7 +977,7 @@
         "date": 1798098867000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 4
+        "rank": 7
       },
       {
         "title": "今年1—11月，协议期内谈判药报销达2.5亿人次",
@@ -957,7 +987,7 @@
         "date": 1798098286279,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 8
       },
       {
         "title": "2026年版医保药品目录总数达到3331种",
@@ -967,7 +997,7 @@
         "date": 1798098279775,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 9
       },
       {
         "title": "帝国品牌董事会：收到奥驰亚与日本烟草超300亿英镑最终报价，有意支持收购要约",
@@ -977,7 +1007,7 @@
         "date": 1798098146000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 10
       },
       {
         "title": "上交所年报预约披露时间出炉，璞源材料拔得头筹",
@@ -987,7 +1017,7 @@
         "date": 1798097777546,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 11
       },
       {
         "title": "十四届全国人大常委会第二十六次会议于12月28日至31日在北京举行",
@@ -997,7 +1027,7 @@
         "date": 1798097682791,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 12
       },
       {
         "title": "百度、光环新网等入股芯展速",
@@ -1007,7 +1037,7 @@
         "date": 1798097585000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 13
       },
       {
         "title": "中国人民银行与哈萨克斯坦国家银行举行中哈合作委员会金融合作分委会第十四次会议",
@@ -1017,7 +1047,7 @@
         "date": 1798097548969,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 14
       },
       {
         "title": "“芯片法案”后续会影响中美贸易吗？外交部：敦促美方不得推动法案落地实施",
@@ -1027,7 +1057,7 @@
         "date": 1798097491328,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 15
       },
       {
         "title": "国家医保局：2027年1月1日后回输CAR-T即可报销",
@@ -1037,7 +1067,7 @@
         "date": 1798097457295,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 16
       },
       {
         "title": "外交部：中方欢迎南非重返G20合作并继续发挥建设性作用",
@@ -1047,7 +1077,7 @@
         "date": 1798097097370,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 17
       },
       {
         "title": "瑞萨电子与日本创企Atom将合作开发人形机器人半导体",
@@ -1057,7 +1087,7 @@
         "date": 1798096980000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 18
       },
       {
         "title": "外交部：希望美方与中方相向而行，维护中美经贸关系稳定发展态势",
@@ -1067,7 +1097,7 @@
         "date": 1798096972255,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 19
       },
       {
         "title": "国家发展改革委：制定实施涉企收费违法行为处理办法，健全涉企收费长效监管机制",
@@ -1077,7 +1107,7 @@
         "date": 1798096832547,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 20
       },
       {
         "title": "商务部：明年将会同相关部门优化“以旧换新”实施机制，更好发挥政策效能",
@@ -1087,7 +1117,7 @@
         "date": 1798096442112,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 21
       },
       {
         "title": "宏胜多部门降薪，娃哈哈新的董事会已在筹备",
@@ -1097,7 +1127,7 @@
         "date": 1798096287562,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 22
       },
       {
         "title": "国家发改委：适时明确金融借款利率的司法保护上限，稳定金融机构和企业预期",
@@ -1107,45 +1137,15 @@
         "date": 1798096046647,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
-      },
-      {
-        "title": "中国人民银行副行长宣昌能出席金砖国家财政和央行副手视频会",
-        "url": "https://m.36kr.com/newsflashes/4125883536102147",
-        "desc": "36氪获悉，据中国人民银行消息，2026年12月21日，中国人民银行副行长宣昌能出席了金砖国家财政和央行副手视频会。会议总结了2026年金砖国家轮值主席国印度任期内的财金渠道工作成果，并就未来工作重点交换了意见。会上，印度与2027年金砖国家轮值主席国中国进行了财金渠道的工作交接。",
-        "cover": "",
-        "date": 1798095946295,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "国家发改委：自12月24日24时起，国内汽、柴油（标准品）价格每吨分别下调275元、270元",
-        "url": "https://m.36kr.com/newsflashes/4125882490393097",
-        "desc": "36氪获悉，国家发改委公告，上次国内成品油价格调整以来，国际市场原油价格剧烈震荡，本次调价的前10个工作日平均价格低于上次调价前10个工作日平均价格。根据国际市场油价变化情况，自12月24日24时起，国内汽、柴油（标准品）价格每吨分别下调275元、270元。全国平均来看92号汽油、95号汽油和0号柴油每升分别下调0.22元、0.23元和0.23元。92号汽油加满50升油箱将少花11元。",
-        "cover": "",
-        "date": 1798095882470,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "A股三大指数集体收涨，汽车零部件板块领涨",
-        "url": "https://m.36kr.com/newsflashes/4125879612428802",
-        "desc": "36氪获悉，A股三大指数集体收涨，沪指涨0.14%，深成指涨0.39%，创业板指涨0.48%；汽车零部件、工业机械、软件板块领涨，斯菱智驱、恒工精密涨停，云天励飞、震裕科技涨超17%；石油天然气、煤炭、教育板块跌幅居前，淮北矿业跌超3%，中国石油跌超2%，百邦科技跌超1%。",
-        "cover": "",
-        "date": 1798095706813,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 23
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798098964684,
-    "bilibili": 1798098973362,
-    "qbitai": 1798070194500,
-    "36kr": 1798070194842
+    "thepaper": 1798099865106,
+    "bilibili": 1798098611413,
+    "qbitai": 1798071093623,
+    "36kr": 1798071093898
   },
   "failures": {}
 }
