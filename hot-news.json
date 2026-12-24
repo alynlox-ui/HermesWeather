@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:26:37Z",
+  "updatedAt": "2026-12-24T05:41:35Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -126,7 +126,7 @@
     ],
     "bilibili": [
       {
-        "title": "锐评BLG官宣Bin续约两年：我考！我再考！现代最强上单！国产上单之光！",
+        "title": "锐评BLG官宣Bin续约两年：现代最强上单！国产上单之光！",
         "url": "https://www.bilibili.com/video/BV1ByStzSEBN",
         "desc": "",
         "rank": 1,
@@ -1142,10 +1142,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798118765314,
-    "bilibili": 1798118774202,
-    "qbitai": 1798089996883,
-    "36kr": 1798089997288
+    "thepaper": 1798119664969,
+    "bilibili": 1798118344566,
+    "qbitai": 1798090894882,
+    "36kr": 1798090895281
   },
   "failures": {}
 }
