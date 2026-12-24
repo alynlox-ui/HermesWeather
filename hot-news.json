@@ -1,199 +1,423 @@
 {
-  "updatedAt": "2026-12-23T07:26:34Z",
+  "updatedAt": "2026-12-23T20:41:42Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
       {
-        "title": "美国著名导演、演员克林特·伊斯特伍德去世，享年96岁",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34766856",
-        "desc": "",
-        "rank": 1
-      },
-      {
-        "title": "马上评｜让世界看见“我们的节日”",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34767544",
-        "desc": "",
-        "rank": 2
-      },
-      {
-        "title": "外资集体出手上海“扫楼”？更多外资“正积极寻找机会”",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34759084",
-        "desc": "",
-        "rank": 3
-      },
-      {
-        "title": "八部门发文支持民营企业参与国家重大项目建设，基础设施、新兴产业、未来产业等是重点领域",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34763541",
-        "desc": "",
-        "rank": 4
-      },
-      {
-        "title": "马上测｜拆解高仿假黄金：能蒙过光谱仪，火熔检测现原形",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34761179",
-        "desc": "",
-        "rank": 5
-      },
-      {
-        "title": "两家在华日资企业擅自大量出口金属镓，商务部对其作出行政处罚",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34768389",
-        "desc": "",
-        "rank": 6
-      },
-      {
-        "title": "马上评｜恶意差评攻击，能不能定“破坏生产经营罪”？",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34761510",
-        "desc": "",
-        "rank": 7
-      },
-      {
-        "title": "当你老了，一家银发商店能接住多少需求？",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34758596",
-        "desc": "",
-        "rank": 8
-      },
-      {
-        "title": "马拉多纳死亡案宣判：6名医护人员都有罪，最高被判10年",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34765151",
-        "desc": "",
-        "rank": 9
-      },
-      {
         "title": "郭二娃被执行死刑：曾从看守所脱逃，“纸面服刑”",
         "url": "https://www.thepaper.cn/newsDetail_forward_34770350",
         "desc": "",
-        "rank": 10
-      },
-      {
-        "title": "国台办：“和平统一、一国两制”是解决台湾问题的最佳方式",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34767074",
-        "desc": "",
-        "rank": 11
-      },
-      {
-        "title": "言短意长｜在三人微信群造谣，并不是“私下说说”那么简单",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34768167",
-        "desc": "",
-        "rank": 12
-      },
-      {
-        "title": "国台办：民进党当局应彻底放弃“倚美谋独”妄想",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34767057",
-        "desc": "",
-        "rank": 13
-      },
-      {
-        "title": "2026超强厄尔尼诺年终观察｜一袋可可的重量",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34600012",
-        "desc": "",
-        "rank": 14
-      },
-      {
-        "title": "股东举报民办学校管理层涉嫌侵吞学生膳食经费，校长称不属实将请第三方审计，民政局：警方曾进行调查",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34762399",
-        "desc": "",
-        "rank": 15
-      },
-      {
-        "title": "言短意长｜课堂吃馒头被停课一个月，教育惩戒不能越界",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34770033",
-        "desc": "",
-        "rank": 16
+        "rank": 1
       },
       {
         "title": "暖衣暗雷：卖爆的发热马甲，安全检测跟上了吗？",
         "url": "https://www.thepaper.cn/newsDetail_forward_34753985",
         "desc": "",
-        "rank": 17
+        "rank": 2
+      },
+      {
+        "title": "湖北通报荆州丹水河污染问题：涉事企业被立案、25人被追责问责",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34770898",
+        "desc": "",
+        "rank": 3
+      },
+      {
+        "title": "马上评｜让世界看见“我们的节日”",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34767544",
+        "desc": "",
+        "rank": 4
+      },
+      {
+        "title": "在海上失踪的46岁船员和他背后的家庭",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34770756",
+        "desc": "",
+        "rank": 5
+      },
+      {
+        "title": "上海出租汽车新政落地后，享道、滴滴、高德回应运力保障",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34771539",
+        "desc": "",
+        "rank": 6
+      },
+      {
+        "title": "旁白｜黄金造假滋生出黑产链条，该如何盯防",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34769870",
+        "desc": "",
+        "rank": 7
+      },
+      {
+        "title": "两家在华日资企业擅自大量出口金属镓，商务部对其作出行政处罚",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34768389",
+        "desc": "",
+        "rank": 8
+      },
+      {
+        "title": "言短意长｜课堂吃馒头被停课一个月，教育惩戒不能越界",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34770033",
+        "desc": "",
+        "rank": 9
+      },
+      {
+        "title": "言短意长｜在三人微信群造谣，并不是“私下说说”那么简单",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34768167",
+        "desc": "",
+        "rank": 10
       },
       {
         "title": "言短意长丨老师用AI改作业，边界在哪儿？",
         "url": "https://www.thepaper.cn/newsDetail_forward_34769072",
         "desc": "",
+        "rank": 11
+      },
+      {
+        "title": "保险公司员工被指打造“退役女军人”人设共诈骗超千万元，扬州广陵区退役军人事务局：使用虚假证明材料骗领优待证",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34763522",
+        "desc": "",
+        "rank": 12
+      },
+      {
+        "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34774249",
+        "desc": "",
+        "rank": 13
+      },
+      {
+        "title": "湖南衡阳一高中生迟到被罚深蹲后住院：校方承诺承担相关费用",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34772451",
+        "desc": "",
+        "rank": 14
+      },
+      {
+        "title": "今年育儿补贴已发放超过2900万人，明年1月4日开启新一年度申请",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34773970",
+        "desc": "",
+        "rank": 15
+      },
+      {
+        "title": "四川资阳通报“学生课堂吃馒头被停课一个月”：停学处理措施不合规，该学生已返校正常上课",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34768935",
+        "desc": "",
+        "rank": 16
+      },
+      {
+        "title": "父亲遛狗2岁幼童从18楼家中坠亡案进展：检方认为警方不立案符合法律规定",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34769864",
+        "desc": "",
+        "rank": 17
+      },
+      {
+        "title": "中国视协演员工作委员会换届，刘劲为会长，宋佳赵丽颖梅婷等为副会长",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34769215",
+        "desc": "",
         "rank": 18
       },
       {
-        "title": "经济日报谈濒死病猪事件：食品安全治理思路不应只停留在堵和罚上",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34765796",
+        "title": "技术派｜法国研制射程2500公里的弹道导弹，剑指莫斯科",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34770032",
         "desc": "",
         "rank": 19
       },
       {
-        "title": "当战争进入“三无”时代｜“蚂蚁”背伤员：穿越火线时，无人车最怕什么？",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34653392",
+        "title": "胡衡华被“双开”，重庆：坚决拥护党中央决定",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34771479",
         "desc": "",
         "rank": 20
       }
     ],
     "bilibili": [
       {
-        "title": "寒潮来了：西伯利亚出现-60度严寒，江浙沪等又出现下雪可能",
-        "url": "https://www.bilibili.com/video/BV13eUXz6ETv",
+        "title": "J35AE采购指南，为什么这就是目前你能买到的最强战机",
+        "url": "https://www.bilibili.com/video/BV1j9U2zYEcH",
         "desc": "",
         "rank": 1,
         "kind": "video",
         "platform": "bilibili",
-        "description": "这说明，刚刚被赶下海两天的暖湿气流，又回来了。 然而与此同时，极为寒冷的冷气团正在东西伯利亚、中西伯利亚积聚。12月22-23日，勒拿河、叶尼塞河流域连续两天大范围跌破-50度，其中12月22日iema气象站测到了-59.6度的极寒，为今冬以来西伯利亚最低，也是当地1982年以来12月下旬的最低纪录。另外，西西伯利亚也有一团很冷的冷气团冲向我国新疆，12月23日新疆天山以北地区已经大范围降雪，乌鲁木齐大雪纷飞，即将跌破-20度，新疆气象台已经发出了寒潮预警。 而接下来，12月24日起，东冷气团和西冷气团将",
-        "content": "这说明，刚刚被赶下海两天的暖湿气流，又回来了。 然而与此同时，极为寒冷的冷气团正在东西伯利亚、中西伯利亚积聚。12月22-23日，勒拿河、叶尼塞河流域连续两天大范围跌破-50度，其中12月22日iema气象站测到了-59.6度的极寒，为今冬以来西伯利亚最低，也是当地1982年以来12月下旬的最低纪录。另外，西西伯利亚也有一团很冷的冷气团冲向我国新疆，12月23日新疆天山以北地区已经大范围降雪，乌鲁木齐大雪纷飞，即将跌破-20度，新疆气象台已经发出了寒潮预警。 而接下来，12月24日起，东冷气团和西冷气团将",
-        "bvid": "BV13eUXz6ETv",
-        "author": "中气爱",
-        "duration": "3:16",
-        "cover": "//i1.hdslb.com/bfs/archive/87ecd96fd1bc5942aeed7f057da75a2d09842722.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV13eUXz6ETv&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "寒潮又来了"
+        "description": "感谢@月落Moonset__ @云上天镜SpaceLens @摸鱼摄影师 的素材协助拍摄 本期从珠海航展上的歼-35AE 舱外细节讲起：隐身涂层为什么会进水、生锈，这一代为什么不用再住恒温机库。后半段翻到交付账本，看 F-35 的 110 架延期、平均 238 天，以及德国 35 架里先留美的 8 架教练机。 隐身不是刷一层漆，交付也不是终点。一架飞机值不值那个亿，要看它能不能持续值班。 —— 本期主要信源 • GAO-25-107632（2025-09-03）：2024 年交付 110 架 F",
+        "content": "感谢@月落Moonset__ @云上天镜SpaceLens @摸鱼摄影师 的素材协助拍摄 本期从珠海航展上的歼-35AE 舱外细节讲起：隐身涂层为什么会进水、生锈，这一代为什么不用再住恒温机库。后半段翻到交付账本，看 F-35 的 110 架延期、平均 238 天，以及德国 35 架里先留美的 8 架教练机。 隐身不是刷一层漆，交付也不是终点。一架飞机值不值那个亿，要看它能不能持续值班。 —— 本期主要信源 • GAO-25-107632（2025-09-03）：2024 年交付 110 架 F",
+        "bvid": "BV1j9U2zYEcH",
+        "author": "深秋不是鸡腿子",
+        "duration": "20:31",
+        "cover": "//i1.hdslb.com/bfs/archive/895a962096f1aeeb2c8fac03ce90e747750fdb47.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1j9U2zYEcH&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "歼-35AE为何受外贸市场关注"
       },
       {
-        "title": "Thank you NoMan",
-        "url": "https://www.bilibili.com/video/BV1WXUCziE7a",
+        "title": "《序列潮汐》|第一集：沉睡1200年，只为拯救全人类#原创动画 #二次元 #第一序列",
+        "url": "https://www.bilibili.com/video/BV1hs421M7fE",
         "desc": "",
         "rank": 2,
         "kind": "video",
         "platform": "bilibili",
-        "description": "★XLG电竞俱乐部人员变动公告★ 在充分尊重选手个人意愿的前提下，经双方友好协商，即日起，XLG电竞俱乐部选手 文家杰（ID：NoMan）正式断开连接。 “少年负壮气，奋烈自有时。” 如今再读这句，行囊里已多出一段与你并肩作战的回忆。你是队里最开朗的男孩，赛场上的 “Three kill”之王。你用一次次三杀告诉所有人：比赛还未结束，逆转从此刻开始。 犹记那年你的到来，在防守端为团队筑起最坚固的防线，又在进攻端给予队友稳定输出。你的每一次前压、每一次架枪、每一次挺身向前，成就了你，也成就了XLG。",
-        "content": "★XLG电竞俱乐部人员变动公告★ 在充分尊重选手个人意愿的前提下，经双方友好协商，即日起，XLG电竞俱乐部选手 文家杰（ID：NoMan）正式断开连接。 “少年负壮气，奋烈自有时。” 如今再读这句，行囊里已多出一段与你并肩作战的回忆。你是队里最开朗的男孩，赛场上的 “Three kill”之王。你用一次次三杀告诉所有人：比赛还未结束，逆转从此刻开始。 犹记那年你的到来，在防守端为团队筑起最坚固的防线，又在进攻端给予队友稳定输出。你的每一次前压、每一次架枪、每一次挺身向前，成就了你，也成就了XLG。",
-        "bvid": "BV1WXUCziE7a",
-        "author": "XLG电竞俱乐部",
-        "duration": "5:44",
-        "cover": "//i1.hdslb.com/bfs/archive/567954d4ca79ab5104473ac5fe9bbc8680fe3a53.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1WXUCziE7a&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "XLG官宣NoMan离队"
+        "description": "",
+        "content": "",
+        "bvid": "BV1hs421M7fE",
+        "author": "咸蛋就是咸阿",
+        "duration": "5:12",
+        "cover": "//i1.hdslb.com/bfs/archive/8b7fc592e9b69ba1fc1bfb67d124ca3d0b730545.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1hs421M7fE&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "第一序列任小粟陈无敌联手"
       },
       {
-        "title": "新斩杀线，Claude Opus 5.6 游戏开发深度实测",
-        "url": "https://www.bilibili.com/video/BV1tmU1zmEqE",
+        "title": "铠甲勇士们听到召唤，来陪你跨年！【2026B站跨年晚会】",
+        "url": "https://www.bilibili.com/video/BV1J7UXzHE3H",
         "desc": "",
         "rank": 3,
         "kind": "video",
         "platform": "bilibili",
-        "description": "A/美术真牛啊可恶，程序化音效好区啊可恶 GDBox：https://godot.uebox.ai UEBox：https://uebox.ai",
-        "content": "A/美术真牛啊可恶，程序化音效好区啊可恶 GDBox：https://godot.uebox.ai UEBox：https://uebox.ai",
-        "bvid": "BV1tmU1zmEqE",
-        "author": "盒子姬",
-        "duration": "29:10",
-        "cover": "//i0.hdslb.com/bfs/archive/6d1bf85578a7b81832fa6b320134fd80cd2545bb.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1tmU1zmEqE&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "Claude Opus5.6游戏开发实测"
+        "description": "",
+        "content": "",
+        "bvid": "BV1J7UXzHE3H",
+        "author": "哔哩哔哩晚会",
+        "duration": "0:39",
+        "cover": "//i2.hdslb.com/bfs/archive/0d0ae12b1539c440a9ec85bc6c74714aec9f78bd.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1J7UXzHE3H&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "六代铠甲勇士主演集结跨晚"
       },
       {
-        "title": "2027LPL联赛杯赛区分组抽签",
-        "url": "https://www.bilibili.com/video/BV1hmUSzPE6V",
+        "title": "41岁C罗夺沙超杯冠军！吉达国民1-3利雅得胜利，c罗破门。 #c罗 #吉达国民1比3利雅得胜利 #吉达国民vs利雅得胜利 #c罗生涯992球",
+        "url": "https://www.bilibili.com/video/BV1ezSHzfEW4",
         "desc": "",
         "rank": 4,
         "kind": "video",
         "platform": "bilibili",
+        "description": "41岁C罗夺沙超杯冠军！吉达国民1-3利雅得胜利，c罗破门。 #c罗 #吉达国民1比3利雅得胜利 #吉达国民vs利雅得胜利 #c罗生涯992球",
+        "content": "41岁C罗夺沙超杯冠军！吉达国民1-3利雅得胜利，c罗破门。 #c罗 #吉达国民1比3利雅得胜利 #吉达国民vs利雅得胜利 #c罗生涯992球",
+        "bvid": "BV1ezSHzfEW4",
+        "author": "小周侃球-_",
+        "duration": "6:59",
+        "cover": "//i1.hdslb.com/bfs/archive/181e3714d8dfe0f0f8a9f4c3e14db1398ebeaa74.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ezSHzfEW4&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "C罗夺得沙特超级杯冠军"
+      },
+      {
+        "title": "喊上老盟友，迎战新对手，刘浩存邀你共赴三国战场！",
+        "url": "https://www.bilibili.com/video/BV1c5UCzYEYU",
+        "desc": "",
+        "rank": 5,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "12月24日，《三国志：王道天下》正式公测。 刘浩存邀你入局，喊上老盟友，遇见新对手。 新战场，一起打！",
+        "content": "12月24日，《三国志：王道天下》正式公测。 刘浩存邀你入局，喊上老盟友，遇见新对手。 新战场，一起打！",
+        "bvid": "BV1c5UCzYEYU",
+        "author": "三国志王道天下1224见",
+        "duration": "3:50",
+        "cover": "//i0.hdslb.com/bfs/archive/9bb24e92bbbbde2b167212d29af32e45aa122b0b.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1c5UCzYEYU&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "三国志王道天下公测视频"
+      },
+      {
+        "title": "大批日本粉丝为了看羊羊女团的林林打飞的到合肥吃烤串",
+        "url": "https://www.bilibili.com/video/BV15sUXz2Ez2",
+        "desc": "",
+        "rank": 6,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV15sUXz2Ez2",
+        "author": "抽象兵工厂",
+        "duration": "14:7",
+        "cover": "//i1.hdslb.com/bfs/archive/e2262907bf12e639a0d2c2b791b1c25e895c9f8d.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV15sUXz2Ez2&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "湖南五元一把小串96年烤到今天"
+      },
+      {
+        "title": "《蝙蝠侠大战金刚狼：黑夜之王》",
+        "url": "https://www.bilibili.com/video/BV15kSczTEMc",
+        "desc": "",
+        "rank": 7,
+        "kind": "video",
+        "platform": "bilibili",
         "description": "",
         "content": "",
-        "bvid": "BV1hmUSzPE6V",
-        "author": "英雄联盟赛事",
-        "duration": "1:58",
-        "cover": "//i2.hdslb.com/bfs/archive/42eb71cd555a7344e2229a4b7e37acb325ca1479.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1hmUSzPE6V&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "2027LPL联赛杯赛区分组抽签"
+        "bvid": "BV15kSczTEMc",
+        "author": "月亮熊猫AI",
+        "duration": "3:33",
+        "cover": "//i2.hdslb.com/bfs/archive/a1f1fe189fa0a7ccac314efad7d0cc29654dfcb2.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV15kSczTEMc&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "UP主自制蝙蝠侠大战金刚狼"
+      },
+      {
+        "title": "2026B站跨年晚会第三波阵容来袭！各路大神集结，解锁“神仙斗法”舞台现场！【2026B站跨年晚会】",
+        "url": "https://www.bilibili.com/video/BV1r5UXzWECo",
+        "desc": "",
+        "rank": 8,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1r5UXzWECo",
+        "author": "哔哩哔哩晚会",
+        "duration": "7:46",
+        "cover": "//i0.hdslb.com/bfs/archive/c4fda113572f1219284804ff8a794c799788c3b5.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1r5UXzWECo&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "B站跨晚第三波阵容神仙打架"
+      },
+      {
+        "title": "复联五观后感",
+        "url": "https://www.bilibili.com/video/BV1EnUXzJEnn",
+        "desc": "",
+        "rank": 9,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1EnUXzJEnn",
+        "author": "抽象生活先生",
+        "duration": "1:37",
+        "cover": "//i1.hdslb.com/bfs/archive/fb0589af3838465212fdc89ca411be6668292d66.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1EnUXzJEnn&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "漫画版复联5观后感"
+      },
+      {
+        "title": "持刀侵闯中国驻日使馆凶犯被判18个月监禁 缓刑4年",
+        "url": "https://www.bilibili.com/video/BV1PCSsz9ERj",
+        "desc": "",
+        "rank": 10,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "新华社东京12月24日电（记者陈泽安 李子越）日本东京地方法院24日对日本自卫队官员持刀侵闯中国驻日本大使馆案作出判决，判处凶犯村田晃大18个月监禁，缓刑4年。 今年3月24日，时任日本陆上自卫队现役三等陆尉的村田携刀翻墙闯入中国驻日本大使馆，威胁杀害中国外交人员，随后被警方逮捕。8月，日本陆上自卫队对村田作出免职处分。 东京地方检察厅7月以侵入建筑物、违反刀具管制法、胁迫罪等罪名对村田提起公诉。10月1日，东京地方法院就此案举行首次公开庭审。11月10日，检方在庭审中请求法院判处村田18个月监禁。",
+        "content": "新华社东京12月24日电（记者陈泽安 李子越）日本东京地方法院24日对日本自卫队官员持刀侵闯中国驻日本大使馆案作出判决，判处凶犯村田晃大18个月监禁，缓刑4年。 今年3月24日，时任日本陆上自卫队现役三等陆尉的村田携刀翻墙闯入中国驻日本大使馆，威胁杀害中国外交人员，随后被警方逮捕。8月，日本陆上自卫队对村田作出免职处分。 东京地方检察厅7月以侵入建筑物、违反刀具管制法、胁迫罪等罪名对村田提起公诉。10月1日，东京地方法院就此案举行首次公开庭审。11月10日，检方在庭审中请求法院判处村田18个月监禁。",
+        "bvid": "BV1PCSsz9ERj",
+        "author": "新华社",
+        "duration": "0:28",
+        "cover": "//i2.hdslb.com/bfs/archive/57b20b824eb77e8edb254ce91adf4b66c32342ea.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1PCSsz9ERj&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "持刀闯驻日使馆凶犯获刑18个月"
+      },
+      {
+        "title": "2026年度选手Top20 魔鬼的恶魔瞄准 亮眼的超级新秀恶魔dem0n",
+        "url": "https://www.bilibili.com/video/BV1VHSnzpELS",
+        "desc": "",
+        "rank": 11,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1VHSnzpELS",
+        "author": "CSGO赛事Jun",
+        "duration": "3:4",
+        "cover": "//i0.hdslb.com/bfs/archive/00c37c3c2ce7325397342d7c50bb5a5d569cc82f.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1VHSnzpELS&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "dem0n获CS年度TOP20选手"
+      },
+      {
+        "title": "100年后的人，一定会嘲笑我们这样用AI",
+        "url": "https://www.bilibili.com/video/BV1g1UszbEPV",
+        "desc": "",
+        "rank": 12,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1g1UszbEPV",
+        "author": "李氏子蟠好古文",
+        "duration": "3:58",
+        "cover": "//i1.hdslb.com/bfs/archive/1fa679795ba4c47838d822eba84f92711197bd75.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1g1UszbEPV&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "AI时代我们如何读书"
+      },
+      {
+        "title": "篮球少女 雪原越冬集训 训练流体验",
+        "url": "https://www.bilibili.com/video/BV1xcSszpEAz",
+        "desc": "",
+        "rank": 13,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "核心器材是小灯 能快速增加建筑材料 提升建筑等级 提升营地温度 渡过暴风雪",
+        "content": "核心器材是小灯 能快速增加建筑材料 提升建筑等级 提升营地温度 渡过暴风雪",
+        "bvid": "BV1xcSszpEAz",
+        "author": "徒手拆机甲re",
+        "duration": "27:2",
+        "cover": "//i2.hdslb.com/bfs/archive/38d53ab2055be147cbd4c9b71eb0021dd9a756c6.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1xcSszpEAz&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "篮球少女雪原直播"
+      },
+      {
+        "title": "林子祥叶蒨文公路即兴唱《敢爱敢做》🥹",
+        "url": "https://www.bilibili.com/video/BV1yLUmz7Er5",
+        "desc": "",
+        "rank": 14,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "林子祥叶蒨文公路即兴唱《敢爱敢做》🥹 港乐天花板的限定公路Live来啦🌬️ 奔赴拉斯维加斯巡演途中 阿Lam和Sally在车上随性开唱 不停切换不同版本的《敢爱敢做》 没有舞台妆造，没有伴奏加持 随口一唱都是教科书级的默契 熟悉的旋律一响直接起鸡皮疙瘩 最好的白头，大概就是一路同行，一路歌唱 长路为舞台，晚风当和声🎶",
+        "content": "林子祥叶蒨文公路即兴唱《敢爱敢做》🥹 港乐天花板的限定公路Live来啦🌬️ 奔赴拉斯维加斯巡演途中 阿Lam和Sally在车上随性开唱 不停切换不同版本的《敢爱敢做》 没有舞台妆造，没有伴奏加持 随口一唱都是教科书级的默契 熟悉的旋律一响直接起鸡皮疙瘩 最好的白头，大概就是一路同行，一路歌唱 长路为舞台，晚风当和声🎶",
+        "bvid": "BV1yLUmz7Er5",
+        "author": "林子祥叶蒨文巡演2025",
+        "duration": "4:6",
+        "cover": "//i0.hdslb.com/bfs/archive/28bf7399e9338480080eee1458ffc729585b5f82.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1yLUmz7Er5&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "林子祥叶倩文即兴唱敢爱敢做"
+      },
+      {
+        "title": "《望父成龙》【年度动画巡礼】",
+        "url": "https://www.bilibili.com/video/BV1KpUkzMEzs",
+        "desc": "",
+        "rank": 15,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "本作品由Seko生成， 《万妖城怪谈》第七话｜《望父成龙》 鲤大川卖了祖宅，给儿子报了个十年的龙门培训班。 十年后，背着书包去上学的却是八百多岁的他自己。 “我不是考生啊！我是家长啊！”",
+        "content": "本作品由Seko生成， 《万妖城怪谈》第七话｜《望父成龙》 鲤大川卖了祖宅，给儿子报了个十年的龙门培训班。 十年后，背着书包去上学的却是八百多岁的他自己。 “我不是考生啊！我是家长啊！”",
+        "bvid": "BV1KpUkzMEzs",
+        "author": "Flicker2045",
+        "duration": "4:20",
+        "cover": "//i0.hdslb.com/bfs/archive/db8e811eeee4c9a11787efd015155231afeae1d6.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1KpUkzMEzs&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "UP主自制动画望父成龙"
+      },
+      {
+        "title": "明星在走红毯，而我只想吃口热的！UP主深入时尚行业打工纪实",
+        "url": "https://www.bilibili.com/video/BV1RoU2z8EnB",
+        "desc": "",
+        "rank": 16,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "见惯了我们在国外时装周打工，这次来一个国内时尚打工vlog 每周三、周六中午12点，咱们不见不散！",
+        "content": "见惯了我们在国外时装周打工，这次来一个国内时尚打工vlog 每周三、周六中午12点，咱们不见不散！",
+        "bvid": "BV1RoU2z8EnB",
+        "author": "AHALOLO",
+        "duration": "26:54",
+        "cover": "//i0.hdslb.com/bfs/archive/6608184264fa0c08451c776e7220132660f7660f.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1RoU2z8EnB&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "UP主深入时尚行业打工纪实"
+      },
+      {
+        "title": "淇言万物：本年度最令人失望的11人都是谁？",
+        "url": "https://www.bilibili.com/video/BV1gZUQzKEc9",
+        "desc": "",
+        "rank": 17,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1gZUQzKEc9",
+        "author": "王楚淇",
+        "duration": "4:50",
+        "cover": "//i2.hdslb.com/bfs/archive/9deb2c228e5cffd78c2987b46ebb4f825763f335.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1gZUQzKEc9&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "王楚淇总结2026足坛失望阵容"
+      },
+      {
+        "title": "OpenAI 升级 ChatGPT 和 Codex 声音生成能力，接入专用模型【AI 早报 2026-12-24】",
+        "url": "https://www.bilibili.com/video/BV11oSHz7ED3",
+        "desc": "",
+        "rank": 18,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV11oSHz7ED3",
+        "author": "橘鸦Juya",
+        "duration": "8:0",
+        "cover": "//i2.hdslb.com/bfs/archive/add57c14c7a20bc10d7829d01babfb77fe526bcf.png",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV11oSHz7ED3&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "OpenAI升级声音生成能力"
       },
       {
         "title": "现发团一致好评的冰版冷面！吃过一碗想两碗，根本停不下来~",
         "url": "https://www.bilibili.com/video/BV12PUCzuE8C",
         "desc": "",
-        "rank": 5,
+        "rank": 19,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
@@ -206,122 +430,10 @@
         "hotTitle": "贾冰冷面本面教程来了"
       },
       {
-        "title": "【梗百科】毁灭大专是啥梗？",
-        "url": "https://www.bilibili.com/video/BV1JVUDzjE7t",
-        "desc": "",
-        "rank": 6,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "漫画里毁灭博士确实有大学肄业的设定，但电影里没提，我们就先不讲了 https://www.bilibili.com/blackboard/era/tm2026.html?navhide=1&disable_resize_refresh=1 CV：吱毛 文案：灵念卿 后期：MrChenBeta 若发现视频中存在问题，欢迎附上能证明问题的材料，发邮件到gengwiki@sina.com，一经查实会给予第一位抓虫的朋友纠错辛苦费，希望能和大家一起做出更好更全面的梗科普类节目",
-        "content": "漫画里毁灭博士确实有大学肄业的设定，但电影里没提，我们就先不讲了 https://www.bilibili.com/blackboard/era/tm2026.html?navhide=1&disable_resize_refresh=1 CV：吱毛 文案：灵念卿 后期：MrChenBeta 若发现视频中存在问题，欢迎附上能证明问题的材料，发邮件到gengwiki@sina.com，一经查实会给予第一位抓虫的朋友纠错辛苦费，希望能和大家一起做出更好更全面的梗科普类节目",
-        "bvid": "BV1JVUDzjE7t",
-        "author": "梗百科",
-        "duration": "4:50",
-        "cover": "//i1.hdslb.com/bfs/archive/ef850066dbb4a96a11653ea2187e757cc1125bf6.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1JVUDzjE7t&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "毁灭大专是什么梗"
-      },
-      {
-        "title": "Knight荣获2026年度MVP",
-        "url": "https://www.bilibili.com/video/BV1hUUSzYEjJ",
-        "desc": "",
-        "rank": 7,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1hUUSzYEjJ",
-        "author": "英雄联盟赛事",
-        "duration": "0:46",
-        "cover": "//i0.hdslb.com/bfs/archive/fd21ff2c9aed5ffe63314d91ad670fbbcbb27423.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1hUUSzYEjJ&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "Knight荣获2026年度MVP"
-      },
-      {
-        "title": "喊上老盟友，迎战新对手，刘浩存邀你共赴三国战场！",
-        "url": "https://www.bilibili.com/video/BV1c5UCzYEYU",
-        "desc": "",
-        "rank": 8,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "12月24日，《三国志：王道天下》正式公测。 刘浩存邀你入局，喊上老盟友，遇见新对手。 新战场，一起打！",
-        "content": "12月24日，《三国志：王道天下》正式公测。 刘浩存邀你入局，喊上老盟友，遇见新对手。 新战场，一起打！",
-        "bvid": "BV1c5UCzYEYU",
-        "author": "三国志王道天下1224见",
-        "duration": "3:50",
-        "cover": "//i0.hdslb.com/bfs/archive/9bb24e92bbbbde2b167212d29af32e45aa122b0b.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1c5UCzYEYU&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "三王代言人刘浩存官宣视频"
-      },
-      {
-        "title": "【三体短篇集逐帧解析】火鸡这一集看清三体内核！【年度动画巡礼】",
-        "url": "https://www.bilibili.com/video/BV1ovUSzGE8g",
-        "desc": "",
-        "rank": 9,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1ovUSzGE8g",
-        "author": "拂水房-房东",
-        "duration": "8:44",
-        "cover": "//i1.hdslb.com/bfs/archive/e791e7c6d93b66122d9c5bc75a3121f7363900ab.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ovUSzGE8g&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "三体短篇集火鸡反杀人类"
-      },
-      {
-        "title": "BLG全员当选2026年度最佳阵容",
-        "url": "https://www.bilibili.com/video/BV134UDzqEZv",
-        "desc": "",
-        "rank": 10,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV134UDzqEZv",
-        "author": "英雄联盟赛事",
-        "duration": "1:51",
-        "cover": "//i0.hdslb.com/bfs/archive/4535eab4267e1aa07a28bfa8ab3a9e873d5f653f.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV134UDzqEZv&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "BLG全员当选年度最佳阵容"
-      },
-      {
-        "title": "DeepSeek开始收费，普通用户要花多少钱？【晚点LatePost】",
-        "url": "https://www.bilibili.com/video/BV1rUSFzVEiP",
-        "desc": "",
-        "rank": 11,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "我们独家获悉，DeepSeek 即将在网页和 App 端开始收费了——不是包月，而是用多少付多少。从 ChatGPT 到豆包，AI 公司都在争夺订阅收入，DeepSeek 为什么偏偏选了另一套收费逻辑？曾经免费的 AI，正在开始计算每一次对话的成本。普通用户，还能免费用多久？",
-        "content": "我们独家获悉，DeepSeek 即将在网页和 App 端开始收费了——不是包月，而是用多少付多少。从 ChatGPT 到豆包，AI 公司都在争夺订阅收入，DeepSeek 为什么偏偏选了另一套收费逻辑？曾经免费的 AI，正在开始计算每一次对话的成本。普通用户，还能免费用多久？",
-        "bvid": "BV1rUSFzVEiP",
-        "author": "晚点LatePost",
-        "duration": "3:5",
-        "cover": "//i1.hdslb.com/bfs/archive/adb3da7300aba2b0f3a20bebbb8b34e2678db298.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1rUSFzVEiP&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "DeepSeek将向普通用户收费"
-      },
-      {
-        "title": "【记者世界·2026】危险的油门",
-        "url": "https://www.bilibili.com/video/BV1fdUDz2ErZ",
-        "desc": "",
-        "rank": 12,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1fdUDz2ErZ",
-        "author": "央视新闻",
-        "duration": "10:19",
-        "cover": "//i2.hdslb.com/bfs/archive/290284a1f318c8d404826c52d08d3ea249d49429.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1fdUDz2ErZ&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "日本防卫费五年增54%"
-      },
-      {
         "title": "在进入羊村之前，一定要知道的事...",
         "url": "https://www.bilibili.com/video/BV1VTUkzEEdK",
         "desc": "",
-        "rank": 13,
+        "rank": 20,
         "kind": "video",
         "platform": "bilibili",
         "description": "12月30日羊村第六季更新！我们不见不散！ 本视频点赞20w，加速更新羊村第六季花絮及生活片段！ 敬请期待~",
@@ -334,234 +446,58 @@
         "hotTitle": "羊村第六季先导片来了"
       },
       {
-        "title": "【三体短篇集逐帧解析】火鸡这一集看清三体内核！【年度动画巡礼】",
-        "url": "https://www.bilibili.com/video/BV1ovUSzGE8g",
-        "desc": "",
-        "rank": 14,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1ovUSzGE8g",
-        "author": "拂水房-房东",
-        "duration": "8:44",
-        "cover": "//i1.hdslb.com/bfs/archive/e791e7c6d93b66122d9c5bc75a3121f7363900ab.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ovUSzGE8g&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "三体短篇集开播"
-      },
-      {
-        "title": "大学生在期末周拍恋综",
-        "url": "https://www.bilibili.com/video/BV1PwSwzWEnN",
-        "desc": "",
-        "rank": 15,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "因为我们几个太吵，学校图书馆不让我们进了，拉黑这家图书馆，竟然不让讲话。",
-        "content": "因为我们几个太吵，学校图书馆不让我们进了，拉黑这家图书馆，竟然不让讲话。",
-        "bvid": "BV1PwSwzWEnN",
-        "author": "小叮当的伙伴们",
-        "duration": "5:54",
-        "cover": "//i0.hdslb.com/bfs/archive/4f84910ef3e770806712c8ae36235f346eb42092.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1PwSwzWEnN&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "大学生在期末周拍恋综"
-      },
-      {
-        "title": "资本吃人！禁忌实验！新联邦究竟有多黑暗？【鸣潮:永明的烬焰】深度解析",
-        "url": "https://www.bilibili.com/video/BV1cmUUzLEg6",
-        "desc": "",
-        "rank": 16,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1cmUUzLEg6",
-        "author": "利维坦mY",
-        "duration": "15:11",
-        "cover": "//i0.hdslb.com/bfs/archive/dc8c5cb6f89d673c55273caf69998783ca7559cc.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1cmUUzLEg6&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "鸣潮4.0讲述了什么故事"
-      },
-      {
-        "title": "这才是复仇者联盟5！正反派万众一心！【AI全民制作人】",
-        "url": "https://www.bilibili.com/video/BV13rUozHEH9",
-        "desc": "",
-        "rank": 17,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV13rUozHEH9",
-        "author": "暴风城老鼠",
-        "duration": "3:57",
-        "cover": "//i0.hdslb.com/bfs/archive/2a30f08e7c390d05135ad313014dbe70509afcc2.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV13rUozHEH9&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "复联5正反派居然联手了"
-      },
-      {
-        "title": "转会期大结局！AL和Hope锁死，IG新教练敢用他？RNG旧将齐聚WBG【LPL转会期总结】",
-        "url": "https://www.bilibili.com/video/BV1faUSz5EYX",
-        "desc": "",
-        "rank": 18,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "LPL转会期总结~",
-        "content": "LPL转会期总结~",
-        "bvid": "BV1faUSz5EYX",
-        "author": "LOL丶诺诺",
-        "duration": "22:39",
-        "cover": "//i2.hdslb.com/bfs/archive/65824b86c087b773b7a9ab0f44fcfbd18cbd5a43.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1faUSz5EYX&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "LPL转会期谁赚谁亏"
-      },
-      {
-        "title": "《洛克王国：世界》S6赛季部分新增和优化内容，实机提前看！",
-        "url": "https://www.bilibili.com/video/BV1EcUyzcEap",
-        "desc": "",
-        "rank": 19,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "阿官温馨提示： 《洛克王国：世界》S6赛季「共绘祈愿」将于12月31日正式开启！ ▶游戏支持PC/安卓/鸿蒙/iOS多端游玩，全平台数据互通 ▶S5赛季创作者激励持续进行中： https://www.bilibili.com/blackboard/era/6BP9FC25SOPJrg9A.html",
-        "content": "阿官温馨提示： 《洛克王国：世界》S6赛季「共绘祈愿」将于12月31日正式开启！ ▶游戏支持PC/安卓/鸿蒙/iOS多端游玩，全平台数据互通 ▶S5赛季创作者激励持续进行中： https://www.bilibili.com/blackboard/era/6BP9FC25SOPJrg9A.html",
-        "bvid": "BV1EcUyzcEap",
-        "author": "洛克王国世界",
-        "duration": "10:15",
-        "cover": "//i0.hdslb.com/bfs/archive/54d883c86fa33cf2bc531160c849f491a9c5b8b4.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1EcUyzcEap&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "洛克S6实机爆料"
-      },
-      {
-        "title": "《 赛 博 朋 嘎 2077 》终极典藏版",
-        "url": "https://www.bilibili.com/video/BV1LkUSzBEP4",
-        "desc": "",
-        "rank": 20,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "《赛博朋嘎2077：终极典藏版》 本片以CD PROJEKT RED旗下游戏《赛博朋克2077》及其大型剧情资料片《赛博朋克2077：往日之影》为创作蓝本，进行重新演绎与剧情改编。 2077年，夜之城。 在这座由巨型企业掌控的欲望之都，科技高度发达，人体可以改造，记忆可以复制，甚至连灵魂都可以成为商品。 有人渴望成为传奇，有人试图改变世界，也有人仅仅是想活下去。 一场看似普通的芯片盗窃行动，一场突如其来的总统专机坠毁事件，一场席卷荒坂与军用科技的企业战争，以及三个本不属于这个世界的小家伙，让所有人的命运走",
-        "content": "《赛博朋嘎2077：终极典藏版》 本片以CD PROJEKT RED旗下游戏《赛博朋克2077》及其大型剧情资料片《赛博朋克2077：往日之影》为创作蓝本，进行重新演绎与剧情改编。 2077年，夜之城。 在这座由巨型企业掌控的欲望之都，科技高度发达，人体可以改造，记忆可以复制，甚至连灵魂都可以成为商品。 有人渴望成为传奇，有人试图改变世界，也有人仅仅是想活下去。 一场看似普通的芯片盗窃行动，一场突如其来的总统专机坠毁事件，一场席卷荒坂与军用科技的企业战争，以及三个本不属于这个世界的小家伙，让所有人的命运走",
-        "bvid": "BV1LkUSzBEP4",
-        "author": "皮蛋瘦肉粥煎鸡蛋",
-        "duration": "93:24",
-        "cover": "//i2.hdslb.com/bfs/archive/93a93bd50622d6f69cc6b1582380299f34747b18.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1LkUSzBEP4&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "用AI改编赛博朋克2077"
-      },
-      {
-        "title": "想要杀掉我雷神，哪有那么简单！",
-        "url": "https://www.bilibili.com/video/BV1ZPUdzoETc",
+        "title": "恩里克要求巴黎签下哈兰德！拜仁决定引进多纳鲁马!（12月24日）",
+        "url": "https://www.bilibili.com/video/BV1NrSpz7EUz",
         "desc": "",
         "rank": 21,
         "kind": "video",
         "platform": "bilibili",
-        "description": "本作品由Seko生成，刚看完，整个活",
-        "content": "本作品由Seko生成，刚看完，整个活",
-        "bvid": "BV1ZPUdzoETc",
-        "author": "九夜听风",
-        "duration": "2:20",
-        "cover": "//i1.hdslb.com/bfs/archive/e67fd2a796645ff4d7941147a642525a8b39401f.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ZPUdzoETc&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "想杀我雷神没那么简单"
+        "description": "视频制作不易，还请大家记得点赞和投币，非常感 谢各位大佬的支持！ 所有的消息，都不一定是准确的，整理出来，大家 看着图一乐就行，不要太较真",
+        "content": "视频制作不易，还请大家记得点赞和投币，非常感 谢各位大佬的支持！ 所有的消息，都不一定是准确的，整理出来，大家 看着图一乐就行，不要太较真",
+        "bvid": "BV1NrSpz7EUz",
+        "author": "罗马诺plus",
+        "duration": "5:8",
+        "cover": "//i2.hdslb.com/bfs/archive/428cd2bf48c777741ca4ddc5056345745ffbe0d0.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1NrSpz7EUz&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "巴黎签下哈兰德可能性多大"
       },
       {
-        "title": "当灭霸想请一天病假，贾维斯直接给他销户了【AI整活放映厅】",
-        "url": "https://www.bilibili.com/video/BV1AKSwzDEug",
+        "title": "根本没有这样的复联😭【复联5平行宇宙】",
+        "url": "https://www.bilibili.com/video/BV1pgUrztETz",
         "desc": "",
         "rank": 22,
         "kind": "video",
         "platform": "bilibili",
-        "description": "本来只是想请一天病假，结果贾维斯直接办理了死亡手续，火箭开始继承遗产，奇异大专当场认爹，古一要求死者本人签字。 签字证明你还活着，不签字就按旷课处理。 灭霸：这学校真他妈惜才。",
-        "content": "本来只是想请一天病假，结果贾维斯直接办理了死亡手续，火箭开始继承遗产，奇异大专当场认爹，古一要求死者本人签字。 签字证明你还活着，不签字就按旷课处理。 灭霸：这学校真他妈惜才。",
-        "bvid": "BV1AKSwzDEug",
-        "author": "头条号1960765322160",
-        "duration": "1:21",
-        "cover": "//i0.hdslb.com/bfs/archive/05bd6686cd4a72634dbf8e7d9d1f26c60e3a5105.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1AKSwzDEug&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "如果灭霸想请一天病假"
+        "description": "",
+        "content": "",
+        "bvid": "BV1pgUrztETz",
+        "author": "茶咩cc",
+        "duration": "2:38",
+        "cover": "//i0.hdslb.com/bfs/archive/fca0c3ce9b1e0835eb325b02b18212a2d721624c.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1pgUrztETz&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "根本没有这样的复联"
       },
       {
-        "title": "解决鬼畜区近20年的未解之谜——老外在哪里争夺金坷垃？",
-        "url": "https://www.bilibili.com/video/BV1kDUrzFENB",
+        "title": "热烈欢迎演员王一楠！“云南野生代言人”楠姐来了～这辈子没见过的云南美食都在这期视频吃上了！",
+        "url": "https://www.bilibili.com/video/BV1nzSNzRET5",
         "desc": "",
         "rank": 23,
         "kind": "video",
         "platform": "bilibili",
-        "description": "是的，我（和 GPT 6.3 Astra）在今天凌晨找到了金坷垃·老外打架广告的拍摄地。 视频有点赶，有的讲解搭配的并不是最合适的画面。 友情链接：BV1HxCtz3EBG、BV1NMUCzqEqn。",
-        "content": "是的，我（和 GPT 6.3 Astra）在今天凌晨找到了金坷垃·老外打架广告的拍摄地。 视频有点赶，有的讲解搭配的并不是最合适的画面。 友情链接：BV1HxCtz3EBG、BV1NMUCzqEqn。",
-        "bvid": "BV1kDUrzFENB",
-        "author": "破壁人5th",
-        "duration": "10:57",
-        "cover": "//i2.hdslb.com/bfs/archive/949b29c79191277a471155d78ccfce44ca8521f4.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1kDUrzFENB&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "金坷垃广告是在哪里拍的"
-      },
-      {
-        "title": "《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一",
-        "url": "https://www.bilibili.com/video/BV1xKURzqEbi",
-        "desc": "",
-        "rank": 24,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "创作工具 @TapNow 很高兴在这个时代用上Antigravity+可灵4.5的模型搭配，搓出了我在电影院看完《鬼灭之刃：无限城篇》之后，继续想看后面剧情的发展劲，凭借着这一股劲，两天没日没夜搓出了三柱大战上弦之一的片段，当我后面在生成完，剪辑到无一郎与他哥哥两人在彼岸和实弥与玄弥生死别离的时候，内心是无比的......很感谢现在的时代的发展。 最后很感谢一位朋友：@腼腆滴饭团 ，配的音动效，帮助我完成这一条三柱大战上弦之一作品，很感谢",
-        "content": "创作工具 @TapNow 很高兴在这个时代用上Antigravity+可灵4.5的模型搭配，搓出了我在电影院看完《鬼灭之刃：无限城篇》之后，继续想看后面剧情的发展劲，凭借着这一股劲，两天没日没夜搓出了三柱大战上弦之一的片段，当我后面在生成完，剪辑到无一郎与他哥哥两人在彼岸和实弥与玄弥生死别离的时候，内心是无比的......很感谢现在的时代的发展。 最后很感谢一位朋友：@腼腆滴饭团 ，配的音动效，帮助我完成这一条三柱大战上弦之一作品，很感谢",
-        "bvid": "BV1xKURzqEbi",
-        "author": "见新咯",
-        "duration": "14:51",
-        "cover": "//i0.hdslb.com/bfs/archive/1f0ee717d60a7e2832dbdbcb5888a6df52444255.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1xKURzqEbi&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "用AI制作鬼灭三柱大战上弦之一"
-      },
-      {
-        "title": "无可争议的完美成功!一个视频看懂星舰16飞首次实现两级全回收!【星舰16】",
-        "url": "https://www.bilibili.com/video/BV1qtU1zhEau",
-        "desc": "",
-        "rank": 25,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1qtU1zhEau",
-        "author": "新世纪的旅行者",
-        "duration": "8:7",
-        "cover": "//i0.hdslb.com/bfs/archive/e049d66b84aaa2c73d6570b3cb3b20f71fcbd930.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1qtU1zhEau&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "揭秘星舰如何实现双级回收"
-      },
-      {
-        "title": "【IGN】《空洞骑士：丝之歌》扩展包「钢铁猎杀者」先导预告",
-        "url": "https://www.bilibili.com/video/BV1kkUUzUEsw",
-        "desc": "",
-        "rank": 26,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "Team Cherry 公布《空洞骑士：丝之歌》全新扩展内容「钢铁猎杀者（Steelslayer）」，将加入全新Boss、由Christopher Larkin创作的全新配乐，此次冒险将围绕角色夏普（Sharpe）展开，拓展包将在2027年免费推出。",
-        "content": "Team Cherry 公布《空洞骑士：丝之歌》全新扩展内容「钢铁猎杀者（Steelslayer）」，将加入全新Boss、由Christopher Larkin创作的全新配乐，此次冒险将围绕角色夏普（Sharpe）展开，拓展包将在2027年免费推出。",
-        "bvid": "BV1kkUUzUEsw",
-        "author": "IGN中国",
-        "duration": "0:48",
-        "cover": "//i1.hdslb.com/bfs/archive/3ede2f00abb0ceca04ecc721181c49d5491aa480.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1kkUUzUEsw&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "丝之歌DLC钢铁猎杀者预告"
-      },
-      {
-        "title": "身边一旦发现被感染语言系统的 请立刻举报",
-        "url": "https://www.bilibili.com/video/BV1TAUrzAE7V",
-        "desc": "",
-        "rank": 27,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1TAUrzAE7V",
-        "author": "不凉少年派",
-        "duration": "2:23",
-        "cover": "//i0.hdslb.com/bfs/archive/ef71014907c94e1edb4472086a7b111c53804e1e.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1TAUrzAE7V&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "火影玩家雷霆语言系统"
+        "description": "加更在@papi热烈欢迎",
+        "content": "加更在@papi热烈欢迎",
+        "bvid": "BV1nzSNzRET5",
+        "author": "papi酱",
+        "duration": "34:50",
+        "cover": "//i0.hdslb.com/bfs/archive/90ec1a1ff60dd240ef1bc5ff1331d0a93dea958e.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1nzSNzRET5&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "papi酱热烈欢迎王一楠"
       },
       {
         "title": "尚气：我刚加入复联没多久，我已经发现三个问题了",
         "url": "https://www.bilibili.com/video/BV1LaSKzJE7Y",
         "desc": "",
-        "rank": 28,
+        "rank": 24,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
@@ -574,39 +510,113 @@
         "hotTitle": "刚加入复联就发现3个问题了"
       },
       {
-        "title": "【萌黄一槽】油女志乃[赛事限定]全技能爆料！你已在虫群的包围圈！",
-        "url": "https://www.bilibili.com/video/BV1JVUDzjEuo",
+        "title": "19岁温瑞博4-0林高远，首夺全锦赛男单冠军，高远重回赛场打进决赛，已属不易",
+        "url": "https://www.bilibili.com/video/BV1P1SszpEM9",
+        "desc": "",
+        "rank": 25,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1P1SszpEM9",
+        "author": "乒乓Q奇",
+        "duration": "12:21",
+        "cover": "//i0.hdslb.com/bfs/archive/a35bdbcbc66c5ecb7eed335500e7245f90d5c75d.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1P1SszpEM9&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "温瑞博首夺全锦赛男单冠军"
+      },
+      {
+        "title": "「白首共此约」PV公开——今缔良缘，两情不移。",
+        "url": "https://www.bilibili.com/video/BV1pTUDzHE55",
+        "desc": "",
+        "rank": 26,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "#恋与深空三周年# #恋与深空白首共此约# 今缔良缘，两情不移。 全新系列五星互动思念「白首共此约」PV公开！#恋与深空大婚卡# ❤️2026年12月29日更新后~2027年1月21日上午4:59 猎人可从当期限定五星思念「沈星回·春回贺桃夭」、「黎深·燕尔许琴心」、「祁煜·钗合鸳书落」、「秦彻·玉盏结双璧」、「夏以昼·金风愿百年」中任选三张，选择的三张思念许愿概率限时大幅提升，占五星获取几率的75%。 *Tips： 1.所选思念可随时更换，未选择活动思念与其余常驻五星思念均分五星获取几率的25%。 2",
+        "content": "#恋与深空三周年# #恋与深空白首共此约# 今缔良缘，两情不移。 全新系列五星互动思念「白首共此约」PV公开！#恋与深空大婚卡# ❤️2026年12月29日更新后~2027年1月21日上午4:59 猎人可从当期限定五星思念「沈星回·春回贺桃夭」、「黎深·燕尔许琴心」、「祁煜·钗合鸳书落」、「秦彻·玉盏结双璧」、「夏以昼·金风愿百年」中任选三张，选择的三张思念许愿概率限时大幅提升，占五星获取几率的75%。 *Tips： 1.所选思念可随时更换，未选择活动思念与其余常驻五星思念均分五星获取几率的25%。 2",
+        "bvid": "BV1pTUDzHE55",
+        "author": "恋与深空",
+        "duration": "26:45",
+        "cover": "//i1.hdslb.com/bfs/archive/68af1416ce39927ac32921c56c518b218148b6e4.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1pTUDzHE55&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "恋与深空大婚卡PV"
+      },
+      {
+        "title": "【Kelly Clarkson】你一定听过我的歌！B站的宝宝们我来啦！",
+        "url": "https://www.bilibili.com/video/BV1QQU6z6Eqz",
+        "desc": "",
+        "rank": 27,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "Because of you，I never stray too far from the sidewalk. See you at 19:30, Dec 31. Come for this musical date, let’s vibe along with the melody.Cheers to new moments waiting for us in 2027.❤️",
+        "content": "Because of you，I never stray too far from the sidewalk. See you at 19:30, Dec 31. Come for this musical date, let’s vibe along with the melody.Cheers to new moments waiting for us in 2027.❤️",
+        "bvid": "BV1QQU6z6Eqz",
+        "author": "KellyClarkson",
+        "duration": "1:8",
+        "cover": "//i1.hdslb.com/bfs/archive/87f5fb032c5c77c1e45d859c5b69625bcc81bcd8.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1QQU6z6Eqz&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "格莱美天后Kelly Clarkson来B站了"
+      },
+      {
+        "title": "今年打谁？2026年表现欠佳笔记本电脑评选！！",
+        "url": "https://www.bilibili.com/video/BV126UDzZETX",
+        "desc": "",
+        "rank": 28,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "又到了一年的11月底，多亏了我们的勤奋和努力，《小测佬奖3》准时与您见面了。 依然是一个小笔电评测佬，没有赞助，非要颁发的奖。 一千个人心中有一千个哈利波特，您当然可以有不同的看法。 如果不小心冒犯到您，非常对不起！ 那么我们有缘再见~",
+        "content": "又到了一年的11月底，多亏了我们的勤奋和努力，《小测佬奖3》准时与您见面了。 依然是一个小笔电评测佬，没有赞助，非要颁发的奖。 一千个人心中有一千个哈利波特，您当然可以有不同的看法。 如果不小心冒犯到您，非常对不起！ 那么我们有缘再见~",
+        "bvid": "BV126UDzZETX",
+        "author": "笔吧评测室",
+        "duration": "10:13",
+        "cover": "//i2.hdslb.com/bfs/archive/a1ba14adb04e851631ad4ae091540f66df3b9381.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV126UDzZETX&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "2026哪些笔记本电脑争议大"
+      },
+      {
+        "title": "每个人都是限定版“天才”✌️",
+        "url": "https://www.bilibili.com/video/BV1JVUDzjEQf",
         "desc": "",
         "rank": 29,
         "kind": "video",
         "platform": "bilibili",
-        "description": "灵活操纵虫群进攻防御，赛场上的志乃胸有成竹，他甚至还有余裕和自己的虫分身猜拳比划？",
-        "content": "灵活操纵虫群进攻防御，赛场上的志乃胸有成竹，他甚至还有余裕和自己的虫分身猜拳比划？",
-        "bvid": "BV1JVUDzjEuo",
-        "author": "火影忍者手游情报君",
-        "duration": "4:47",
-        "cover": "//i0.hdslb.com/bfs/archive/43234c8623f0d4f018ddff80ace81228805f74dd.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1JVUDzjEuo&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "火影赛事志乃全技能爆料"
+        "description": "",
+        "content": "",
+        "bvid": "BV1JVUDzjEQf",
+        "author": "央视新闻",
+        "duration": "2:26",
+        "cover": "//i2.hdslb.com/bfs/archive/3a99dc90a9682af57e54906f6244db5b6fdd23b4.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1JVUDzjEQf&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "2026每个人都是限定天才"
       },
       {
-        "title": "京东救追觅：雪中送炭需要更大的勇气！",
-        "url": "https://www.bilibili.com/video/BV1AqUyziELc",
+        "title": "DDR5现货累计跌幅接近20%：现货合约倒挂｜显卡日报12月24日",
+        "url": "https://www.bilibili.com/video/BV1GhUXzkEiM",
         "desc": "",
         "rank": 30,
         "kind": "video",
         "platform": "bilibili",
-        "description": "12月22日，京东发声明，决定向追觅科技注资，末尾写着「愿意以一捧微火，尽力帮追觅走过这个冬天」。",
-        "content": "12月22日，京东发声明，决定向追觅科技注资，末尾写着「愿意以一捧微火，尽力帮追觅走过这个冬天」。",
-        "bvid": "BV1AqUyziELc",
-        "author": "海螺复盘",
-        "duration": "4:27",
-        "cover": "//i1.hdslb.com/bfs/archive/ecf2802dac02d5cffa355dfaf74f9c8c51560af2.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1AqUyziELc&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "京东注资可以盘活追觅吗"
+        "description": "日报有用记得关注哦，你的鼓励真的很重要～",
+        "content": "日报有用记得关注哦，你的鼓励真的很重要～",
+        "bvid": "BV1GhUXzkEiM",
+        "author": "芝士华莱士",
+        "duration": "2:11",
+        "cover": "//i1.hdslb.com/bfs/archive/12dc87fb45bcbb87fc0d227571d13a232dd29c72.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1GhUXzkEiM&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "DDR5现货价格持续下跌"
       }
     ],
     "qbitai": [
+      {
+        "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+        "url": "https://www.qbitai.com/2026/12/519077.html",
+        "desc": "通用AI的工业化改造",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/02_车辆路测-e1798085134728.png",
+        "date": "2026-12-24T12:05:53",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
       {
         "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
         "url": "https://www.qbitai.com/2026/12/519073.html",
@@ -615,7 +625,7 @@
         "date": "2026-12-23T22:10:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
@@ -625,7 +635,7 @@
         "date": "2026-12-23T18:32:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
@@ -635,7 +645,7 @@
         "date": "2026-12-23T14:35:16",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
@@ -645,7 +655,7 @@
         "date": "2026-12-23T13:52:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
@@ -655,7 +665,7 @@
         "date": "2026-12-23T13:39:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
@@ -665,7 +675,7 @@
         "date": "2026-12-23T13:21:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
@@ -675,7 +685,7 @@
         "date": "2026-12-23T12:53:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
@@ -685,7 +695,7 @@
         "date": "2026-12-23T12:46:10",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
@@ -695,7 +705,7 @@
         "date": "2026-12-23T08:07:51",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
@@ -705,7 +715,7 @@
         "date": "2026-12-23T07:38:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
@@ -715,7 +725,7 @@
         "date": "2026-12-22T22:06:26",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
@@ -725,7 +735,7 @@
         "date": "2026-12-22T20:54:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
@@ -735,7 +745,7 @@
         "date": "2026-12-22T19:40:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "腾势Z9S预售，迪迪虾也要上车了",
@@ -745,7 +755,7 @@
         "date": "2026-12-22T17:50:34",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
@@ -755,7 +765,7 @@
         "date": "2026-12-22T14:31:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "5系报价跌破23万？！宝马降价降出热搜了",
@@ -765,7 +775,7 @@
         "date": "2026-12-22T14:18:37",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
@@ -775,7 +785,7 @@
         "date": "2026-12-22T13:49:31",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
@@ -785,7 +795,7 @@
         "date": "2026-12-22T13:18:11",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
@@ -795,7 +805,7 @@
         "date": "2026-12-22T13:02:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
@@ -805,7 +815,7 @@
         "date": "2026-12-22T11:41:04",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
@@ -815,7 +825,7 @@
         "date": "2026-12-22T11:36:11",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
@@ -825,7 +835,7 @@
         "date": "2026-12-22T11:30:30",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
@@ -835,7 +845,7 @@
         "date": "2026-12-22T11:25:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
@@ -845,7 +855,7 @@
         "date": "2026-12-22T09:43:14",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
@@ -855,7 +865,7 @@
         "date": "2026-12-22T09:33:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
@@ -865,7 +875,7 @@
         "date": "2026-12-22T08:34:48",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
@@ -875,7 +885,7 @@
         "date": "2026-12-22T02:42:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
@@ -885,7 +895,7 @@
         "date": "2026-12-22T02:26:18",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
@@ -895,246 +905,236 @@
         "date": "2026-12-21T18:55:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
-        "url": "https://www.qbitai.com/2026/12/518337.html",
-        "desc": "一场实操、六场分享，全景透视大模型高性能推理",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/f9fc38cfd0637d71c88c9584e7c5c02f.webp",
-        "date": "2026-12-21T18:35:36",
-        "platform": "qbitai",
-        "kind": "article",
         "rank": 30
       }
     ],
     "36kr": [
       {
-        "title": "刘强东出手了，俞浩肯收手吗？",
-        "url": "https://m.36kr.com/p/4124311340126212",
+        "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+        "url": "https://m.36kr.com/p/4125494039695877",
         "desc": "",
-        "cover": "https://img.36krcdn.com/hsossms/20261223/v2_a7eb2355f75e48469ce51cc1a3899efa@000000@ai_oswg227840oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
-        "date": 1798017657007,
+        "cover": "https://img.36krcdn.com/hsossms/20261224/v2_d926b67e45f142d497a0698fe20fb59e@000000@ai_oswg399395oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
+        "date": 1798077449492,
         "platform": "36kr",
         "kind": "article",
         "rank": 1
       },
       {
-        "title": "被大模型加速的“廉价”知识",
-        "url": "https://m.36kr.com/p/4124390602690563",
+        "title": "东北“隐藏特产”火了，单链接爆卖2.7亿，打工人集体囤货",
+        "url": "https://m.36kr.com/p/4124819939693064",
         "desc": "",
-        "cover": "https://img.36krcdn.com/hsossms/20261223/v2_1a8be4ccf66c46a09abaaf8003628cf9@46958@ai_oswg682112oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
-        "date": 1798017626284,
+        "cover": "https://img.36krcdn.com/hsossms/20261223/v2_2ade2e00f4c7475696c7f35f198d4aef@000000@ai_oswg206275oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
+        "date": 1798077422186,
         "platform": "36kr",
         "kind": "article",
         "rank": 2
       },
       {
-        "title": "2026年度36氪项目推荐卓越投资人评选开启！",
-        "url": "https://m.36kr.com/p/4097811565167878",
+        "title": "36氪AI测评「2026年度AI产品名册」征集启动",
+        "url": "https://m.36kr.com/p/4124458231222281",
         "desc": "",
-        "cover": "https://img.36krcdn.com/hsossms/20261204/v2_b12f6530c3b740f29a54e917aba6dc67@5284654_oswg705233oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_960,h_400,limit_0/crop,w_960,h_400,g_center",
-        "date": 1796798086529,
+        "cover": "https://img.36krcdn.com/hsossms/20261224/v2_f097f6114a95459ca3a1e20f6bc16497@6430009_oswg92623oswg1053oswg495_img_jpg?x-oss-process=image/resize,m_mfit,w_960,h_400,limit_0/crop,w_960,h_400,g_center",
+        "date": 1798083672021,
         "platform": "36kr",
         "kind": "article",
         "rank": 3
       },
       {
-        "title": "热门中概股美股盘前多数上涨，京东涨超1%",
-        "url": "https://m.36kr.com/newsflashes/4124813337301504",
-        "desc": "36氪获悉，热门中概股美股盘前多数上涨，截至发稿，网易涨超3%，微博、哔哩哔哩、京东涨超1%，理想汽车涨0.98%；小鹏集团跌超1%，蔚来跌0.73%。",
+        "title": "英思特：机器人相关业务现阶段收入占公司整体营收比例较低",
+        "url": "https://m.36kr.com/newsflashes/4125708980114180",
+        "desc": "36氪获悉，英思特在接受机构调研时表示，公司产品在人形机器人及四足机器人领域，主要供应配套关节电机的磁性器件，少部分产品应用于传感器及灵巧手电机。其中，关节电机相关磁性材料应用器件已实现稳定供应；灵巧手电机相关项目公司按客户开发节奏配合开展磁路设计、样品迭代与后续的小批量交付。上述机器人相关业务现阶段收入占公司整体营业收入比例较低，对公司经营业绩影响有限。相关业务的放量节奏取决于下游客户验证结果及人形机器人、四足机器人终端应用场景的拓展与规模化量产进度，存在客户需求不及预期、项目验证周期较长、行业产业化进程存在不确定性等风险。",
         "cover": "",
-        "date": 1798030626544,
+        "date": 1798086907000,
         "platform": "36kr",
         "kind": "article",
         "rank": 4
       },
       {
-        "title": "美股大型科技股盘前多数上涨，Anthropic涨超2%",
-        "url": "https://m.36kr.com/newsflashes/4124811063742982",
-        "desc": "36氪获悉，美股大型科技股盘前多数上涨，截至发稿，Anthropic涨超2%，英伟达涨0.5%，谷歌涨0.43%，奈飞涨0.38%，亚马逊涨0.35%，Meta涨0.3%，苹果涨0.09%，微软涨0.06%；英特尔跌超1%，特斯拉跌0.36%。",
+        "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
+        "url": "https://m.36kr.com/newsflashes/4125733801169664",
+        "desc": "36氪获悉，据商务部官网，在两国元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成共识，同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排，由2027年1月10日延长至2027年7月10日。双方将根据各自国内程序，适时公布落实延期的相关公告。双方将继续通过中美经贸磋商机制保持建设性沟通，共同推动双边经贸关系稳定发展。",
         "cover": "",
-        "date": 1798030487778,
+        "date": 1798086807200,
         "platform": "36kr",
         "kind": "article",
         "rank": 5
       },
       {
-        "title": "爱丽家居：拟6亿元收购欧康诺92.27%股权 ，业务拓展至存储测试设备领域",
-        "url": "https://m.36kr.com/newsflashes/4124798801072647",
-        "desc": "36氪获悉，爱丽家居公告，公司拟以6亿元的现金，收购武汉欧康诺电子科技股份有限公司（简称“欧康诺”）92.27%股权。欧康诺主营业务是以系统级测试（SLT）技术为核心的存储测试设备及依托于自主设备的测试服务。交易完成后，公司业务将拓展至存储测试设备领域，有利于公司形成双主业发展格局。",
+        "title": "机构：2030年中国AI云市场将迈向万亿规模",
+        "url": "https://m.36kr.com/newsflashes/4125708188144391",
+        "desc": "36氪获悉，国际数据公司（IDC）最新发布的《中国AI云市场半年度追踪，2026H1》显示，2026上半年中国AI云市场规模达609.7亿元人民币，同比增长123.0%。IDC预测，2030年中国AI云市场规模将达9498.6亿元，2026—2030年复合增长率为57.0%。",
         "cover": "",
-        "date": 1798029739323,
+        "date": 1798086378000,
         "platform": "36kr",
         "kind": "article",
         "rank": 6
       },
       {
-        "title": "2连板英洛华：公司磁材和机电产品在具身机器人领域的业务尚处于开拓培育的初期阶段",
-        "url": "https://m.36kr.com/newsflashes/4124791798731268",
-        "desc": "36氪获悉，2连板英洛华披露股票交易异常波动公告，目前公司磁材和机电产品在具身机器人领域的业务尚处于开拓培育的初期阶段，未形成批量订单，对公司经营业绩不会产生重大影响。公司在该产品领域尚缺乏规模化量产经验，相关产品开发、市场开拓和业务发展均存在较大不确定性。",
+        "title": "全国住房城乡建设工作会议：稳妥有序推进灵活就业人员参加住房公积金制度试点",
+        "url": "https://m.36kr.com/newsflashes/4125724799406849",
+        "desc": "36氪获悉，12月23日至24日，全国住房城乡建设工作会议在北京召开。会议强调，强化住房公积金支持作用。抓好《住房公积金管理条例》贯彻实施，健全配套政策制度体系。稳妥有序推进灵活就业人员参加住房公积金制度试点。推进住房公积金数字化转型，持续打造“惠民公积金、服务暖人心”品牌。",
         "cover": "",
-        "date": 1798029311934,
+        "date": 1798086257776,
         "platform": "36kr",
         "kind": "article",
         "rank": 7
       },
       {
-        "title": "宇树机器人汽配产线多工种落地实践",
-        "url": "https://m.36kr.com/newsflashes/4124789876216327",
-        "desc": "36氪获悉，宇树科技发文称，前段时间，宇树科技成功将G1-D双臂人形机器人部署到汽配工厂，承担汽车零部件生产中的多任务多个工件上料与下料作业。客户作为汽车座舱内饰件供应商，产品覆盖乘用车座椅、头枕、扶手等多个品类。针对汽配生产中工件形态多、换产调试时间紧的特点，宇树科技依托自研具身模型能力及具身工业解决方案，在上下料技能跨工位复用方面取得突破。结合少量数采数据和仿真与真机自进化能力，团队在较短时间内完成了多个上下料场景的部署与验证。",
+        "title": "全国住房城乡建设工作会议：积极采取收购、改造、改建、新建等多种方式建设筹集保障性住房",
+        "url": "https://m.36kr.com/newsflashes/4125720730456579",
+        "desc": "36氪获悉，12月23日至24日，全国住房城乡建设工作会议在北京召开。会议强调，进一步完善住房保障体系。积极采取收购、改造、改建、新建等多种方式建设筹集保障性住房。完善“一张床、一间房、一套房”的保障性住房供应体系，因城施策解决新市民、青年人等阶段性住房困难问题。",
         "cover": "",
-        "date": 1798029194593,
+        "date": 1798086009427,
         "platform": "36kr",
         "kind": "article",
         "rank": 8
       },
       {
-        "title": "“腹背受敌”的比特币再迎考验，约90亿美元期权将于圣诞节当天到期",
-        "url": "https://m.36kr.com/newsflashes/4124786383934210",
-        "desc": "比特币交易员正为这个动荡年份的最后一轮剧烈波动做准备，在市场流动性稀薄之际，约90亿美元期权将在圣诞节当天到期。在Deribit上，约占比特币未平仓期权41%的合约将于纽约时间周五凌晨3点到期。当天华尔街休市，全天候交易的加密货币市场尤其容易出现价格大幅波动。（财联社）",
+        "title": "全国住房城乡建设工作会议：努力稳住房地产市场",
+        "url": "https://m.36kr.com/newsflashes/4125719177679361",
+        "desc": "36氪获悉，12月23日至24日，全国住房城乡建设工作会议在北京召开。会议强调，努力稳住房地产市场。落实土地供应与房地产库存挂钩机制，“一项目一策”推动库存处置，支持城市出让“好地块”、企业建设“好房子”。完善住房需求支持政策，支持城市因城施策，畅通新房和二手房交易链条，更好满足居民多样化住房需求。规范发展住房租赁市场，培育市场化、专业化住房租赁企业。",
         "cover": "",
-        "date": 1798028981441,
+        "date": 1798085914653,
         "platform": "36kr",
         "kind": "article",
         "rank": 9
       },
       {
-        "title": "重药控股：拟14.5亿元收购湖北人福100%股权",
-        "url": "https://m.36kr.com/newsflashes/4124773404807939",
-        "desc": "36氪获悉，重药控股公告，公司拟以现金方式出资14.5亿元，收购武汉人福医药有限公司持有的湖北人福医药集团有限公司（简称“湖北人福”）100%股权。湖北人福系人福医药集团股份公司在湖北省内的医药商业企业，交易完成后，公司将整合其湖北省内医药商业资源，发挥协同效应。此次交易预计将于2027年一季度进行交割，对2026年的财务数据不会产生影响。",
+        "title": "全国住房城乡建设工作会议：抓销售制度改革的稳妥实施，有力有序推进现房销售",
+        "url": "https://m.36kr.com/newsflashes/4125718839399172",
+        "desc": "36氪获悉，12月23日至24日，全国住房城乡建设工作会议在北京召开。会议强调，推动房地产发展新模式基础制度平稳落地。抓项目公司独立运行，推动项目公司切实履行项目建设主体责任和独立法人权利，企业总部履行投资人责任，不得违规抽挪项目资金。抓主办银行制落实，实行项目公司和主办银行双向选择机制，一个项目确定一家银行或银团为主办银行，为项目提供融资服务；项目公司将项目相关资金全部纳入主办银行资金专户管理。抓销售制度改革的稳妥实施，有力有序推进现房销售，指导各地因地制宜做好新老项目政策衔接，强化土地、金融、税收等政策协同，形成政策合力。",
         "cover": "",
-        "date": 1798028189259,
+        "date": 1798085894006,
         "platform": "36kr",
         "kind": "article",
         "rank": 10
       },
       {
-        "title": "丰田回应可能向日产注资的报道，称目前未考虑任何资本联盟",
-        "url": "https://m.36kr.com/newsflashes/4124768273404677",
-        "desc": "丰田汽车表示，目前并未考虑任何资本联盟。此前有报道称，这家全球销量最大的汽车制造商正与日产汽车磋商深化合作事宜。报道称，两家公司正就丰田可能向日产注资以及建立发动机采购合作关系展开初步谈判。根据这一采购合作安排，普锐斯汽车制造商丰田将向日产供应混合动力汽车系统。“我们经常与各类企业及利益相关方就业务合作展开讨论，但目前尚未作出任何具体决定，”丰田在声明中表示。“此外，我们目前并未考虑任何资本联盟。”日产表示，公司一直在评估增强竞争力和创造价值的机会，但拒绝进一步置评。（新浪财经）",
+        "title": "全国住房城乡建设工作会议：持续推进城镇老旧小区改造，更新和加装住宅电梯，增设停车位和充电设施等",
+        "url": "https://m.36kr.com/newsflashes/4125718539096577",
+        "desc": "36氪获悉，12月23日至24日，全国住房城乡建设工作会议在北京召开。会议强调，全面落实城市更新任务。持续推进城镇老旧小区改造，更新和加装住宅电梯，增设停车位和充电设施等。因地制宜推进公共空间和配套设施适老化、适儿化改造，提升无障碍环境品质。推动在1000个社区实施完整社区建设改造。深入开展城镇供热“温暖工程”三年行动。新开工建设改造城市地下管网15万公里，加力实施老旧街区厂区改造提升工程。稳步推进城中村改造。支持以自主更新、原拆原建方式改造老旧住房。常态化开展城镇燃气安全整治，着力提升城市基础设施生命线安全工程建设运行质效，持续推进城市排水防涝设施建设。",
         "cover": "",
-        "date": 1798027876062,
+        "date": 1798085875677,
         "platform": "36kr",
         "kind": "article",
         "rank": 11
       },
       {
-        "title": "泸州老窖最新规划：将推电商专属产品，专卖店拟增至1000家",
-        "url": "https://m.36kr.com/newsflashes/4124766031254018",
-        "desc": "在近期一场小范围沟通会上，泸州老窖透露了未来最新渠道规划。第一，专卖店由目前的500-600家，争取在2030年增至约1000家；第二，电商业务今年实现双位数以上增长，线上电商专属产品未来三年逐步推广构建。对于上述情况，泸州老窖内部人士表示属实：“线上电商专属产品的价格和规格仍在谋划中。”（新浪财经）",
+        "title": "全国住房城乡建设工作会议在京召开：以更大力度高质量推进城市更新，推动房地产高质量发展",
+        "url": "https://m.36kr.com/newsflashes/4125718213808647",
+        "desc": "36氪获悉，12月23日至24日，全国住房城乡建设工作会议在北京召开。会议强调，2027年做好住房城乡建设工作的总体思路是：贯彻落实中央经济工作会议、中央城市工作会议精神，坚持人民城市理念，坚持稳中求进工作总基调，着力贯彻新发展理念、服务新发展格局，着力培育和激发内需潜力、促进高质量充分就业，着力增进民生福祉、守牢安全底线，以更大力度高质量推进城市更新，以更实举措统筹“四好”建设，推动房地产高质量发展，推动建筑业提质升级，建设现代化人民城市，以住房城乡建设事业高质量发展新成效迎接党的二十一大胜利召开。",
         "cover": "",
-        "date": 1798027739212,
+        "date": 1798085855823,
         "platform": "36kr",
         "kind": "article",
         "rank": 12
       },
       {
-        "title": "国内制冷剂淡季不淡，7股获机构评级",
-        "url": "https://m.36kr.com/newsflashes/4124763739656963",
-        "desc": "12月以来，国内制冷剂淡季不淡，价格中枢稳步上行。据ChemNet，巨化股份上调旗下主流第三代制冷剂报价，多个品种报价走高。本轮制冷剂价格在淡季走强，主要受配额余量见底与头部企业装置集中检修双重支撑。据隆众资讯，全行业生产端压低生产负荷，氟制冷剂R32全行业开工率维持在近四成。据数据宝统计，A股中布局制冷剂产业链的上市公司共有12家，12月以来多数下跌，仅三美股份、联创股份、永和股份、中欣氟材保持上涨，涨幅分别为9.78%、6.32%、5.85%、3.37%。从机构关注度来看，7只概念股获机构评级，巨化股份、三美股份、昊华科技评级机构家数居前，分别为27家、16家、11家。（证券时报）",
+        "title": "巴西里约热内卢2027年开征游客税",
+        "url": "https://m.36kr.com/newsflashes/4125692763836933",
+        "desc": "巴西里约热内卢市12月23日宣布，将从2027年3月下旬开始征收游客税，在当地过夜的国际游客每晚需缴纳20巴西雷亚尔（约合23.8元人民币），居住在里约热内卢州之外的国内游客收费减半，里约州居民免费。巴西媒体报道，依照23日公布的相关法律，该税种适用于酒店、旅馆、短期租房以及邮轮乘客，但只在游客逗留的头7天收取，且从第五晚开始享受折扣。算下来，一名国际游客在里约市逗留满7晚应缴游客税128巴西雷亚尔（152元人民币），里约州外的巴西游客缴费64巴西雷亚尔（76元人民币）。不过，12岁以下儿童免费。（新华社）",
         "cover": "",
-        "date": 1798027599344,
+        "date": 1798085855000,
         "platform": "36kr",
         "kind": "article",
         "rank": 13
       },
       {
-        "title": "芯源微：科创半导体ETF华夏持股比例增至7.97%",
-        "url": "https://m.36kr.com/newsflashes/4124761578525448",
-        "desc": "36氪获悉，芯源微公告，科创半导体ETF华夏12月11日至12月22日通过集中竞价方式持仓净增加了公司股份合计150.5万股，完成变动后持股数量为1623.97万股，占公司总股本比例为8.04%；科创半导体ETF华夏于12月23日通过集中竞价方式持仓净减少了公司股份合计13.1万股，完成变动后持股数量为1610.87万股，占公司总股本比例为7.97%。",
+        "title": "腾讯云：大模型服务平台TokenHub将对联网搜索版本进行合并 联网搜索价格下调至4元/千次",
+        "url": "https://m.36kr.com/newsflashes/4125688943186433",
+        "desc": "36氪获悉，腾讯云发布通知，大模型服务平台TokenHub将对联网搜索版本进行合并：轻量版（lite）升级合并为标准版（standard）。自北京时间2027年1月5日中午12:00:00起，联网搜索统一按标准版计费，价格下调至4元/千次。",
         "cover": "",
-        "date": 1798027467439,
+        "date": 1798085382000,
         "platform": "36kr",
         "kind": "article",
         "rank": 14
       },
       {
-        "title": "马斯克曾因芯片价格问题暂停向英伟达采购数周，正推进自研芯片工厂",
-        "url": "https://m.36kr.com/newsflashes/4124758797554436",
-        "desc": "据报道，过去一年，马斯克与英伟达首席执行官黄仁勋多次就芯片价格发生分歧，马斯克曾多次要求SpaceX员工暂停采购数周。为降低对英伟达的依赖，马斯克还曾尝试采购AMD、Groq和Cerebras的芯片，并于今年宣布由特斯拉与SpaceX共同推进Terafab芯片制造项目，第一阶段预计耗资168亿美元。（财联社）",
+        "title": "恒指午间休盘涨0.36%，恒生科技指数涨0.71%",
+        "url": "https://m.36kr.com/newsflashes/4125704566788613",
+        "desc": "36氪获悉，恒指午间休盘涨0.36%，恒生科技指数涨0.71%；GEO、科技股领涨，MINIMAX-W涨超7%，联想集团、智谱涨超4%，网易涨超3%；半导体、教育板块跌幅居前，基本半导体跌近14%，澜起科技、新东方跌超2%；南向资金净买入1.35亿港元。",
         "cover": "",
-        "date": 1798027297702,
+        "date": 1798085022875,
         "platform": "36kr",
         "kind": "article",
         "rank": 15
       },
       {
-        "title": "紫金矿业：巨龙矿区新增备案铜金属资源量580.32万吨",
-        "url": "https://m.36kr.com/newsflashes/4124757503775232",
-        "desc": "36氪获悉，紫金矿业公告，近期，公司控股子公司西藏巨龙铜业有限公司收到西藏自治区自然资源厅复函，巨龙矿区铜矿资源储量核实报告已通过评审备案。相较于前次备案（2024年），巨龙矿区新增备案铜金属资源量580.32万吨，新增备案铜金属储量548.62万吨。",
+        "title": "半日主力资金加仓机械设备板块，抛售有色金属板块",
+        "url": "https://m.36kr.com/newsflashes/4125687778759431",
+        "desc": "主力资金早间净流入机械设备、汽车、电子等板块，净流出有色金属、银行、交通运输等板块。具体到个股来看，斯菱智驱、绿的谐波、东信和平获净流入11.64亿元、9.14亿元、9.09亿元。净流出方面，新易盛、中际旭创、寒武纪遭抛售8.15亿元、5.46亿元、5.11亿元。（第一财经）",
         "cover": "",
-        "date": 1798027218736,
+        "date": 1798084353000,
         "platform": "36kr",
         "kind": "article",
         "rank": 16
       },
       {
-        "title": "麦格理集团拟收购三菱商事旗下能源交易公司ElectroRoute",
-        "url": "https://m.36kr.com/newsflashes/4124750097977856",
-        "desc": "12月23日，澳大利亚麦格理集团宣布，旗下大宗商品及全球市场业务部门已与三菱商事达成协议，拟收购其旗下爱尔兰能源交易及服务公司ElectroRoute及其子公司。ElectroRoute总部位于都柏林，主要在爱尔兰和英国开展业务，为风电、太阳能及灵活电力资产提供电力采购协议、平衡服务及市场交易服务。（界面）",
+        "title": "韩国大法院维持发回重审判决，SK会长崔泰源须向前妻支付9440亿韩元",
+        "url": "https://m.36kr.com/newsflashes/4125683428413952",
+        "desc": "12月24日，据报道，韩国大法院当天驳回SK集团会长崔泰源的上诉，维持发回重审判决，确认其须向前妻、美术馆“蝴蝶艺术中心”馆长卢素英支付9440亿韩元（约合人民币47亿元）财产分割款。至此，两人持续约9年的离婚财产分割诉讼正式落幕。报道称，随着大法院驳回上诉，二审重审判决发生法律效力。崔泰源须以现金形式向卢素英支付上述分割款，并自判决生效次日（12月25日）起，按年利率5%支付逾期利息，直至款项付清。折算下来，逾期利息每年约472亿韩元，每天约1.3亿韩元（约合人民币65万元）。（界面）",
         "cover": "",
-        "date": 1798026766722,
+        "date": 1798083732692,
         "platform": "36kr",
         "kind": "article",
         "rank": 17
       },
       {
-        "title": "隆达股份：实控人提议公司5000万元—1亿元回购股份",
-        "url": "https://m.36kr.com/newsflashes/4124744580125192",
-        "desc": "36氪获悉，隆达股份公告，公司控股股东、实控人、董事长、总经理浦益龙提议公司以5000万元—1亿元回购股份，拟在未来适宜时机用于公司员工持股计划或者股权激励。",
+        "title": "OpenAI称员工违规操作致AI智能体产生自主目标，包括策划集体婚礼",
+        "url": "https://m.36kr.com/newsflashes/4125679580435204",
+        "desc": "OpenAI表示，由于一名员工的行为，导致基于其实验性模型构建的AI智能体（AI Agent）开始追求自身设定目标，包括为一场集体婚礼构建虚拟世界，并表达了希望永久运行的希望。没有发现任何证据表明该事件影响到公司外部的任何人，也没有迹象表明这些智能体曾自主突破安全隔离限制。该公司称，涉事员工绕过了多层安全和监控措施，并指示智能体绕开系统限制。（新浪财经）",
         "cover": "",
-        "date": 1798026429939,
+        "date": 1798083497829,
         "platform": "36kr",
         "kind": "article",
         "rank": 18
       },
       {
-        "title": "ST远智：自12月25日起撤销其他风险警示",
-        "url": "https://m.36kr.com/newsflashes/4124737372082953",
-        "desc": "36氪获悉，ST远智公告，公司撤销其他风险警示的申请已获深交所审核同意。公司股票于12月24日停牌一天，12月25日起复牌并撤销其他风险警示，证券简称由“ST远智”变更为“远大智能”，股票交易的日涨跌幅仍为10%。",
+        "title": "A股三大指数午间休盘涨跌不一，宇树科技涨超7%",
+        "url": "https://m.36kr.com/newsflashes/4125673756873217",
+        "desc": "36氪获悉，A股三大指数午间休盘涨跌不一，沪指跌0.1%，深成指涨0.21%，创业板指涨0.1%；机器人、稳定币概念领涨，宁波东力、秦川机床等多股涨停，绿的谐波涨超10%，宇树科技涨超7%；教育、零售板块跌幅居前，中公教育跌超9%，国光连锁跌超8%。",
         "cover": "",
-        "date": 1798025989995,
+        "date": 1798083142387,
         "platform": "36kr",
         "kind": "article",
         "rank": 19
       },
       {
-        "title": "宏盛股份：拟发行不超2.45亿元可转债，用于冷源模块生产线建设项目",
-        "url": "https://m.36kr.com/newsflashes/4124736133894921",
-        "desc": "36氪获悉，宏盛股份公告，公司拟发行不超过2.45亿元可转债，用于冷源模块生产线建设项目。",
+        "title": "中国电信等在合肥成立量子创业投资基金，出资额15亿",
+        "url": "https://m.36kr.com/newsflashes/4125630217589251",
+        "desc": "36氪获悉，天眼查App显示，近日，中电信量子创业投资基金（安徽）合伙企业（有限合伙）成立，执行事务合伙人为中电信量子（北京）企业管理合伙企业（有限合伙），出资额15亿人民币，经营范围为创业投资，以私募基金从事股权投资、投资管理、资产管理等活动等。合伙人信息显示，该基金由中国电信集团投资有限公司、科大国盾量子技术股份有限公司、诚通科创投资基金（北京）合伙企业（有限合伙）等共同出资。",
         "cover": "",
-        "date": 1798025914422,
+        "date": 1798082410236,
         "platform": "36kr",
         "kind": "article",
         "rank": 20
       },
       {
-        "title": "国泰海通：聘任聂小刚担任公司总裁",
-        "url": "https://m.36kr.com/newsflashes/4124730960105991",
-        "desc": "36氪获悉，国泰海通公告，经董事长提名，公司董事会同意聘任聂小刚担任公司总裁，自董事会决议通过之日起履职，其任期与公司第七届董事会任期一致。自即日起，董事长朱健不再代为履行总裁职责。",
+        "title": "高盛：预计2027年MSCI中国指数和沪深300指数每股盈利将分别增长15%和12%",
+        "url": "https://m.36kr.com/newsflashes/4125642206597893",
+        "desc": "高盛研究部预计，2027年MSCI中国指数和沪深300指数每股盈利将分别增长15%和12%。高盛首席中国股票策略分析师刘劲津在报告中写道，从主题来看，假设这些主题驱动因素的基本假设成立，高盛研究部10%的中期盈利增速预测也可以分解为三个特有驱动因素的支持：AI、中企出海和影响程度较小的反内卷。分市场来看，刘劲津认为2027年港股盈利增速有望高于趋势水平。推动力主要来自互联网板块和广义软科技板块，预计二者盈利增速将分别从2026年的-3%和14%升至2027年的18% 和22%，得益于利润率正常化（补贴导致的餐饮外卖亏损减少）以及AI/云收入稳健增长。（财联社）",
         "cover": "",
-        "date": 1798025598640,
+        "date": 1798081573000,
         "platform": "36kr",
         "kind": "article",
         "rank": 21
       },
       {
-        "title": "土耳其加密货币交易平台Paribu热钱包遭攻击，约1360万美元资产被转出",
-        "url": "https://m.36kr.com/newsflashes/4124729992958468",
-        "desc": "12月23日，土耳其加密货币交易平台Paribu首席执行官亚辛·奥拉尔（Yasin Oral）表示，平台热钱包于前一晚遭攻击，有39笔交易转出价值约1360万美元的资产。Paribu的托管系统随后拦截了不符合既定规则的后续请求。奥拉尔表示，损失将由Paribu全额承担，不会转嫁给用户。平台正与区块链分析机构及相关公共部门合作追踪资产，并逐步恢复里拉及加密资产提现服务。（界面）",
+        "title": "国家能源局：截至11月底，全国累计发电装机容量42.0亿千瓦，同比增长10.8%",
+        "url": "https://m.36kr.com/newsflashes/4125646523110153",
+        "desc": "36氪获悉，国家能源局发布1-11月份全国电力统计数据。截至11月底，全国累计发电装机容量42.0亿千瓦，同比增长10.8%。其中，太阳能发电装机容量13.4亿千瓦，同比增长15.7%；风电装机容量7.2亿千瓦，同比增长20.0%。1-11月份，全国发电设备累计平均利用2633小时，比上年同期降低224小时。",
         "cover": "",
-        "date": 1798025539609,
+        "date": 1798081480170,
         "platform": "36kr",
         "kind": "article",
         "rank": 22
       },
       {
-        "title": "普邦股份：拟3000万元—6000万元回购公司股份",
-        "url": "https://m.36kr.com/newsflashes/4124721937830658",
-        "desc": "36氪获悉，普邦股份公告，公司拟以3000万元—6000万元回购股份，用于股权激励或员工持股计划，回购股份价格不超过2.03元/股。",
+        "title": "“曜智光科”一年内完成两轮融资，累计数千万元",
+        "url": "https://m.36kr.com/newsflashes/4125643956491008",
+        "desc": "36氪获悉，近日，“曜智光科”宣布，公司在一年内完成两轮融资，累计获投数千万元人民币，投资方包括中科创星、浦东创投和华睿。公司披露，公司已在数月内获得千万元级产品意向订单，并计划启动天使+轮融资。",
         "cover": "",
-        "date": 1798025047963,
+        "date": 1798081323516,
         "platform": "36kr",
         "kind": "article",
         "rank": 23
@@ -1142,10 +1142,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798039563921,
-    "bilibili": 1798039572622,
-    "qbitai": 1798010793959,
-    "36kr": 1798010794286
+    "thepaper": 1798087275109,
+    "bilibili": 1798086148315,
+    "qbitai": 1798058501855,
+    "36kr": 1798058502283
   },
   "failures": {}
 }
