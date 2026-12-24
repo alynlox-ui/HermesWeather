@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T05:56:36Z",
-  "liveSourceCount": 4,
+  "updatedAt": "2026-12-24T06:26:24Z",
+  "liveSourceCount": 2,
   "sources": {
     "thepaper": [
       {
@@ -1142,10 +1142,11 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798120564861,
-    "bilibili": 1798120573728,
-    "qbitai": 1798091796516,
-    "36kr": 1798091796941
+    "qbitai": 1798093583826,
+    "36kr": 1798093584207
   },
-  "failures": {}
+  "failures": {
+    "thepaper": "RuntimeError('NewsNow JSON not found')",
+    "bilibili": "RuntimeError('NewsNow JSON not found')"
+  }
 }
