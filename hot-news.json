@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:41:35Z",
+  "updatedAt": "2026-12-23T22:56:29Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+        "url": "https://www.qbitai.com/2026/12/519214.html",
+        "desc": "",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/a3c983bfc1c8c9ebdaf977fb6c2ce8f7.jpeg",
+        "date": "2026-12-24T14:45:06",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
         "url": "https://www.qbitai.com/2026/12/519165.html",
         "desc": "AI办公四强浮出水面。",
@@ -615,7 +625,7 @@
         "date": "2026-12-24T12:46:27",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
@@ -625,7 +635,7 @@
         "date": "2026-12-24T12:05:53",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
@@ -635,7 +645,7 @@
         "date": "2026-12-23T22:10:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
@@ -645,7 +655,7 @@
         "date": "2026-12-23T18:32:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
@@ -655,7 +665,7 @@
         "date": "2026-12-23T14:35:16",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
@@ -665,7 +675,7 @@
         "date": "2026-12-23T13:52:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
@@ -675,7 +685,7 @@
         "date": "2026-12-23T13:39:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
@@ -685,7 +695,7 @@
         "date": "2026-12-23T13:21:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
@@ -695,7 +705,7 @@
         "date": "2026-12-23T12:53:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
@@ -705,7 +715,7 @@
         "date": "2026-12-23T12:46:10",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
@@ -715,7 +725,7 @@
         "date": "2026-12-23T08:07:51",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
@@ -725,7 +735,7 @@
         "date": "2026-12-23T07:38:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
@@ -735,7 +745,7 @@
         "date": "2026-12-22T22:06:26",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
@@ -745,7 +755,7 @@
         "date": "2026-12-22T20:54:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
@@ -755,7 +765,7 @@
         "date": "2026-12-22T19:40:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "腾势Z9S预售，迪迪虾也要上车了",
@@ -765,7 +775,7 @@
         "date": "2026-12-22T17:50:34",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
@@ -775,7 +785,7 @@
         "date": "2026-12-22T14:31:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "5系报价跌破23万？！宝马降价降出热搜了",
@@ -785,7 +795,7 @@
         "date": "2026-12-22T14:18:37",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
@@ -795,7 +805,7 @@
         "date": "2026-12-22T13:49:31",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
@@ -805,7 +815,7 @@
         "date": "2026-12-22T13:18:11",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
@@ -815,7 +825,7 @@
         "date": "2026-12-22T13:02:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
@@ -825,7 +835,7 @@
         "date": "2026-12-22T11:41:04",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
@@ -835,7 +845,7 @@
         "date": "2026-12-22T11:36:11",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
@@ -845,7 +855,7 @@
         "date": "2026-12-22T11:30:30",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
@@ -855,7 +865,7 @@
         "date": "2026-12-22T11:25:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
@@ -865,7 +875,7 @@
         "date": "2026-12-22T09:43:14",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
@@ -875,7 +885,7 @@
         "date": "2026-12-22T09:33:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
@@ -885,7 +895,7 @@
         "date": "2026-12-22T08:34:48",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
@@ -893,16 +903,6 @@
         "desc": "“把AI当外挂换不来生产力”",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/截屏2026-12-22-02.38.16-e1797878626895.png",
         "date": "2026-12-22T02:42:33",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
-        "url": "https://www.qbitai.com/2026/12/518393.html",
-        "desc": "聚焦物理世界感知和本体控制",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/截屏2026-12-21-12.58.13-scaled-e1797877681994.png",
-        "date": "2026-12-22T02:26:18",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -940,6 +940,16 @@
         "rank": 3
       },
       {
+        "title": "中信证券：年末理财赎回压力有望继续缓释",
+        "url": "https://m.36kr.com/newsflashes/4125872315961860",
+        "desc": "36氪获悉，中信证券测算，截至2026年12月22日，银行理财存续规模约34.7万亿元，较11月末下降约6000亿元，接近2023年—2025年12月平均回撤6600亿元的季节性水平，明显小于2022年末赎回潮期间的单月降幅。12月以来债市逐步企稳，理财产品净值有所修复，但年末银行存款考核及资金回表需求仍对规模形成约束。展望年末，理财赎回压力有望继续缓释，预计全年规模或在34.5万亿元左右。",
+        "cover": "",
+        "date": 1798095261472,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 4
+      },
+      {
         "title": "周进军任中国电子科技集团有限公司董事、总经理、党组副书记",
         "url": "https://m.36kr.com/newsflashes/4125859173192201",
         "desc": "36氪获悉，据中国电科消息，12月23日，中国电子科技集团有限公司召开领导班子（扩大）会。受中央组织部领导委托，中央组织部有关干部局负责同志宣布了党中央关于中国电子科技集团有限公司总经理任职的决定：周进军同志任中国电子科技集团有限公司董事、总经理、党组副书记，免去其中国航天科工集团有限公司副总经理、党组成员职务。",
@@ -947,7 +957,7 @@
         "date": 1798094459301,
         "platform": "36kr",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "日本拟将2027财年个人国债发行增至15.5万亿日元",
@@ -957,7 +967,7 @@
         "date": 1798094181855,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "石药集团：戈舍瑞林缓释注射液I期临床试验在中国首个研究中心正式启动",
@@ -967,7 +977,7 @@
         "date": 1798093656727,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "沪深两市成交额超1万亿元",
@@ -977,7 +987,7 @@
         "date": 1798092862883,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "鲁花在松原成立高端食用油公司，注册资本3000万",
@@ -987,7 +997,7 @@
         "date": 1798092196351,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "中央企业资产总额首次突破百万亿元",
@@ -997,7 +1007,7 @@
         "date": 1798092116808,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "机构：原厂扩大供应、加速产品迭代，三星明年有望重返HBM营收第一",
@@ -1007,7 +1017,7 @@
         "date": 1798091609765,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "我国今年实施城市更新项目近4.8万个",
@@ -1017,7 +1027,7 @@
         "date": 1798091455989,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "丁磊卸任网易有道关联公司董事长",
@@ -1027,7 +1037,7 @@
         "date": 1798090911076,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "Bolt正考虑分拆自动驾驶业务部门以吸引投资者",
@@ -1037,7 +1047,7 @@
         "date": 1798090406404,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "2026电影贺岁档票房已超15亿元",
@@ -1047,7 +1057,7 @@
         "date": 1798090153546,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "永泰能源：董事长提议以5000万元-1亿元回购股份",
@@ -1057,7 +1067,7 @@
         "date": 1798089589505,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "美国计划未来13年向欧洲出售450亿美元液化天然气",
@@ -1067,7 +1077,7 @@
         "date": 1798089510142,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "商务部新闻发言人就中美同意吉隆坡经贸磋商联合安排延期发表谈话",
@@ -1077,7 +1087,7 @@
         "date": 1798088624631,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "腾讯混元发布并开源Hy4.1 flash",
@@ -1087,7 +1097,7 @@
         "date": 1798088024000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "软银与SpaceX就Starlink Mobile V2签署协议",
@@ -1097,7 +1107,7 @@
         "date": 1798087595000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "追觅考虑变卖旗下人形机器人公司？魔法原子：正在核查事实",
@@ -1107,7 +1117,7 @@
         "date": 1798087321572,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "英思特：机器人相关业务现阶段收入占公司整体营收比例较低",
@@ -1117,7 +1127,7 @@
         "date": 1798086907000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
@@ -1127,25 +1137,15 @@
         "date": 1798086807200,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "机构：2030年中国AI云市场将迈向万亿规模",
-        "url": "https://m.36kr.com/newsflashes/4125708188144391",
-        "desc": "36氪获悉，国际数据公司（IDC）最新发布的《中国AI云市场半年度追踪，2026H1》显示，2026上半年中国AI云市场规模达609.7亿元人民币，同比增长123.0%。IDC预测，2030年中国AI云市场规模将达9498.6亿元，2026—2030年复合增长率为57.0%。",
-        "cover": "",
-        "date": 1798086378000,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 23
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798094464104,
-    "bilibili": 1798094473143,
-    "qbitai": 1798065695052,
-    "36kr": 1798065695367
+    "thepaper": 1798095364566,
+    "bilibili": 1798094406629,
+    "qbitai": 1798066589101,
+    "36kr": 1798066589413
   },
   "failures": {}
 }
