@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:26:33Z",
+  "updatedAt": "2026-12-24T23:41:35Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -222,19 +222,19 @@
         "hotTitle": "李佳航后悔没要陈赫送的电脑"
       },
       {
-        "title": "项羽断臂重生！赛伊当场看呆了！也不敢自称死神了哈哈！",
-        "url": "https://www.bilibili.com/video/BV1b3SYzmEyK",
+        "title": "项羽VS阿努比斯",
+        "url": "https://www.bilibili.com/video/BV1PGSbzaELT",
         "desc": "",
         "rank": 7,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
         "content": "-",
-        "bvid": "BV1b3SYzmEyK",
-        "author": "神秘漫剪官",
-        "duration": "2:26",
-        "cover": "//i1.hdslb.com/bfs/archive/67b4bf779961c3ea10020af124e1dd02fb509aee.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1b3SYzmEyK&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "bvid": "BV1PGSbzaELT",
+        "author": "想看就看一起看",
+        "duration": "1:56",
+        "cover": "//i1.hdslb.com/bfs/archive/6ad9f14dc2e17653a6a9788c8efad782ef3ffd2e.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1PGSbzaELT&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "镇魂街项羽压制死神"
       },
       {
@@ -608,6 +608,26 @@
     ],
     "qbitai": [
       {
+        "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+        "url": "https://www.qbitai.com/2026/12/519501.html",
+        "desc": "",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/图虫创意-2276685335249420301.jpeg",
+        "date": "2026-12-25T15:33:54",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
+        "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+        "url": "https://www.qbitai.com/2026/12/519486.html",
+        "desc": "Adam之父也差点丢饭碗",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/qbit-44e18ae8-e9df-4898-8a07-b54364aef1f8.jpg",
+        "date": "2026-12-25T15:27:55",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 2
+      },
+      {
         "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
         "url": "https://www.qbitai.com/2026/12/519467.html",
         "desc": "脏数据清洗、网页开发一句话搞定",
@@ -615,7 +635,7 @@
         "date": "2026-12-25T15:24:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 3
       },
       {
         "title": "罕见，马斯克刚收购了一家德国公司",
@@ -625,7 +645,7 @@
         "date": "2026-12-25T14:46:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 4
       },
       {
         "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
@@ -635,7 +655,7 @@
         "date": "2026-12-25T14:04:38",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 5
       },
       {
         "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
@@ -645,7 +665,7 @@
         "date": "2026-12-25T11:44:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 6
       },
       {
         "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
@@ -655,7 +675,7 @@
         "date": "2026-12-25T11:37:53",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 7
       },
       {
         "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -665,7 +685,7 @@
         "date": "2026-12-25T09:13:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 8
       },
       {
         "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
@@ -675,7 +695,7 @@
         "date": "2026-12-24T18:35:52",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 9
       },
       {
         "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
@@ -685,7 +705,7 @@
         "date": "2026-12-24T17:46:28",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 10
       },
       {
         "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
@@ -695,7 +715,7 @@
         "date": "2026-12-24T17:07:01",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 11
       },
       {
         "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
@@ -705,7 +725,7 @@
         "date": "2026-12-24T16:09:12",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 12
       },
       {
         "title": "Claude Code之父自曝已告别命令行",
@@ -715,7 +735,7 @@
         "date": "2026-12-24T15:39:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 13
       },
       {
         "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
@@ -725,7 +745,7 @@
         "date": "2026-12-24T14:59:29",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 14
       },
       {
         "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
@@ -735,7 +755,7 @@
         "date": "2026-12-24T14:45:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
@@ -745,7 +765,7 @@
         "date": "2026-12-24T12:46:27",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
@@ -755,7 +775,7 @@
         "date": "2026-12-24T12:05:53",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
@@ -765,7 +785,7 @@
         "date": "2026-12-23T22:10:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
@@ -775,7 +795,7 @@
         "date": "2026-12-23T18:32:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 19
       },
       {
         "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
@@ -785,7 +805,7 @@
         "date": "2026-12-23T14:35:16",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 20
       },
       {
         "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
@@ -795,7 +815,7 @@
         "date": "2026-12-23T13:52:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 21
       },
       {
         "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
@@ -805,7 +825,7 @@
         "date": "2026-12-23T13:39:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 22
       },
       {
         "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
@@ -815,7 +835,7 @@
         "date": "2026-12-23T13:21:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 23
       },
       {
         "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
@@ -825,7 +845,7 @@
         "date": "2026-12-23T12:53:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 24
       },
       {
         "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
@@ -835,7 +855,7 @@
         "date": "2026-12-23T12:46:10",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 25
       },
       {
         "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
@@ -845,7 +865,7 @@
         "date": "2026-12-23T08:07:51",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 26
       },
       {
         "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
@@ -855,7 +875,7 @@
         "date": "2026-12-23T07:38:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 27
       },
       {
         "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
@@ -865,7 +885,7 @@
         "date": "2026-12-22T22:06:26",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 28
       },
       {
         "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
@@ -875,7 +895,7 @@
         "date": "2026-12-22T20:54:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 29
       },
       {
         "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
@@ -883,26 +903,6 @@
         "desc": "WALL-B具身通用模型撑起复杂任务",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/998fa4e6b8c39d535d54b9ae2eebdad8.webp",
         "date": "2026-12-22T19:40:54",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 28
-      },
-      {
-        "title": "腾势Z9S预售，迪迪虾也要上车了",
-        "url": "https://www.qbitai.com/2026/12/518830.html",
-        "desc": "纯电续航1100km",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/123.jpg",
-        "date": "2026-12-22T17:50:34",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
-        "url": "https://www.qbitai.com/2026/12/518786.html",
-        "desc": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/62e96aaa20a78ee3242d7c9afee2fe74.webp",
-        "date": "2026-12-22T14:31:15",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -940,6 +940,16 @@
         "rank": 3
       },
       {
+        "title": "MiniMax在腾讯上单日创建沙箱峰值超千万个",
+        "url": "https://m.36kr.com/newsflashes/4127326426503938",
+        "desc": "36氪获悉，腾讯云通过官方公众号介绍与MiniMax在大模型研发领域的最新合作进展。腾讯云表示，过去一年，随着MiniMax从M2.5一路迭代至M4，其在腾讯云上单日创建的沙箱峰值已超千万个；同时，Agent Runtime围绕MiniMax的后训练需求累计完成了20余项功能创新。",
+        "cover": "",
+        "date": 1798184013336,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 4
+      },
+      {
         "title": "招商银行：不存在客户信息泄露的情况",
         "url": "https://m.36kr.com/newsflashes/4127303194794760",
         "desc": "36氪获悉，招商银行发布声明称：近日，个别账号在境外网络平台发布有人贩卖所谓招行客户信息的情况。经核查，网传信息与我行真实客户信息不符。我行郑重声明，不存在客户信息泄露的情况。对于相关违法违规行为，我行保留追究相关人员法律责任的权利。我行一直以来高度重视客户信息安全，按照国家有关法律和规定，制定了严格的客户信息管理制度，并配套了相关系统和操作流程确保客户信息安全，防范以任何形式泄露客户信息的行为。",
@@ -947,7 +957,7 @@
         "date": 1798182595385,
         "platform": "36kr",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "荷兰法院下令Meta立即在当地停售智能眼镜，涉及隐私与AI训练争议",
@@ -957,7 +967,7 @@
         "date": 1798182471297,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "A股三大指数集体收跌，全市场超4700股飘绿",
@@ -967,7 +977,7 @@
         "date": 1798182093199,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "东航长三角空铁联运服务站正式启用",
@@ -977,7 +987,7 @@
         "date": 1798181636854,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "俞敏洪卸任东方甄选法定代表人",
@@ -987,7 +997,7 @@
         "date": 1798181352191,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "冲刺量产，小鹏机器人加码人才布局，2027年研发团队预计破千人",
@@ -997,7 +1007,7 @@
         "date": 1798180869773,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "软银搁置AI数据中心子公司SB Energy上市计划",
@@ -1007,7 +1017,7 @@
         "date": 1798179689636,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "韩国海关旅客申报网站遭黑客攻击，约86万人个人信息疑似泄露",
@@ -1017,7 +1027,7 @@
         "date": 1798179404734,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "宇树科技王兴兴新公司名叫芯生创新",
@@ -1027,7 +1037,7 @@
         "date": 1798179286172,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "特斯拉柏林工厂拟增聘数千员工，为Cybercab生产做准备",
@@ -1037,7 +1047,7 @@
         "date": 1798178935848,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "沪深两市成交额突破1万亿，较上一日此时放量超200亿",
@@ -1047,7 +1057,7 @@
         "date": 1798178858376,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "小米旗下上海融资租赁公司增资至12亿",
@@ -1057,7 +1067,7 @@
         "date": 1798178034145,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "欧态推出CGM专属芯片曜戟Solaris",
@@ -1067,7 +1077,7 @@
         "date": 1798177840995,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "“深汇保”落地深圳：已有超2.5万家企业领取保单",
@@ -1077,7 +1087,7 @@
         "date": 1798177674076,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "高盛：AI通胀影响或明年见顶，存储价格2028年明显回落",
@@ -1087,7 +1097,7 @@
         "date": 1798177541684,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "信维通信：高端MLCC仍处于供不应求的状态",
@@ -1097,7 +1107,7 @@
         "date": 1798177357300,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "集运指数欧线期货连续主力合约日内跌6%",
@@ -1107,7 +1117,7 @@
         "date": 1798176815169,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "贝恩资本与LINE雅虎拟提高每股价格至3850日元，收购日本价格比较网站Kakaku.com",
@@ -1117,7 +1127,7 @@
         "date": 1798176690846,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "泰国11月贸易逆差扩大至148亿美元，上年同期为27.3亿美元",
@@ -1127,25 +1137,15 @@
         "date": 1798176628140,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "日本政府数字厅系统遭未经授权访问，约30万人的个人信息或泄露",
-        "url": "https://m.36kr.com/newsflashes/4127202819889924",
-        "desc": "12月25日，日本数字厅表示，旗下使用“个人编号门户”（Mynaportal）的在线申请系统遭未经授权访问，约30万人的个人信息可能泄露，包括姓名、地址、电子邮箱及电话号码，部分申请人的个人编号和银行账户号码也可能受到影响。其中，约9000人的个人编号、约1.1万人的银行账户号码存在泄露风险。目前尚未发现相关信息被滥用造成二次损害。受事件影响，部分在线申请服务已暂停，数字厅计划于2027年1月尽快恢复服务。（界面）",
-        "cover": "",
-        "date": 1798176468987,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 23
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798183564980,
-    "bilibili": 1798183573619,
-    "qbitai": 1798154792968,
-    "36kr": 1798154793346
+    "thepaper": 1798184464650,
+    "bilibili": 1798183382937,
+    "qbitai": 1798155695002,
+    "36kr": 1798155695430
   },
   "failures": {}
 }
