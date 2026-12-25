@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:56:35Z",
+  "updatedAt": "2026-12-24T22:11:33Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -350,19 +350,19 @@
         "hotTitle": "用AI制作咒术回战真结局"
       },
       {
-        "title": "锐评BLG官宣Bin续约两年：现代最强上单！国产上单之光！",
-        "url": "https://www.bilibili.com/video/BV1ByStzSEBN",
+        "title": "BLG能否第二冠?！——s17觉皇测电竞，blg战队2027年运势预测",
+        "url": "https://www.bilibili.com/video/BV1kRUCzNEcU",
         "desc": "",
         "rank": 15,
         "kind": "video",
         "platform": "bilibili",
-        "description": "求求你给个三连吧！！！",
-        "content": "求求你给个三连吧！！！",
-        "bvid": "BV1ByStzSEBN",
-        "author": "喵仙人ovo",
-        "duration": "4:52",
-        "cover": "//i2.hdslb.com/bfs/archive/f83e2e3de40880e7a6c5595bd64dfdbbac60e389.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ByStzSEBN&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "传统文化向的电竞预测，类似于节气的经验科学，并非封建迷信，希望大家能够正确看待【命运】这一说法",
+        "content": "传统文化向的电竞预测，类似于节气的经验科学，并非封建迷信，希望大家能够正确看待【命运】这一说法",
+        "bvid": "BV1kRUCzNEcU",
+        "author": "觉皇山下住",
+        "duration": "10:38",
+        "cover": "//i1.hdslb.com/bfs/archive/2fa32ff9f5e4b06a73248378f6a0737d58fa70ba.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1kRUCzNEcU&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "BLG官宣Bin续约两年"
       },
       {
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+        "url": "https://www.qbitai.com/2026/12/519436.html",
+        "desc": "模型、MCP、Agent三大网关合一",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/0fe278ded30903a939021b8f76961b9d.webp",
+        "date": "2026-12-25T14:04:38",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
         "url": "https://www.qbitai.com/2026/12/519396.html",
         "desc": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
@@ -615,7 +625,7 @@
         "date": "2026-12-25T11:44:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
@@ -625,7 +635,7 @@
         "date": "2026-12-25T11:37:53",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -635,7 +645,7 @@
         "date": "2026-12-25T09:13:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
@@ -645,7 +655,7 @@
         "date": "2026-12-24T18:35:52",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
@@ -655,7 +665,7 @@
         "date": "2026-12-24T17:46:28",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
@@ -665,7 +675,7 @@
         "date": "2026-12-24T17:07:01",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
@@ -675,7 +685,7 @@
         "date": "2026-12-24T16:09:12",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "Claude Code之父自曝已告别命令行",
@@ -685,7 +695,7 @@
         "date": "2026-12-24T15:39:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
@@ -695,7 +705,7 @@
         "date": "2026-12-24T14:59:29",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
@@ -705,7 +715,7 @@
         "date": "2026-12-24T14:45:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
@@ -715,7 +725,7 @@
         "date": "2026-12-24T12:46:27",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
@@ -725,7 +735,7 @@
         "date": "2026-12-24T12:05:53",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
@@ -735,7 +745,7 @@
         "date": "2026-12-23T22:10:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
@@ -745,7 +755,7 @@
         "date": "2026-12-23T18:32:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
@@ -755,7 +765,7 @@
         "date": "2026-12-23T14:35:16",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
@@ -765,7 +775,7 @@
         "date": "2026-12-23T13:52:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
@@ -775,7 +785,7 @@
         "date": "2026-12-23T13:39:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
@@ -785,7 +795,7 @@
         "date": "2026-12-23T13:21:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
@@ -795,7 +805,7 @@
         "date": "2026-12-23T12:53:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
@@ -805,7 +815,7 @@
         "date": "2026-12-23T12:46:10",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
@@ -815,7 +825,7 @@
         "date": "2026-12-23T08:07:51",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
@@ -825,7 +835,7 @@
         "date": "2026-12-23T07:38:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
@@ -835,7 +845,7 @@
         "date": "2026-12-22T22:06:26",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
@@ -845,7 +855,7 @@
         "date": "2026-12-22T20:54:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
@@ -855,7 +865,7 @@
         "date": "2026-12-22T19:40:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "腾势Z9S预售，迪迪虾也要上车了",
@@ -865,7 +875,7 @@
         "date": "2026-12-22T17:50:34",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
@@ -875,7 +885,7 @@
         "date": "2026-12-22T14:31:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "5系报价跌破23万？！宝马降价降出热搜了",
@@ -885,7 +895,7 @@
         "date": "2026-12-22T14:18:37",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
@@ -893,16 +903,6 @@
         "desc": "Token 用得起，也用得放心",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/5189c88cf1b60d5ee18029d4540a6f10.jpeg",
         "date": "2026-12-22T13:49:31",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-        "url": "https://www.qbitai.com/2026/12/518752.html",
-        "desc": "本来只是查个小漏洞，结果一路追到了1996年",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/屏幕截图-2026-12-22-131719-e1797916684359.png",
-        "date": "2026-12-22T13:18:11",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -940,6 +940,26 @@
         "rank": 3
       },
       {
+        "title": "特斯拉柏林工厂拟增聘数千员工，为Cybercab生产做准备",
+        "url": "https://m.36kr.com/newsflashes/4127243236940550",
+        "desc": "据特斯拉柏林超级工厂经理安德烈·蒂里格（André Thierig）近日透露，特斯拉计划在该厂增聘数千名员工，以扩大其“Cybercab”自动驾驶出租车的产能。在上周日的一次采访中，蒂里格表示，他“相当肯定”该工厂还需要增聘“数以千计”的员工，尽管具体人数尚未确定。（新浪财经）",
+        "cover": "",
+        "date": 1798178935848,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 4
+      },
+      {
+        "title": "沪深两市成交额突破1万亿，较上一日此时放量超200亿",
+        "url": "https://m.36kr.com/newsflashes/4127241967639303",
+        "desc": "36氪获悉，沪深两市成交额突破1万亿，较上一日此时放量超200亿。",
+        "cover": "",
+        "date": 1798178858376,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
         "title": "小米旗下上海融资租赁公司增资至12亿",
         "url": "https://m.36kr.com/newsflashes/4127228463438592",
         "desc": "36氪获悉，天眼查App显示，近日，上海小米融资租赁有限公司发生工商变更，岳凯卸任法定代表人，由李承惟接任。同时，注册资本由8亿人民币增至12亿人民币，增幅50%。该公司成立于2018年11月，经营范围包括融资租赁业务、租赁业务、向国内外购买租赁财产等，由小米金融（香港）有限公司全资持股。",
@@ -947,7 +967,7 @@
         "date": 1798178034145,
         "platform": "36kr",
         "kind": "article",
-        "rank": 4
+        "rank": 6
       },
       {
         "title": "欧态推出CGM专属芯片曜戟Solaris",
@@ -957,7 +977,7 @@
         "date": 1798177840995,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 7
       },
       {
         "title": "“深汇保”落地深圳：已有超2.5万家企业领取保单",
@@ -967,7 +987,7 @@
         "date": 1798177674076,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 8
       },
       {
         "title": "高盛：AI通胀影响或明年见顶，存储价格2028年明显回落",
@@ -977,7 +997,7 @@
         "date": 1798177541684,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 9
       },
       {
         "title": "信维通信：高端MLCC仍处于供不应求的状态",
@@ -987,7 +1007,7 @@
         "date": 1798177357300,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 10
       },
       {
         "title": "集运指数欧线期货连续主力合约日内跌6%",
@@ -997,7 +1017,7 @@
         "date": 1798176815169,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 11
       },
       {
         "title": "贝恩资本与LINE雅虎拟提高每股价格至3850日元，收购日本价格比较网站Kakaku.com",
@@ -1007,7 +1027,7 @@
         "date": 1798176690846,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 12
       },
       {
         "title": "泰国11月贸易逆差扩大至148亿美元，上年同期为27.3亿美元",
@@ -1017,7 +1037,7 @@
         "date": 1798176628140,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 13
       },
       {
         "title": "日本政府数字厅系统遭未经授权访问，约30万人的个人信息或泄露",
@@ -1027,7 +1047,7 @@
         "date": 1798176468987,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 14
       },
       {
         "title": "机构：预计Chiplet将逐步成为网络通信ASIC的重要设计方向",
@@ -1037,7 +1057,7 @@
         "date": 1798175937288,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "土耳其飞马航空决议为6架空客A321neo飞机安排融资，预计2027年交付",
@@ -1047,7 +1067,7 @@
         "date": 1798175889459,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "“深海一号”船起航，执行中国大洋101航次科学考察任务",
@@ -1057,7 +1077,7 @@
         "date": 1798175847643,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "科创50指数跌幅扩大至3%",
@@ -1067,7 +1087,7 @@
         "date": 1798175559376,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "科创50指数跌幅扩大至3%",
@@ -1077,7 +1097,7 @@
         "date": 1798175464965,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 19
       },
       {
         "title": "稀土板块迎多重利好，24只概念股获3家及以上机构评级",
@@ -1087,7 +1107,7 @@
         "date": 1798174951111,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 20
       },
       {
         "title": "上海：因地制宜发展林下经济、露营经济、宠物经济等新业态",
@@ -1097,7 +1117,7 @@
         "date": 1798174248128,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 21
       },
       {
         "title": "上海：到2030年底，全市和美乡村建设覆盖率达到60%左右",
@@ -1107,7 +1127,7 @@
         "date": 1798174213300,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 22
       },
       {
         "title": "ADNOC L&S 拟斥资5.25亿美元收购四艘超大型气体运输船",
@@ -1117,35 +1137,15 @@
         "date": 1798174148372,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "华为nova 17 View由龙旗科技代工",
-        "url": "https://m.36kr.com/newsflashes/4127164347357703",
-        "desc": "据媒体报道，华为nova 17 View发布在即，从供应链人士处获悉，“该机由龙旗科技独家代工，屏幕由深天马供应，首批规模预计为100万至200万台。”（界面）",
-        "cover": "",
-        "date": 1798174120810,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "OPPO A7 Ultra正式发布",
-        "url": "https://m.36kr.com/newsflashes/4127154672245248",
-        "desc": "36氪获悉，OPPO A7 Ultra正式发布，12月26日正式开售，售价3299元起。据介绍，OPPO A7 Ultra配备OPPO史上最大的12000mAh大容量电池。",
-        "cover": "",
-        "date": 1798173530288,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 23
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798178165154,
-    "bilibili": 1798178174442,
-    "qbitai": 1798149395072,
-    "36kr": 1798149395461
+    "thepaper": 1798179064542,
+    "bilibili": 1798177971795,
+    "qbitai": 1798150293678,
+    "36kr": 1798150293920
   },
   "failures": {}
 }
