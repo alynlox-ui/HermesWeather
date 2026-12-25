@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:41:33Z",
+  "updatedAt": "2026-12-24T19:56:30Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -126,19 +126,19 @@
     ],
     "bilibili": [
       {
-        "title": "彩排花絮：舞美曝光？鞠婧祎花海里演唱，绝美舞台彩排抢先看～【2026最美的夜 bilibili跨年晚会】",
-        "url": "https://www.bilibili.com/video/BV17AStzUEN4",
+        "title": "许飞的跨年彩排路透来袭",
+        "url": "https://www.bilibili.com/video/BV1bFSbzzE6L",
         "desc": "",
         "rank": 1,
         "kind": "video",
         "platform": "bilibili",
-        "description": "2026最美的夜 bilibili跨年晚会",
-        "content": "2026最美的夜 bilibili跨年晚会",
-        "bvid": "BV17AStzUEN4",
-        "author": "哔哩哔哩晚会",
-        "duration": "1:16",
-        "cover": "//i1.hdslb.com/bfs/archive/0a640dc0fc1e84f779a749710ce03397cf516448.png",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV17AStzUEN4&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "“宝北”站姐前线来报！许飞的跨年彩排路透来袭。她身着军绿外套叠穿牛仔露面，墨镜一戴，沉浸式排练，只为呈现最好的舞台！12月31日北京卫视跨年超创之夜，锁定开播！",
+        "content": "“宝北”站姐前线来报！许飞的跨年彩排路透来袭。她身着军绿外套叠穿牛仔露面，墨镜一戴，沉浸式排练，只为呈现最好的舞台！12月31日北京卫视跨年超创之夜，锁定开播！",
+        "bvid": "BV1bFSbzzE6L",
+        "author": "北京卫视",
+        "duration": "0:27",
+        "cover": "//i0.hdslb.com/bfs/archive/9c2f4b377b95ab75b90d7e6e4ff3692fe60dbe4b.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1bFSbzzE6L&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "鞠婧祎B站跨年晚会彩排"
       },
       {
@@ -174,19 +174,19 @@
         "hotTitle": "Anthropic被曝买中国生物实验数据"
       },
       {
-        "title": "项羽断臂重生！赛伊当场看呆了！也不敢自称死神了哈哈！",
-        "url": "https://www.bilibili.com/video/BV1b3SYzmEyK",
+        "title": "项羽VS阿努比斯",
+        "url": "https://www.bilibili.com/video/BV1PGSbzaELT",
         "desc": "",
         "rank": 4,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
         "content": "-",
-        "bvid": "BV1b3SYzmEyK",
-        "author": "神秘漫剪官",
-        "duration": "2:26",
-        "cover": "//i1.hdslb.com/bfs/archive/67b4bf779961c3ea10020af124e1dd02fb509aee.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1b3SYzmEyK&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "bvid": "BV1PGSbzaELT",
+        "author": "想看就看一起看",
+        "duration": "1:56",
+        "cover": "//i1.hdslb.com/bfs/archive/6ad9f14dc2e17653a6a9788c8efad782ef3ffd2e.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1PGSbzaELT&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "镇魂街项羽压制死神"
       },
       {
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+        "url": "https://www.qbitai.com/2026/12/519396.html",
+        "desc": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/d9da147b1b8344f1c6473f34d14140af.png",
+        "date": "2026-12-25T11:44:33",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
         "url": "https://www.qbitai.com/2026/12/519374.html",
         "desc": "方言也没问题",
@@ -615,7 +625,7 @@
         "date": "2026-12-25T11:37:53",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -625,7 +635,7 @@
         "date": "2026-12-25T09:13:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
@@ -635,7 +645,7 @@
         "date": "2026-12-24T18:35:52",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
@@ -645,7 +655,7 @@
         "date": "2026-12-24T17:46:28",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
@@ -655,7 +665,7 @@
         "date": "2026-12-24T17:07:01",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
@@ -665,7 +675,7 @@
         "date": "2026-12-24T16:09:12",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "Claude Code之父自曝已告别命令行",
@@ -675,7 +685,7 @@
         "date": "2026-12-24T15:39:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
@@ -685,7 +695,7 @@
         "date": "2026-12-24T14:59:29",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
@@ -695,7 +705,7 @@
         "date": "2026-12-24T14:45:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
@@ -705,7 +715,7 @@
         "date": "2026-12-24T12:46:27",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
@@ -715,7 +725,7 @@
         "date": "2026-12-24T12:05:53",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
@@ -725,7 +735,7 @@
         "date": "2026-12-23T22:10:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
@@ -735,7 +745,7 @@
         "date": "2026-12-23T18:32:35",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
@@ -745,7 +755,7 @@
         "date": "2026-12-23T14:35:16",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
@@ -755,7 +765,7 @@
         "date": "2026-12-23T13:52:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
@@ -765,7 +775,7 @@
         "date": "2026-12-23T13:39:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
@@ -775,7 +785,7 @@
         "date": "2026-12-23T13:21:23",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
@@ -785,7 +795,7 @@
         "date": "2026-12-23T12:53:46",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
@@ -795,7 +805,7 @@
         "date": "2026-12-23T12:46:10",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
@@ -805,7 +815,7 @@
         "date": "2026-12-23T08:07:51",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
@@ -815,7 +825,7 @@
         "date": "2026-12-23T07:38:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
@@ -825,7 +835,7 @@
         "date": "2026-12-22T22:06:26",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
@@ -835,7 +845,7 @@
         "date": "2026-12-22T20:54:47",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
@@ -845,7 +855,7 @@
         "date": "2026-12-22T19:40:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "腾势Z9S预售，迪迪虾也要上车了",
@@ -855,7 +865,7 @@
         "date": "2026-12-22T17:50:34",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
@@ -865,7 +875,7 @@
         "date": "2026-12-22T14:31:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "5系报价跌破23万？！宝马降价降出热搜了",
@@ -875,7 +885,7 @@
         "date": "2026-12-22T14:18:37",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
@@ -885,7 +895,7 @@
         "date": "2026-12-22T13:49:31",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
@@ -895,36 +905,26 @@
         "date": "2026-12-22T13:18:11",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
-        "url": "https://www.qbitai.com/2026/12/518730.html",
-        "desc": "奥特曼&达里奥专属小情歌笑拉了",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/3422501d-519c-4345-9f08-6c216a6bd875-e1797915682613.png",
-        "date": "2026-12-22T13:02:17",
-        "platform": "qbitai",
-        "kind": "article",
         "rank": 30
       }
     ],
     "36kr": [
+      {
+        "title": "吴永辉离职，字节会迎来一场谷歌式逆袭吗？",
+        "url": "https://m.36kr.com/p/4127023044862465",
+        "desc": "",
+        "cover": "https://img.36krcdn.com/hsossms/20261225/v2_5308cfcd5c7c459dbed6b0be2f7609cb@1743780481@ai_oswg923979oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
+        "date": 1798170821028,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 1
+      },
       {
         "title": "大厂集体关停Agent：AI智能体开始淘汰赛",
         "url": "https://m.36kr.com/p/4126520917091072",
         "desc": "",
         "cover": "https://img.36krcdn.com/hsossms/20261225/v2_0c778f1cc21e46d7b4b2b59dbf07ab8d@1743780481@ai_oswg959590oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:960:400:960:400:q70.jpg",
         "date": 1798162446325,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 1
-      },
-      {
-        "title": "京东抄底「救追觅」，价格50亿",
-        "url": "https://m.36kr.com/p/4124877276877568",
-        "desc": "",
-        "cover": "https://img.36krcdn.com/hsossms/20261223/v2_cc55b9672e3f45b58a081dcba8929a4c@5748245_oswg374742oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_960,h_400,limit_0/crop,w_960,h_400,g_center",
-        "date": 1798109035001,
         "platform": "36kr",
         "kind": "article",
         "rank": 2
@@ -940,6 +940,46 @@
         "rank": 3
       },
       {
+        "title": "南方电网、许继电气等在广东成立新科技公司，注册资本3亿",
+        "url": "https://m.36kr.com/newsflashes/4127109274130953",
+        "desc": "36氪获悉，天眼查App显示，近日，广东南数智网科技有限公司成立，法定代表人为程凌森，注册资本3亿人民币，经营范围包括工程和技术研究和试验发展、输配电及控制设备制造、智能输配电及控制设备销售等。股东信息显示，该公司由南方电网数字电网集团有限公司、许继电气股份有限公司、佛山市投资控股集团有限公司分别持股51%、44%、5%。",
+        "cover": "",
+        "date": 1798170759407,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 4
+      },
+      {
+        "title": "全国财政工作会议：2027年财政政策更加积极有效",
+        "url": "https://m.36kr.com/newsflashes/4127105562286593",
+        "desc": "36氪获悉，据财政部消息，12月24日至25日，全国财政工作会议在北京召开。会议指出，2027年财政政策更加积极有效，既要持续用力，用好用足政策空间，加强年度间政策衔接，保持适当支出强度；更要突出提效，精准发力、协同施策、强化管理，使政策效果更好、资金效益更高。要扩大支出规模，对经济增长形成有力支撑。合理分配新增地方政府债务限额，债券资金使用更加聚焦。加强财政金融协同，放大财政资金乘数效应。优化支出结构，倾斜支持惠民生、保安全、增后劲等重点领域。加大对地方转移支付力度，多措并举增强地方自主财力和统筹能力。",
+        "cover": "",
+        "date": 1798170532854,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "半日主力资金加仓非银金融板块，抛售电子板块",
+        "url": "https://m.36kr.com/newsflashes/4127101899774726",
+        "desc": "主力资金早间净流入非银金融、有色金属等板块，净流出电子、传媒等板块。具体到个股来看，秦川机床、启明星辰、盛和资源获净流入10.86亿元、9.89亿元、9.00亿元。净流出方面，瑞芯微、常山北明、寒武纪遭抛售9.77亿元、6.62亿元、6.25亿元。（第一财经）",
+        "cover": "",
+        "date": 1798170309312,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
+        "title": "全国财政工作会议：2027年要大力提振居民消费和民间投资，优化实施财政金融协同促内需政策",
+        "url": "https://m.36kr.com/newsflashes/4127100527024896",
+        "desc": "36氪获悉，据财政部消息，12月24日至25日，全国财政工作会议在北京召开。会议要求，2027年要加强财政宏观调控，支持扩大内需、畅通循环。大力提振居民消费和民间投资，优化实施财政金融协同促内需政策。提高政府投资效益，强化对“六张网”、“两重”等重点领域的支持，合理加快资金支出进度，尽快形成实物工作量。",
+        "cover": "",
+        "date": 1798170225526,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 7
+      },
+      {
         "title": "A股三大指数午间休盘集体下跌，大金融板块走强",
         "url": "https://m.36kr.com/newsflashes/4127089293974019",
         "desc": "36氪获悉，A股三大指数午间休盘集体下跌，沪指跌0.42%，深成指跌1.14%，创业板指跌1.52%；教育、传媒、通信设备板块下挫，龙版传媒跌超9%，杰普特跌超8%，科德教育跌超7%；大金融、港口板块走强，盐田港涨超4%，中国人保涨超3%，农业银行、瑞达期货涨超2%。",
@@ -947,7 +987,7 @@
         "date": 1798169539915,
         "platform": "36kr",
         "kind": "article",
-        "rank": 4
+        "rank": 8
       },
       {
         "title": "三井住友金融集团计划向Yes Bank注资至多4000亿印度卢比",
@@ -957,7 +997,7 @@
         "date": 1798168877707,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 9
       },
       {
         "title": "长亭科技变更为股份公司",
@@ -967,7 +1007,7 @@
         "date": 1798168737031,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 10
       },
       {
         "title": "建元信托接手威马汽车旗下苏州零部件公司",
@@ -977,7 +1017,7 @@
         "date": 1798168401539,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 11
       },
       {
         "title": "NAND闪存现货价格两周内下跌约20%",
@@ -987,7 +1027,7 @@
         "date": 1798167920370,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 12
       },
       {
         "title": "创业板指、深证成指均跌超1%",
@@ -997,7 +1037,7 @@
         "date": 1798167482285,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 13
       },
       {
         "title": "三星电子Exynos 2700处理器已量产，NPU能效最高提升50%",
@@ -1007,7 +1047,7 @@
         "date": 1798166973261,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 14
       },
       {
         "title": "广东省教育发展“十五五”规划：前瞻布局具身智能、量子科技等前沿未来学科",
@@ -1017,7 +1057,7 @@
         "date": 1798166818110,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 15
       },
       {
         "title": "消息称娃哈哈下沙基地将于12月28日复工",
@@ -1027,7 +1067,7 @@
         "date": 1798166653202,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 16
       },
       {
         "title": "宇树科技旗下杭州机器人公司增资至2650万",
@@ -1037,7 +1077,7 @@
         "date": 1798166589519,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 17
       },
       {
         "title": "小鹏集团副总裁：此次高管减持港股所得资金用于参与小鹏机器人业务相关股份认购",
@@ -1047,7 +1087,7 @@
         "date": 1798166534046,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 18
       },
       {
         "title": "日本2027财年拟减少两年期国债发行规模，增加面向散户的发行额",
@@ -1057,7 +1097,7 @@
         "date": 1798166062608,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 19
       },
       {
         "title": "迈时光电拟投超17亿元扩产旋光片，瞄准AI光互连",
@@ -1067,7 +1107,7 @@
         "date": 1798165800547,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 20
       },
       {
         "title": "全日空将从2028年起为波音787机队配备星链，提供免费机上高速Wi-Fi",
@@ -1077,7 +1117,7 @@
         "date": 1798165271042,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 21
       },
       {
         "title": "软银暂停SB Energy上市计划，5000亿美元美国数据中心项目融资面临考验",
@@ -1087,7 +1127,7 @@
         "date": 1798165099951,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 22
       },
       {
         "title": "无忧传媒在广东横琴成立新公司，注册资本1亿",
@@ -1097,55 +1137,15 @@
         "date": 1798164439789,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
-      },
-      {
-        "title": "央行上海总部：11月长三角地区人民币存款增加2467亿元",
-        "url": "https://m.36kr.com/newsflashes/4127003060427525",
-        "desc": "36氪获悉，央行上海总部发布2026年11月长三角地区货币信贷运行情况。11月末，长三角地区本外币各项存款余额93.1万亿元，同比增长7.9%。其中，人民币存款余额90.03万亿元，同比增长8%；外币存款余额4580亿美元，同比增长12.2%。11月，长三角地区人民币存款增加2467亿元，同比多增76亿元。其中，住户部门存款增加5026亿元，同比多增3266亿元；非金融企业存款减少29亿元，同比多减759亿元；财政性存款减少353亿元，同比少减1369亿元；非银行业金融机构存款减少1936亿元，同比多减2921亿元。外币存款减少50亿美元，同比多减80亿美元。",
-        "cover": "",
-        "date": 1798164276637,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 20
-      },
-      {
-        "title": "华强北存储价格震荡，有商家称电脑比去年低点贵1000元",
-        "url": "https://m.36kr.com/newsflashes/4126995316759043",
-        "desc": "存储颗粒现货价格松动，华强北台式机内存条和固态硬盘近期则陷入价格震荡。12月24日走访深圳华强北了解到，近期存储产品价格震荡明显，本月前十多天价格有所下滑，最近几日又开始小幅抬头。商家难以准确预测接下来的价格走势，但在消费级市场，存储产品确实告别了前期的“涨涨不休”。即便如此，存储仍未回到去年的价格低点。有商家称，现在装一台办公电脑，价格还是会比去年的价格低点贵1000元左右。（第一财经）",
-        "cover": "",
-        "date": 1798163804001,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "国家算力互联互通区域（福建）节点启动试运行",
-        "url": "https://m.36kr.com/newsflashes/4126984225724936",
-        "desc": "12月23日，国家算力互联互通区域（福建）节点（以下简称“福建节点”）在福建省“人工智能+信息通信”创新发展交流活动上正式启动试运行。功能建设方面，依托六大核心模块，福建节点已实现通算、智算、超算等异构算力资源的统一接入与管理，稳步推进标识注册、供需匹配等环节联调测试，逐步打通算力交易流程，具备省内算力互通、跨省协同调度能力。网络连接方面，五向时延圈建设取得阶段性成效，闽台直连时延低至3.496毫秒。（福建日报）",
-        "cover": "",
-        "date": 1798163127058,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "A股三大指数集体低开，新股N羲禾涨超263%",
-        "url": "https://m.36kr.com/newsflashes/4126967421459208",
-        "desc": "36氪获悉，A股三大指数集体低开，沪指低开0.16%，深成指低开0.29%，创业板指低开0.54%；新股N羲禾开盘涨超263%；教育、半导体、黄金板块跌幅居前，中公教育跌停，沐曦股份跌超2%，赤峰黄金跌超1%；稀土、油气、汽车零部件板块走强，广东鸿图涨停，中国稀土涨超3%，统一股份涨超1%。",
-        "cover": "",
-        "date": 1798162101407,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 23
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798170064405,
-    "bilibili": 1798170072870,
-    "qbitai": 1798141293224,
-    "36kr": 1798141293826
+    "thepaper": 1798170964998,
+    "bilibili": 1798169700362,
+    "qbitai": 1798142190347,
+    "36kr": 1798142190756
   },
   "failures": {}
 }
