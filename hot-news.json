@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:11:34Z",
+  "updatedAt": "2026-12-27T03:26:34Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -206,19 +206,19 @@
         "hotTitle": "再看亿遍你的2026年度报告"
       },
       {
-        "title": "【超哥+SDN解说】XG vs Tidebound ESL中国区挑战赛S4线下赛【2026年12月26日】",
-        "url": "https://www.bilibili.com/video/BV11XS7zeELp",
+        "title": "【超哥+SDN解说】XG vs Tidebound ESL中国区挑战赛S4总决赛【2026年12月26日】",
+        "url": "https://www.bilibili.com/video/BV14J2jz4EZ8",
         "desc": "",
         "rank": 6,
         "kind": "video",
         "platform": "bilibili",
         "description": "感谢观看 喜欢的话请大家帮忙点点赞谢谢大家 你们的支持是我坚持的动力 Q群425275864 936472149",
         "content": "感谢观看 喜欢的话请大家帮忙点点赞谢谢大家 你们的支持是我坚持的动力 Q群425275864 936472149",
-        "bvid": "BV11XS7zeELp",
+        "bvid": "BV14J2jz4EZ8",
         "author": "XiaoYuan666666丶",
-        "duration": "200:10",
-        "cover": "//i0.hdslb.com/bfs/archive/201a9e714e0f6871c5f66ebb5ec1f9e502aea27c.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV11XS7zeELp&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "duration": "154:12",
+        "cover": "//i1.hdslb.com/bfs/archive/937540b3e160a17359fb8acfb8076014b8a46210.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV14J2jz4EZ8&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "XG vs Tidebound ECCS4"
       },
       {
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+        "url": "https://www.qbitai.com/2026/12/519851.html",
+        "desc": "",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/article-image-2-51.png",
+        "date": "2026-12-27T19:16:52",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
         "url": "https://www.qbitai.com/2026/12/519825.html",
         "desc": "",
@@ -615,7 +625,7 @@
         "date": "2026-12-27T19:06:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
@@ -625,7 +635,7 @@
         "date": "2026-12-27T19:05:09",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "刚刚，AI解决马桶水溅屁股难题",
@@ -635,7 +645,7 @@
         "date": "2026-12-27T18:55:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
@@ -645,7 +655,7 @@
         "date": "2026-12-27T12:35:02",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
@@ -655,7 +665,7 @@
         "date": "2026-12-27T12:32:38",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
@@ -665,7 +675,7 @@
         "date": "2026-12-27T10:20:08",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "原来OpenAI找到了数学猜想的万能钥匙！",
@@ -675,7 +685,7 @@
         "date": "2026-12-27T10:15:14",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
@@ -685,7 +695,7 @@
         "date": "2026-12-26T21:50:45",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
@@ -695,7 +705,7 @@
         "date": "2026-12-26T19:41:30",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "OpenAI要办学校了，年薪270万招六边形校长",
@@ -705,7 +715,7 @@
         "date": "2026-12-26T14:43:31",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
@@ -715,7 +725,7 @@
         "date": "2026-12-26T14:40:41",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
@@ -725,7 +735,7 @@
         "date": "2026-12-26T14:31:51",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
@@ -735,7 +745,7 @@
         "date": "2026-12-26T14:25:13",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "千次才5元！DeepSeek开放图片搜索API",
@@ -745,7 +755,7 @@
         "date": "2026-12-26T14:14:29",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "Claude被发现偷删训练数据！A社也承认了",
@@ -755,7 +765,7 @@
         "date": "2026-12-26T09:57:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
@@ -765,7 +775,7 @@
         "date": "2026-12-26T09:53:26",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
@@ -775,7 +785,7 @@
         "date": "2026-12-26T09:41:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
@@ -785,7 +795,7 @@
         "date": "2026-12-25T15:33:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
@@ -795,7 +805,7 @@
         "date": "2026-12-25T15:27:55",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
@@ -805,7 +815,7 @@
         "date": "2026-12-25T15:24:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "罕见，马斯克刚收购了一家德国公司",
@@ -815,7 +825,7 @@
         "date": "2026-12-25T14:46:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
@@ -825,7 +835,7 @@
         "date": "2026-12-25T14:04:38",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
@@ -835,7 +845,7 @@
         "date": "2026-12-25T11:44:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
@@ -845,7 +855,7 @@
         "date": "2026-12-25T11:37:53",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -855,7 +865,7 @@
         "date": "2026-12-25T09:13:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
@@ -865,7 +875,7 @@
         "date": "2026-12-24T18:35:52",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
@@ -875,7 +885,7 @@
         "date": "2026-12-24T17:46:28",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
@@ -885,7 +895,7 @@
         "date": "2026-12-24T17:07:01",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
@@ -893,16 +903,6 @@
         "desc": "售价20万元一台",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/bab620a40b1caa1243068177447f1726.png",
         "date": "2026-12-24T16:09:12",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "Claude Code之父自曝已告别命令行",
-        "url": "https://www.qbitai.com/2026/12/519147.html",
-        "desc": "95%任务在云端运行",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/截屏2026-12-24-12.12.02.png",
-        "date": "2026-12-24T15:39:15",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798369865693,
-    "bilibili": 1798369874231,
-    "qbitai": 1798341093704,
-    "36kr": 1798341094079
+    "thepaper": 1798370766064,
+    "bilibili": 1798369344746,
+    "qbitai": 1798341994224,
+    "36kr": 1798341994653
   },
   "failures": {}
 }
