@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:26:36Z",
+  "updatedAt": "2026-12-26T22:41:35Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -64,8 +64,8 @@
         "rank": 10
       },
       {
-        "title": "高盛：今年存储芯片价格暴涨300%，明年电脑价格再涨10%",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34795608",
+        "title": "澎湃回声｜换新燃气表违规收费，四川梓潼已向545户退费45万余元",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34796281",
         "desc": "",
         "rank": 11
       },
@@ -76,50 +76,50 @@
         "rank": 12
       },
       {
+        "title": "高盛：今年存储芯片价格暴涨300%，明年电脑价格再涨10%",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34795608",
+        "desc": "",
+        "rank": 13
+      },
+      {
+        "title": "气候资讯｜12月全球前沿气候科学研究&极端天气气候事件",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34753332",
+        "desc": "",
+        "rank": 14
+      },
+      {
         "title": "做好元旦春节期间正风肃纪工作，中纪委印发通知",
         "url": "https://www.thepaper.cn/newsDetail_forward_34793046",
         "desc": "",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "我国日均Token调用量突破1200万亿",
         "url": "https://www.thepaper.cn/newsDetail_forward_34794324",
         "desc": "",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "上海领导干部学习贯彻党的二十届五中全会精神专题研讨班开班，张国清作专题报告",
         "url": "https://www.thepaper.cn/newsDetail_forward_34793441",
         "desc": "",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "李在明：韩国启动核潜艇建造程序",
         "url": "https://www.thepaper.cn/newsDetail_forward_34792587",
         "desc": "",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "网友建议软件著作权登记应区分AI参与程度，湖南省工信厅：值得深入研究",
         "url": "https://www.thepaper.cn/newsDetail_forward_34721534",
         "desc": "",
-        "rank": 17
-      },
-      {
-        "title": "暴雨袭击刚果（金）首都已致115人死亡，厄尔尼诺加剧洪灾风险",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34791891",
-        "desc": "",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "澎湃评论年终策划︱笨拙如草木，也能穿越“功利”的泥沼",
         "url": "https://www.thepaper.cn/newsDetail_forward_34791490",
-        "desc": "",
-        "rank": 19
-      },
-      {
-        "title": "2026年度AI相关思想事件盘点：技术繁荣，文化沉沦？",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34730185",
         "desc": "",
         "rank": 20
       }
@@ -158,10 +158,26 @@
         "hotTitle": "Anthropic销毁扫描851吨书"
       },
       {
+        "title": "2027冬季日剧导视",
+        "url": "https://www.bilibili.com/video/BV1yRS7zAEuh",
+        "desc": "",
+        "rank": 3,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1yRS7zAEuh",
+        "author": "shhowever",
+        "duration": "10:32",
+        "cover": "//i1.hdslb.com/bfs/archive/6787a0bd35a90e7bc2707de966cd857cccf8682f.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1yRS7zAEuh&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "国产动画冬季导视上线"
+      },
+      {
         "title": "人工队刚证伪终极L猜想，AI队就击破了上位成果",
         "url": "https://www.bilibili.com/video/BV1wK2Lz7EPH",
         "desc": "",
-        "rank": 3,
+        "rank": 4,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
@@ -174,35 +190,19 @@
         "hotTitle": "AI攻破终极L猜想的上位成果"
       },
       {
-        "title": "数学开启大占坑时代！越来越多人宣称攻克P=NP等重大难题！先上车后补票！",
-        "url": "https://www.bilibili.com/video/BV1Rp2LzvEX6",
-        "desc": "",
-        "rank": 4,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1Rp2LzvEX6",
-        "author": "钰子一",
-        "duration": "4:38",
-        "cover": "//i2.hdslb.com/bfs/archive/05f066ffc52d485a194b59b49bffa9f4c05f7dc8.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Rp2LzvEX6&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "如何看数学领域的占坑行为"
-      },
-      {
-        "title": "2026我的舰船蓝图培养年度报告",
-        "url": "https://www.bilibili.com/video/BV1FP23zAEdN",
+        "title": "【2026年度报告】2026b站年度报告怎么看，？入口在哪？",
+        "url": "https://www.bilibili.com/video/BV1kQUazqESU",
         "desc": "",
         "rank": 5,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1FP23zAEdN",
-        "author": "金星翎_GR",
-        "duration": "1:9",
-        "cover": "//i2.hdslb.com/bfs/archive/247c4a95b311a7d412def6828d898449ae799d71.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1FP23zAEdN&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "点这个链接就行 https://k.jmda.cc/9DVtPxL?ddn=1&disable_resize_refresh=1&msource=topshare_loading&navhide=1&unique_k=prRjCJx&share_source=copy&share_medium=android&bbid=BF815505-F8EA-B327-397F-15238E4AEFD935778infoc&ts=1797578335537",
+        "content": "点这个链接就行 https://k.jmda.cc/9DVtPxL?ddn=1&disable_resize_refresh=1&msource=topshare_loading&navhide=1&unique_k=prRjCJx&share_source=copy&share_medium=android&bbid=BF815505-F8EA-B327-397F-15238E4AEFD935778infoc&ts=1797578335537",
+        "bvid": "BV1kQUazqESU",
+        "author": "锦曦JxYj",
+        "duration": "0:12",
+        "cover": "//i2.hdslb.com/bfs/archive/73d5b1d094b10ecee3b81b06fb86892f2f0db12d.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1kQUazqESU&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "再看亿遍你的2026年度报告"
       },
       {
@@ -222,218 +222,58 @@
         "hotTitle": "多家中国公司抵制Anthropic"
       },
       {
-        "title": "【Bilibili Toy】GPT-6.3 做的拆楼游戏能玩了！我负责拆楼，她负责拆台",
-        "url": "https://www.bilibili.com/video/BV14GShzuEiW",
+        "title": "BLG彩排路透！这次同台的“老朋友”是谁？【2026B站跨年晚会】",
+        "url": "https://www.bilibili.com/video/BV1C7SJzKEoZ",
         "desc": "",
         "rank": 7,
         "kind": "video",
         "platform": "bilibili",
-        "description": "🔨 Bilibili Toy《一锤超人》正式上线！ 👉 https://www.bilibili.com/toy/onehammer/index.html?open_mode=1 之前好多小伙伴问什么时候能玩，正好B站推出了Toy，于是GPT-6.3搓了个网页版。 不用下载，手机电脑都能玩。 🔨 自由沙盒——看哪里不顺眼就砸哪里。 ⏱️ 拆楼竞速——看看你能用多长时间拆掉一栋楼。 🏆 竞速排行榜——手机、电脑独立排名。 这次还特意邀请了游戏的开发者GPT-6.3，亲自为大家解说。 现在我有点后",
-        "content": "🔨 Bilibili Toy《一锤超人》正式上线！ 👉 https://www.bilibili.com/toy/onehammer/index.html?open_mode=1 之前好多小伙伴问什么时候能玩，正好B站推出了Toy，于是GPT-6.3搓了个网页版。 不用下载，手机电脑都能玩。 🔨 自由沙盒——看哪里不顺眼就砸哪里。 ⏱️ 拆楼竞速——看看你能用多长时间拆掉一栋楼。 🏆 竞速排行榜——手机、电脑独立排名。 这次还特意邀请了游戏的开发者GPT-6.3，亲自为大家解说。 现在我有点后",
-        "bvid": "BV14GShzuEiW",
-        "author": "明天就发布",
-        "duration": "3:1",
-        "cover": "//i2.hdslb.com/bfs/archive/ad819a834bdf3e1ae96cf30fd0b60fce260883d8.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV14GShzuEiW&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "UP主用GPT-6.3做拆楼游戏"
+        "description": "",
+        "content": "",
+        "bvid": "BV1C7SJzKEoZ",
+        "author": "哔哩哔哩晚会",
+        "duration": "1:44",
+        "cover": "//i0.hdslb.com/bfs/archive/d104251d147d7aac4cf7e38b3891db9f3daefe68.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1C7SJzKEoZ&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "BLG在B站跨晚会和谁同台"
       },
       {
-        "title": "【丸丸】哈利·波特2026剧版 vs 2001影版逐镜对比｜S01E02",
-        "url": "https://www.bilibili.com/video/BV1gnSEzLEpc",
+        "title": "大尊想用拜魂巫法吸了秦牧的魂魄！结果秦牧不是真名，吸收失败，反而遭到反噬，只能灰溜溜的走了！",
+        "url": "https://www.bilibili.com/video/BV1zQ2Lz1EB9",
         "desc": "",
         "rank": 8,
         "kind": "video",
         "platform": "bilibili",
-        "description": "大家友好观看，不要吵架Orz",
-        "content": "大家友好观看，不要吵架Orz",
-        "bvid": "BV1gnSEzLEpc",
-        "author": "丸丸玉玉",
-        "duration": "35:37",
-        "cover": "//i1.hdslb.com/bfs/archive/e8772c6931649c49f53738183fcb018f393b9f2c.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1gnSEzLEpc&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "剧版vs影版哈利波特逐镜对比"
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1zQ2Lz1EB9",
+        "author": "凡途牧歌",
+        "duration": "1:40",
+        "cover": "//i0.hdslb.com/bfs/archive/4cead1aff04e4d301ab03fcd01f3aee0c4571478.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1zQ2Lz1EB9&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "大尊搜魂秦牧遭反噬"
       },
       {
-        "title": "超级进化！弗拉格狂砍41分15助攻创造历史！",
-        "url": "https://www.bilibili.com/video/BV16Q2Lz1EQw",
+        "title": "一晚6位数！亚洲最贵酒店套房居然在印度？300年前真王宫，墙壁贴满18K金箔，体验印度王室的一天！",
+        "url": "https://www.bilibili.com/video/BV1b3SYzmE6n",
         "desc": "",
         "rank": 9,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV16Q2Lz1EQw",
-        "author": "NBA",
-        "duration": "2:29",
-        "cover": "//i2.hdslb.com/bfs/archive/02a9406adf6b726f3fcf33763ec505d05259e7ed.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV16Q2Lz1EQw&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "弗拉格狂砍41分15助攻"
-      },
-      {
-        "title": "给帮助我的俄罗斯一家人寄礼物，他们收到后很开心",
-        "url": "https://www.bilibili.com/video/BV1xSS7ziE44",
-        "desc": "",
-        "rank": 10,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1xSS7ziE44",
-        "author": "拉宏桑",
-        "duration": "3:29",
-        "cover": "//i0.hdslb.com/bfs/archive/6c89daad22fde2f1d27257c95dc4cdcbcef11b11.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1xSS7ziE44&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "拉宏桑给俄罗斯朋友送年度礼物了"
-      },
-      {
-        "title": "『超かぐやメシ！』动画化决定！",
-        "url": "https://www.bilibili.com/video/BV1DfSjz6EvK",
-        "desc": "",
-        "rank": 11,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "2026 年剧场公映，累计动员 185 万人次、票房 36.8 亿日元 的电影《超辉夜姬！》。作为描绘其衍生的全新原创故事、正在 WEB 漫画厂牌「ビビビコミック（Bibibi Comic）」连载、话题热度“超”级爆棚的《超かぐやメシ！》，如今也火速迎来动画化！ 为纪念动画化，公开了全新录制的「动画化决定纪念 PV」： 辉夜 CV 夏吉优子、酒寄彩叶 CV 永濑安娜、月见八千代 CV 早见沙织 时隔 8000 年重新找回味觉，第一口想吃什么？辉夜吃啊吃啊根本停不下来！由电影《超辉夜姬！》团队献上，描绘",
-        "content": "2026 年剧场公映，累计动员 185 万人次、票房 36.8 亿日元 的电影《超辉夜姬！》。作为描绘其衍生的全新原创故事、正在 WEB 漫画厂牌「ビビビコミック（Bibibi Comic）」连载、话题热度“超”级爆棚的《超かぐやメシ！》，如今也火速迎来动画化！ 为纪念动画化，公开了全新录制的「动画化决定纪念 PV」： 辉夜 CV 夏吉优子、酒寄彩叶 CV 永濑安娜、月见八千代 CV 早见沙织 时隔 8000 年重新找回味觉，第一口想吃什么？辉夜吃啊吃啊根本停不下来！由电影《超辉夜姬！》团队献上，描绘",
-        "bvid": "BV1DfSjz6EvK",
-        "author": "超辉夜姬官方",
-        "duration": "0:21",
-        "cover": "//i2.hdslb.com/bfs/archive/4a1631caade8ecc4a7d4fe8b4c6d0f2807058e74.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1DfSjz6EvK&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "超辉夜姬衍生漫动画化决定"
-      },
-      {
-        "title": "许飞终于独美，厉娜最后还在甩锅，大女主结局我爽了！最感动我的是飞萌！【后会友期01】",
-        "url": "https://www.bilibili.com/video/BV19sS3zbEMu",
-        "desc": "",
-        "rank": 12,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "离开了假朋友，真朋友在身边，怎么不是爽文。 想不到吧，进行一个深夜更新，今天尝试了打码，来的晚啦！",
-        "content": "离开了假朋友，真朋友在身边，怎么不是爽文。 想不到吧，进行一个深夜更新，今天尝试了打码，来的晚啦！",
-        "bvid": "BV19sS3zbEMu",
-        "author": "T酱哟",
-        "duration": "23:1",
-        "cover": "//i2.hdslb.com/bfs/archive/a9abb06d602a128593eae0cd15f9660c732c321b.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV19sS3zbEMu&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "许飞做选择前独自弹唱忘不了"
-      },
-      {
-        "title": "美国AI公司盯上实体书还“阅后即焚”",
-        "url": "https://www.bilibili.com/video/BV1yBS3zSESL",
-        "desc": "",
-        "rank": 13,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1yBS3zSESL",
-        "author": "央视频",
-        "duration": "1:29",
-        "cover": "//i2.hdslb.com/bfs/archive/46741d78ad27c5f135621396b81bfbbaa680ad13.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1yBS3zSESL&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "AI公司满世界抢购二手书"
-      },
-      {
-        "title": "我到长春只办三件事，干饭！干饭！还是干饭！！",
-        "url": "https://www.bilibili.com/video/BV1gMSGzFEBP",
-        "desc": "",
-        "rank": 14,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "我印象里的长春，是一个寒冷空旷的地方，并没有特别之处。可我在长春吃了3天，胖了5斤，才搞明白在这里吃饭，那简直就像是一曲恢宏的交响乐。 涮肉，新鲜紧致，搭配全麻酱，如同克制的伴奏，那是行进与宿命的力量。 冷面，酸甜爽口，搭配热口锅包肉，蘸入冷面汤的那一刻，如铜管和弦乐，奏响极致的狂欢与荒诞。 当铁皮盒饭伴着酸菜与烂豆角时，C小调慵懒的萨克斯风响起，饕餮的味道下是挥之不去的工人时代的忧郁与自嘲。 这就是我从没见过的长春，在长春吃饭，把这些连起来，那这首音乐就是：响起肖斯塔科维奇第二圆舞曲。 这长春，真的是好",
-        "content": "我印象里的长春，是一个寒冷空旷的地方，并没有特别之处。可我在长春吃了3天，胖了5斤，才搞明白在这里吃饭，那简直就像是一曲恢宏的交响乐。 涮肉，新鲜紧致，搭配全麻酱，如同克制的伴奏，那是行进与宿命的力量。 冷面，酸甜爽口，搭配热口锅包肉，蘸入冷面汤的那一刻，如铜管和弦乐，奏响极致的狂欢与荒诞。 当铁皮盒饭伴着酸菜与烂豆角时，C小调慵懒的萨克斯风响起，饕餮的味道下是挥之不去的工人时代的忧郁与自嘲。 这就是我从没见过的长春，在长春吃饭，把这些连起来，那这首音乐就是：响起肖斯塔科维奇第二圆舞曲。 这长春，真的是好",
-        "bvid": "BV1gMSGzFEBP",
-        "author": "食贫道",
-        "duration": "62:49",
-        "cover": "//i0.hdslb.com/bfs/archive/dc495b4bc27b632234ea8c7e8244c39362231e7c.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1gMSGzFEBP&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "食贫道闯关东番外篇"
-      },
-      {
-        "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
-        "url": "https://www.bilibili.com/video/BV1RiSMzWE3a",
-        "desc": "",
-        "rank": 15,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "本视频的剧本，内容划分，图片生成，视频生成，提示词编写，后期剪辑均为GPT6.3完成，结合目前最强的动画模型Kling4.5Preview许愿式产出视频内容，几乎零抽卡率，一抽即用，只花了短短3小时！两个结合简直是王炸，想了解具体工作流的可以三连加关注，免费分享！",
-        "content": "本视频的剧本，内容划分，图片生成，视频生成，提示词编写，后期剪辑均为GPT6.3完成，结合目前最强的动画模型Kling4.5Preview许愿式产出视频内容，几乎零抽卡率，一抽即用，只花了短短3小时！两个结合简直是王炸，想了解具体工作流的可以三连加关注，免费分享！",
-        "bvid": "BV1RiSMzWE3a",
-        "author": "爱神北海",
-        "duration": "12:2",
-        "cover": "//i1.hdslb.com/bfs/archive/c566905441b06febb7cedcd34ea8099f399f5022.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1RiSMzWE3a&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "中式志怪AI短片红线"
-      },
-      {
-        "title": "凡人修仙传206集 边界决战",
-        "url": "https://www.bilibili.com/video/BV1qhSJz4Ek8",
-        "desc": "",
-        "rank": 16,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1qhSJz4Ek8",
-        "author": "西庚",
-        "duration": "17:14",
-        "cover": "//i1.hdslb.com/bfs/archive/5a0222a9fd709dfdb6688088ff4122a050827e41.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1qhSJz4Ek8&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "凡人边界之战全面爆发"
-      },
-      {
-        "title": "什么叫你拉着法国大使拍了个《大东北》？",
-        "url": "https://www.bilibili.com/video/BV15eSMzdEfh",
-        "desc": "",
-        "rank": 17,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "最终篇《法兰西是我的家乡》 主演：小欣欣&法兰西全明星&法国市民群像 改编作词：刘逸辰，祝曦月，任尼雅 录音师：高迪 摄像：顾昕 巴黎现场制片：任尼雅 后期剪辑：张旭.MaaHoo，张立卓，刘逸辰 总导演：刘逸辰 法欣社《我给法村儿整大活》，完结撒花！！！！",
-        "content": "最终篇《法兰西是我的家乡》 主演：小欣欣&法兰西全明星&法国市民群像 改编作词：刘逸辰，祝曦月，任尼雅 录音师：高迪 摄像：顾昕 巴黎现场制片：任尼雅 后期剪辑：张旭.MaaHoo，张立卓，刘逸辰 总导演：刘逸辰 法欣社《我给法村儿整大活》，完结撒花！！！！",
-        "bvid": "BV15eSMzdEfh",
-        "author": "法兰西小欣欣",
-        "duration": "4:7",
-        "cover": "//i1.hdslb.com/bfs/archive/277f41383290fe936f89da13f17c7489d950eddc.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV15eSMzdEfh&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "法国大使也是唱上大东北了"
-      },
-      {
-        "title": "天才选角！剧版哈利波特为何让欧美两派一起骂？【夏夏有点热】",
-        "url": "https://www.bilibili.com/video/BV1D3SxzeE99",
-        "desc": "",
-        "rank": 18,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "做视频不易，求观众老爷们点个关注和一键三连啦，求求了",
-        "content": "做视频不易，求观众老爷们点个关注和一键三连啦，求求了",
-        "bvid": "BV1D3SxzeE99",
-        "author": "夏夏大王好烦烦XF",
-        "duration": "13:54",
-        "cover": "//i2.hdslb.com/bfs/archive/c6b4ef696bd92de18a6d15a83a88ccca7853dc93.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1D3SxzeE99&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "剧版哈利波特选角合不合理"
-      },
-      {
-        "title": "班公措搜魂被反噬！搜秦牧搜到秦凤青了！班公措直接红眼了哈哈哈！",
-        "url": "https://www.bilibili.com/video/BV12r2LzpEgw",
-        "desc": "",
-        "rank": 19,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV12r2LzpEgw",
-        "author": "神秘漫剪官",
-        "duration": "2:22",
-        "cover": "//i2.hdslb.com/bfs/archive/20a3d6f999b13d83c0b9ec68e501fbf9f46695e5.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV12r2LzpEgw&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "大尊搜魂秦牧遭反噬"
+        "description": "*本视频展示的“大王亭”（Maharajah’s Pavilion）为酒店特定房型。目前，2楼寝殿层（总统套房）与4楼露台层（家庭套房）均已开放独立预订。 如需预订视频内同款4层空间，请发送邮件向酒店确认可订状态，具体房态与价格以官方回复为准。 **本片所有航拍镜头均已按规定报备并获拍摄许可。",
+        "content": "*本视频展示的“大王亭”（Maharajah’s Pavilion）为酒店特定房型。目前，2楼寝殿层（总统套房）与4楼露台层（家庭套房）均已开放独立预订。 如需预订视频内同款4层空间，请发送邮件向酒店确认可订状态，具体房态与价格以官方回复为准。 **本片所有航拍镜头均已按规定报备并获拍摄许可。",
+        "bvid": "BV1b3SYzmE6n",
+        "author": "story环球旅行中",
+        "duration": "12:47",
+        "cover": "//i0.hdslb.com/bfs/archive/f411b597465ce41bd9996435ad81be50d603af84.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1b3SYzmE6n&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "住进印度真王宫是什么体验"
       },
       {
         "title": "闪 身 步 全 明 星",
         "url": "https://www.bilibili.com/video/BV1gy2Gz9Eoa",
         "desc": "",
-        "rank": 20,
+        "rank": 10,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
@@ -446,74 +286,74 @@
         "hotTitle": "全明星闪身步"
       },
       {
-        "title": "给美国人也骗的团团转！在埃及旅游永远还有下一关…",
-        "url": "https://www.bilibili.com/video/BV1k7SMzqEnV",
+        "title": "许飞终于独美，厉娜最后还在甩锅，大女主结局我爽了！最感动我的是飞萌！【后会友期01】",
+        "url": "https://www.bilibili.com/video/BV19sS3zbEMu",
         "desc": "",
-        "rank": 21,
+        "rank": 11,
         "kind": "video",
         "platform": "bilibili",
-        "description": "BGM列表: Alan Menken; Howard Ashman; Benj Pasek; Justin Paul - Arabian Nights (2019) X904; EL Records - Pharaoh of Egypt Brandon Fiechter,Derek Fiechter - Land of the Pharaohs 細野晴臣 - はらいそ Traveler - Night Walk 川田瑠夏 - Un cafe, s'il vous plait DANIEL - Rainb",
-        "content": "BGM列表: Alan Menken; Howard Ashman; Benj Pasek; Justin Paul - Arabian Nights (2019) X904; EL Records - Pharaoh of Egypt Brandon Fiechter,Derek Fiechter - Land of the Pharaohs 細野晴臣 - はらいそ Traveler - Night Walk 川田瑠夏 - Un cafe, s'il vous plait DANIEL - Rainb",
-        "bvid": "BV1k7SMzqEnV",
-        "author": "超Carry的柴西",
-        "duration": "56:1",
-        "cover": "//i0.hdslb.com/bfs/archive/d75a4a84dcd853474c75491ab82b258472e30e0a.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1k7SMzqEnV&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "柴西和Kerry合体埃及闯关"
+        "description": "离开了假朋友，真朋友在身边，怎么不是爽文。 想不到吧，进行一个深夜更新，今天尝试了打码，来的晚啦！",
+        "content": "离开了假朋友，真朋友在身边，怎么不是爽文。 想不到吧，进行一个深夜更新，今天尝试了打码，来的晚啦！",
+        "bvid": "BV19sS3zbEMu",
+        "author": "T酱哟",
+        "duration": "23:1",
+        "cover": "//i2.hdslb.com/bfs/archive/a9abb06d602a128593eae0cd15f9660c732c321b.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV19sS3zbEMu&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "许飞做选择前独自弹唱忘不了"
       },
       {
-        "title": "花费上万！我做的b站最强网页奥特曼格斗游戏大升级！不限设备还能联机！【B站AI创造公开赛】",
-        "url": "https://www.bilibili.com/video/BV1rWSJzwEc6",
+        "title": "「极」将沸腾！极限战场二测实机公开",
+        "url": "https://www.bilibili.com/video/BV1YfSuztEdt",
         "desc": "",
-        "rank": 22,
+        "rank": 12,
         "kind": "video",
         "platform": "bilibili",
-        "description": "游戏联机讨论qq群号： 1134596799",
-        "content": "游戏联机讨论qq群号： 1134596799",
-        "bvid": "BV1rWSJzwEc6",
-        "author": "玄月老贼",
-        "duration": "5:38",
-        "cover": "//i2.hdslb.com/bfs/archive/80ba68d7a75d8a61067a4429be158c15a0cc00e5.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1rWSJzwEc6&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "UP主自制网页奥特曼格斗游戏"
+        "description": "极限战场二测实机公开！全场聚焦，「极」将沸腾🏆 全新赛事视角，直击ECC巡回锦标赛决胜时刻 。 *本视频画面均录制自PC端研发中版本，不代表游戏最终品质。 1月8日，PC鸣枪测试「极」刻打响！下一场，镜头给你🫵 前往官网「极」结 👉 ecc.163.com",
+        "content": "极限战场二测实机公开！全场聚焦，「极」将沸腾🏆 全新赛事视角，直击ECC巡回锦标赛决胜时刻 。 *本视频画面均录制自PC端研发中版本，不代表游戏最终品质。 1月8日，PC鸣枪测试「极」刻打响！下一场，镜头给你🫵 前往官网「极」结 👉 ecc.163.com",
+        "bvid": "BV1YfSuztEdt",
+        "author": "极限战场",
+        "duration": "2:28",
+        "cover": "//i0.hdslb.com/bfs/archive/0add80a73bd929edf8665665f9f5f5269ce443a9.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1YfSuztEdt&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "极限战场实机pv"
       },
       {
-        "title": "【亚某爆料时间】【瑶-霜冬藏】珍品传说皮肤爆料来啦~将瞬逝的美好，凝成永不凋落的花",
-        "url": "https://www.bilibili.com/video/BV1t2SMzmEoS",
+        "title": "『超かぐやメシ！』动画化决定！",
+        "url": "https://www.bilibili.com/video/BV1DfSjz6EvK",
         "desc": "",
-        "rank": 23,
+        "rank": 13,
         "kind": "video",
         "platform": "bilibili",
-        "description": "人生四季，各有奇景。 【瑶-霜冬藏】岁景四时系列全新皮肤爆料来啦~四季轮转，诞生于冬日的小小仙灵即将与我们见面~ 她是山林间执掌冬藏之力的冰花仙灵，以冰花凝结人间转瞬即逝的美好，为世人珍藏每一段温暖回忆。 身着一袭冰雪织就的广袖仙裙，巧取云絮绾作灵动双髻。一对晶莹剔透的鹿角蜿蜒成冠，红蕊点缀其间，恰似寒梅映雪。 当风雪席卷山林，顽皮的仙灵翩然而至，她悄然挥动手中精巧绝伦的花杖，将茫茫雪原化作冰花盛放的仙境。 一起来看看爆料吧~ 【主题设计】 人生四季，各有奇景。我们撷取四季风物里最动人的景致，塑造自季",
-        "content": "人生四季，各有奇景。 【瑶-霜冬藏】岁景四时系列全新皮肤爆料来啦~四季轮转，诞生于冬日的小小仙灵即将与我们见面~ 她是山林间执掌冬藏之力的冰花仙灵，以冰花凝结人间转瞬即逝的美好，为世人珍藏每一段温暖回忆。 身着一袭冰雪织就的广袖仙裙，巧取云絮绾作灵动双髻。一对晶莹剔透的鹿角蜿蜒成冠，红蕊点缀其间，恰似寒梅映雪。 当风雪席卷山林，顽皮的仙灵翩然而至，她悄然挥动手中精巧绝伦的花杖，将茫茫雪原化作冰花盛放的仙境。 一起来看看爆料吧~ 【主题设计】 人生四季，各有奇景。我们撷取四季风物里最动人的景致，塑造自季",
-        "bvid": "BV1t2SMzmEoS",
-        "author": "王者荣耀",
-        "duration": "4:4",
-        "cover": "//i0.hdslb.com/bfs/archive/082da4bd86c95f703041bd8fba03e49858585e00.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1t2SMzmEoS&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "王者荣耀瑶霜冬藏新皮肤"
+        "description": "2026 年剧场公映，累计动员 185 万人次、票房 36.8 亿日元 的电影《超辉夜姬！》。作为描绘其衍生的全新原创故事、正在 WEB 漫画厂牌「ビビビコミック（Bibibi Comic）」连载、话题热度“超”级爆棚的《超かぐやメシ！》，如今也火速迎来动画化！ 为纪念动画化，公开了全新录制的「动画化决定纪念 PV」： 辉夜 CV 夏吉优子、酒寄彩叶 CV 永濑安娜、月见八千代 CV 早见沙织 时隔 8000 年重新找回味觉，第一口想吃什么？辉夜吃啊吃啊根本停不下来！由电影《超辉夜姬！》团队献上，描绘",
+        "content": "2026 年剧场公映，累计动员 185 万人次、票房 36.8 亿日元 的电影《超辉夜姬！》。作为描绘其衍生的全新原创故事、正在 WEB 漫画厂牌「ビビビコミック（Bibibi Comic）」连载、话题热度“超”级爆棚的《超かぐやメシ！》，如今也火速迎来动画化！ 为纪念动画化，公开了全新录制的「动画化决定纪念 PV」： 辉夜 CV 夏吉优子、酒寄彩叶 CV 永濑安娜、月见八千代 CV 早见沙织 时隔 8000 年重新找回味觉，第一口想吃什么？辉夜吃啊吃啊根本停不下来！由电影《超辉夜姬！》团队献上，描绘",
+        "bvid": "BV1DfSjz6EvK",
+        "author": "超辉夜姬官方",
+        "duration": "0:21",
+        "cover": "//i2.hdslb.com/bfs/archive/4a1631caade8ecc4a7d4fe8b4c6d0f2807058e74.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1DfSjz6EvK&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "超辉夜姬衍生漫动画化决定"
       },
       {
-        "title": "《十大AI剧》：用数据说话！从热度、评分、口碑，多维度看AI剧市场！",
-        "url": "https://www.bilibili.com/video/BV1U2SMz2Ee3",
+        "title": "【丸丸】哈利·波特2026剧版 vs 2001影版逐镜对比｜S01E02",
+        "url": "https://www.bilibili.com/video/BV1gnSEzLEpc",
         "desc": "",
-        "rank": 24,
+        "rank": 14,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1U2SMz2Ee3",
-        "author": "low君热剧",
-        "duration": "19:39",
-        "cover": "//i1.hdslb.com/bfs/archive/f415ea9b249a3aadb2d25917b2a48f0b4d5c365e.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1U2SMz2Ee3&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "盘点2026年十大AI短剧"
+        "description": "大家友好观看，不要吵架Orz",
+        "content": "大家友好观看，不要吵架Orz",
+        "bvid": "BV1gnSEzLEpc",
+        "author": "丸丸玉玉",
+        "duration": "35:37",
+        "cover": "//i1.hdslb.com/bfs/archive/e8772c6931649c49f53738183fcb018f393b9f2c.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1gnSEzLEpc&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "剧版vs影版哈利波特逐镜对比"
       },
       {
         "title": "大战开启！硬核拆解修仙战争！《凡人修仙传》206逐帧解析",
         "url": "https://www.bilibili.com/video/BV1bkS7z3EEf",
         "desc": "",
-        "rank": 25,
+        "rank": 15,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
@@ -526,84 +366,244 @@
         "hotTitle": "凡人边界大战正式开启"
       },
       {
-        "title": "深夜引爆！DeepSeek 祭出 Harness 0.4.0-rc.1！",
-        "url": "https://www.bilibili.com/video/BV1fM2VzTEWc",
+        "title": "【Bilibili Toy】GPT-6.3 做的拆楼游戏能玩了！我负责拆楼，她负责拆台",
+        "url": "https://www.bilibili.com/video/BV14GShzuEiW",
         "desc": "",
-        "rank": 26,
+        "rank": 16,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "🔨 Bilibili Toy《一锤超人》正式上线！ 👉 https://www.bilibili.com/toy/onehammer/index.html?open_mode=1 之前好多小伙伴问什么时候能玩，正好B站推出了Toy，于是GPT-6.3搓了个网页版。 不用下载，手机电脑都能玩。 🔨 自由沙盒——看哪里不顺眼就砸哪里。 ⏱️ 拆楼竞速——看看你能用多长时间拆掉一栋楼。 🏆 竞速排行榜——手机、电脑独立排名。 这次还特意邀请了游戏的开发者GPT-6.3，亲自为大家解说。 现在我有点后",
+        "content": "🔨 Bilibili Toy《一锤超人》正式上线！ 👉 https://www.bilibili.com/toy/onehammer/index.html?open_mode=1 之前好多小伙伴问什么时候能玩，正好B站推出了Toy，于是GPT-6.3搓了个网页版。 不用下载，手机电脑都能玩。 🔨 自由沙盒——看哪里不顺眼就砸哪里。 ⏱️ 拆楼竞速——看看你能用多长时间拆掉一栋楼。 🏆 竞速排行榜——手机、电脑独立排名。 这次还特意邀请了游戏的开发者GPT-6.3，亲自为大家解说。 现在我有点后",
+        "bvid": "BV14GShzuEiW",
+        "author": "明天就发布",
+        "duration": "3:1",
+        "cover": "//i2.hdslb.com/bfs/archive/ad819a834bdf3e1ae96cf30fd0b60fce260883d8.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV14GShzuEiW&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "UP主用GPT-6.3做拆楼游戏"
+      },
+      {
+        "title": "《十大AI剧》：用数据说话！从热度、评分、口碑，多维度看AI剧市场！",
+        "url": "https://www.bilibili.com/video/BV1U2SMz2Ee3",
+        "desc": "",
+        "rank": 17,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1U2SMz2Ee3",
+        "author": "low君热剧",
+        "duration": "19:39",
+        "cover": "//i1.hdslb.com/bfs/archive/f415ea9b249a3aadb2d25917b2a48f0b4d5c365e.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1U2SMz2Ee3&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "盘点2026年十大AI短剧"
+      },
+      {
+        "title": "美国AI公司盯上实体书还“阅后即焚”",
+        "url": "https://www.bilibili.com/video/BV1yBS3zSESL",
+        "desc": "",
+        "rank": 18,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
         "content": "",
-        "bvid": "BV1fM2VzTEWc",
-        "author": "黑鸦Heya",
-        "duration": "1:3",
-        "cover": "//i1.hdslb.com/bfs/archive/e21f7dd94810be0dd04aa24b3b16f06c52841c1b.png",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1fM2VzTEWc&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "DeepSeek Harness发布新版本"
+        "bvid": "BV1yBS3zSESL",
+        "author": "央视频",
+        "duration": "1:29",
+        "cover": "//i2.hdslb.com/bfs/archive/46741d78ad27c5f135621396b81bfbbaa680ad13.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1yBS3zSESL&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "AI公司满世界抢购二手书"
       },
       {
-        "title": "美国调兵关塔那摩，古巴拉响防空警报，真要动手了？",
-        "url": "https://www.bilibili.com/video/BV1qhSJz4E1x",
+        "title": "什么叫你拉着法国大使拍了个《大东北》？",
+        "url": "https://www.bilibili.com/video/BV15eSMzdEfh",
+        "desc": "",
+        "rank": 19,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "最终篇《法兰西是我的家乡》 主演：小欣欣&法兰西全明星&法国市民群像 改编作词：刘逸辰，祝曦月，任尼雅 录音师：高迪 摄像：顾昕 巴黎现场制片：任尼雅 后期剪辑：张旭.MaaHoo，张立卓，刘逸辰 总导演：刘逸辰 法欣社《我给法村儿整大活》，完结撒花！！！！",
+        "content": "最终篇《法兰西是我的家乡》 主演：小欣欣&法兰西全明星&法国市民群像 改编作词：刘逸辰，祝曦月，任尼雅 录音师：高迪 摄像：顾昕 巴黎现场制片：任尼雅 后期剪辑：张旭.MaaHoo，张立卓，刘逸辰 总导演：刘逸辰 法欣社《我给法村儿整大活》，完结撒花！！！！",
+        "bvid": "BV15eSMzdEfh",
+        "author": "法兰西小欣欣",
+        "duration": "4:7",
+        "cover": "//i1.hdslb.com/bfs/archive/277f41383290fe936f89da13f17c7489d950eddc.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV15eSMzdEfh&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "法国大使也是唱上大东北了"
+      },
+      {
+        "title": "凡人修仙传206集 边界决战",
+        "url": "https://www.bilibili.com/video/BV1qhSJz4Ek8",
+        "desc": "",
+        "rank": 20,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1qhSJz4Ek8",
+        "author": "西庚",
+        "duration": "17:14",
+        "cover": "//i1.hdslb.com/bfs/archive/5a0222a9fd709dfdb6688088ff4122a050827e41.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1qhSJz4Ek8&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "凡人边界之战全面爆发"
+      },
+      {
+        "title": "花费上万！我做的b站最强网页奥特曼格斗游戏大升级！不限设备还能联机！【B站AI创造公开赛】",
+        "url": "https://www.bilibili.com/video/BV1rWSJzwEc6",
+        "desc": "",
+        "rank": 21,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "游戏联机讨论qq群号： 1134596799",
+        "content": "游戏联机讨论qq群号： 1134596799",
+        "bvid": "BV1rWSJzwEc6",
+        "author": "玄月老贼",
+        "duration": "5:38",
+        "cover": "//i2.hdslb.com/bfs/archive/80ba68d7a75d8a61067a4429be158c15a0cc00e5.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1rWSJzwEc6&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "UP主自制网页奥特曼格斗游戏"
+      },
+      {
+        "title": "数学开启大占坑时代！越来越多人宣称攻克P=NP等重大难题！先上车后补票！",
+        "url": "https://www.bilibili.com/video/BV1Rp2LzvEX6",
+        "desc": "",
+        "rank": 22,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1Rp2LzvEX6",
+        "author": "钰子一",
+        "duration": "4:38",
+        "cover": "//i2.hdslb.com/bfs/archive/05f066ffc52d485a194b59b49bffa9f4c05f7dc8.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Rp2LzvEX6&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "如何看数学领域的占坑行为"
+      },
+      {
+        "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
+        "url": "https://www.bilibili.com/video/BV1RiSMzWE3a",
+        "desc": "",
+        "rank": 23,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "本视频的剧本，内容划分，图片生成，视频生成，提示词编写，后期剪辑均为GPT6.3完成，结合目前最强的动画模型Kling4.5Preview许愿式产出视频内容，几乎零抽卡率，一抽即用，只花了短短3小时！两个结合简直是王炸，想了解具体工作流的可以三连加关注，免费分享！",
+        "content": "本视频的剧本，内容划分，图片生成，视频生成，提示词编写，后期剪辑均为GPT6.3完成，结合目前最强的动画模型Kling4.5Preview许愿式产出视频内容，几乎零抽卡率，一抽即用，只花了短短3小时！两个结合简直是王炸，想了解具体工作流的可以三连加关注，免费分享！",
+        "bvid": "BV1RiSMzWE3a",
+        "author": "爱神北海",
+        "duration": "12:2",
+        "cover": "//i1.hdslb.com/bfs/archive/c566905441b06febb7cedcd34ea8099f399f5022.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1RiSMzWE3a&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "中式志怪AI短片红线"
+      },
+      {
+        "title": "超级进化！弗拉格狂砍41分15助攻创造历史！",
+        "url": "https://www.bilibili.com/video/BV16Q2Lz1EQw",
+        "desc": "",
+        "rank": 24,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV16Q2Lz1EQw",
+        "author": "NBA",
+        "duration": "2:29",
+        "cover": "//i2.hdslb.com/bfs/archive/02a9406adf6b726f3fcf33763ec505d05259e7ed.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV16Q2Lz1EQw&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "弗拉格狂砍41分15助攻"
+      },
+      {
+        "title": "我到长春只办三件事，干饭！干饭！还是干饭！！",
+        "url": "https://www.bilibili.com/video/BV1gMSGzFEBP",
+        "desc": "",
+        "rank": 25,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "我印象里的长春，是一个寒冷空旷的地方，并没有特别之处。可我在长春吃了3天，胖了5斤，才搞明白在这里吃饭，那简直就像是一曲恢宏的交响乐。 涮肉，新鲜紧致，搭配全麻酱，如同克制的伴奏，那是行进与宿命的力量。 冷面，酸甜爽口，搭配热口锅包肉，蘸入冷面汤的那一刻，如铜管和弦乐，奏响极致的狂欢与荒诞。 当铁皮盒饭伴着酸菜与烂豆角时，C小调慵懒的萨克斯风响起，饕餮的味道下是挥之不去的工人时代的忧郁与自嘲。 这就是我从没见过的长春，在长春吃饭，把这些连起来，那这首音乐就是：响起肖斯塔科维奇第二圆舞曲。 这长春，真的是好",
+        "content": "我印象里的长春，是一个寒冷空旷的地方，并没有特别之处。可我在长春吃了3天，胖了5斤，才搞明白在这里吃饭，那简直就像是一曲恢宏的交响乐。 涮肉，新鲜紧致，搭配全麻酱，如同克制的伴奏，那是行进与宿命的力量。 冷面，酸甜爽口，搭配热口锅包肉，蘸入冷面汤的那一刻，如铜管和弦乐，奏响极致的狂欢与荒诞。 当铁皮盒饭伴着酸菜与烂豆角时，C小调慵懒的萨克斯风响起，饕餮的味道下是挥之不去的工人时代的忧郁与自嘲。 这就是我从没见过的长春，在长春吃饭，把这些连起来，那这首音乐就是：响起肖斯塔科维奇第二圆舞曲。 这长春，真的是好",
+        "bvid": "BV1gMSGzFEBP",
+        "author": "食贫道",
+        "duration": "62:49",
+        "cover": "//i0.hdslb.com/bfs/archive/dc495b4bc27b632234ea8c7e8244c39362231e7c.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1gMSGzFEBP&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "食贫道闯关东番外篇"
+      },
+      {
+        "title": "魔法世界大重启 | 带你重温记忆中的无数细节，一切要先从故事背景开始讲起【正集解说第-1集】",
+        "url": "https://www.bilibili.com/video/BV14kSLzYEQo",
+        "desc": "",
+        "rank": 26,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "梳理《哈利波特》故事中，发生在第一章 大难不死的男孩/活下来的男孩 之前的故事。整理哈利波特的世界观和故事背景。",
+        "content": "梳理《哈利波特》故事中，发生在第一章 大难不死的男孩/活下来的男孩 之前的故事。整理哈利波特的世界观和故事背景。",
+        "bvid": "BV14kSLzYEQo",
+        "author": "青蛙刀圣1993",
+        "duration": "26:42",
+        "cover": "//i2.hdslb.com/bfs/archive/e8d36235c7451fcf05c7f7e3a174293d39f2b9b4.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV14kSLzYEQo&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "哈利波特故事开始前发生了什么"
+      },
+      {
+        "title": "【锐评】2026华语最烂歌曲top10！（主观个人向）",
+        "url": "https://www.bilibili.com/video/BV1LuStzyE8d",
         "desc": "",
         "rank": 27,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
         "content": "",
-        "bvid": "BV1qhSJz4E1x",
-        "author": "肝帝董佳宁",
-        "duration": "13:36",
-        "cover": "//i2.hdslb.com/bfs/archive/c5dd829871ed39809cdadd83bf087e79d4e38540.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1qhSJz4E1x&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "美国要对古巴动手了吗"
+        "bvid": "BV1LuStzyE8d",
+        "author": "特别厉害的祁奕翔",
+        "duration": "26:37",
+        "cover": "//i1.hdslb.com/bfs/archive/13f28089084eea9fff55d4a683322db417bef39b.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1LuStzyE8d&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "锐评2026华语最烂歌曲"
       },
       {
-        "title": "人工队证伪终极L猜想，AI数学已经颓势尽显？",
-        "url": "https://www.bilibili.com/video/BV1bNSJzLEQt",
+        "title": "【亚某爆料时间】【瑶-霜冬藏】珍品传说皮肤爆料来啦~将瞬逝的美好，凝成永不凋落的花",
+        "url": "https://www.bilibili.com/video/BV1t2SMzmEoS",
         "desc": "",
         "rank": 28,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1bNSJzLEQt",
-        "author": "分析学爱好者",
-        "duration": "5:20",
-        "cover": "//i2.hdslb.com/bfs/archive/4cba3d16db538e8837602523e0bfcfed0ca202ea.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1bNSJzLEQt&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "终极L猜想或已被人类证伪"
+        "description": "人生四季，各有奇景。 【瑶-霜冬藏】岁景四时系列全新皮肤爆料来啦~四季轮转，诞生于冬日的小小仙灵即将与我们见面~ 她是山林间执掌冬藏之力的冰花仙灵，以冰花凝结人间转瞬即逝的美好，为世人珍藏每一段温暖回忆。 身着一袭冰雪织就的广袖仙裙，巧取云絮绾作灵动双髻。一对晶莹剔透的鹿角蜿蜒成冠，红蕊点缀其间，恰似寒梅映雪。 当风雪席卷山林，顽皮的仙灵翩然而至，她悄然挥动手中精巧绝伦的花杖，将茫茫雪原化作冰花盛放的仙境。 一起来看看爆料吧~ 【主题设计】 人生四季，各有奇景。我们撷取四季风物里最动人的景致，塑造自季",
+        "content": "人生四季，各有奇景。 【瑶-霜冬藏】岁景四时系列全新皮肤爆料来啦~四季轮转，诞生于冬日的小小仙灵即将与我们见面~ 她是山林间执掌冬藏之力的冰花仙灵，以冰花凝结人间转瞬即逝的美好，为世人珍藏每一段温暖回忆。 身着一袭冰雪织就的广袖仙裙，巧取云絮绾作灵动双髻。一对晶莹剔透的鹿角蜿蜒成冠，红蕊点缀其间，恰似寒梅映雪。 当风雪席卷山林，顽皮的仙灵翩然而至，她悄然挥动手中精巧绝伦的花杖，将茫茫雪原化作冰花盛放的仙境。 一起来看看爆料吧~ 【主题设计】 人生四季，各有奇景。我们撷取四季风物里最动人的景致，塑造自季",
+        "bvid": "BV1t2SMzmEoS",
+        "author": "王者荣耀",
+        "duration": "4:4",
+        "cover": "//i0.hdslb.com/bfs/archive/082da4bd86c95f703041bd8fba03e49858585e00.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1t2SMzmEoS&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "王者荣耀瑶霜冬藏新皮肤"
       },
       {
-        "title": "【萌黄探秘】漩涡鸣人[阳之力]初爆料！将尾兽玉凝聚为螺旋手里剑！",
-        "url": "https://www.bilibili.com/video/BV1R7SuzxEup",
+        "title": "天才选角！剧版哈利波特为何让欧美两派一起骂？【夏夏有点热】",
+        "url": "https://www.bilibili.com/video/BV1D3SxzeE99",
         "desc": "",
         "rank": 29,
         "kind": "video",
         "platform": "bilibili",
-        "description": "什么？鸣人的螺旋手里剑又升级了？",
-        "content": "什么？鸣人的螺旋手里剑又升级了？",
-        "bvid": "BV1R7SuzxEup",
-        "author": "火影忍者手游情报君",
-        "duration": "0:11",
-        "cover": "//i0.hdslb.com/bfs/archive/a87c59ce173116acbb165586f1a8672bbb7faa92.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1R7SuzxEup&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "火影阳之力鸣人技能初爆料"
+        "description": "做视频不易，求观众老爷们点个关注和一键三连啦，求求了",
+        "content": "做视频不易，求观众老爷们点个关注和一键三连啦，求求了",
+        "bvid": "BV1D3SxzeE99",
+        "author": "夏夏大王好烦烦XF",
+        "duration": "13:54",
+        "cover": "//i2.hdslb.com/bfs/archive/c6b4ef696bd92de18a6d15a83a88ccca7853dc93.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1D3SxzeE99&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "剧版哈利波特选角合不合理"
       },
       {
-        "title": "一晚6位数！亚洲最贵酒店套房居然在印度？300年前真王宫，墙壁贴满18K金箔，体验印度王室的一天！",
-        "url": "https://www.bilibili.com/video/BV1b3SYzmE6n",
+        "title": "给美国人也骗的团团转！在埃及旅游永远还有下一关…",
+        "url": "https://www.bilibili.com/video/BV1k7SMzqEnV",
         "desc": "",
         "rank": 30,
         "kind": "video",
         "platform": "bilibili",
-        "description": "*本视频展示的“大王亭”（Maharajah’s Pavilion）为酒店特定房型。目前，2楼寝殿层（总统套房）与4楼露台层（家庭套房）均已开放独立预订。 如需预订视频内同款4层空间，请发送邮件向酒店确认可订状态，具体房态与价格以官方回复为准。 **本片所有航拍镜头均已按规定报备并获拍摄许可。",
-        "content": "*本视频展示的“大王亭”（Maharajah’s Pavilion）为酒店特定房型。目前，2楼寝殿层（总统套房）与4楼露台层（家庭套房）均已开放独立预订。 如需预订视频内同款4层空间，请发送邮件向酒店确认可订状态，具体房态与价格以官方回复为准。 **本片所有航拍镜头均已按规定报备并获拍摄许可。",
-        "bvid": "BV1b3SYzmE6n",
-        "author": "story环球旅行中",
-        "duration": "12:47",
-        "cover": "//i0.hdslb.com/bfs/archive/f411b597465ce41bd9996435ad81be50d603af84.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1b3SYzmE6n&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "住进印度真王宫是什么体验"
+        "description": "BGM列表: Alan Menken; Howard Ashman; Benj Pasek; Justin Paul - Arabian Nights (2019) X904; EL Records - Pharaoh of Egypt Brandon Fiechter,Derek Fiechter - Land of the Pharaohs 細野晴臣 - はらいそ Traveler - Night Walk 川田瑠夏 - Un cafe, s'il vous plait DANIEL - Rainb",
+        "content": "BGM列表: Alan Menken; Howard Ashman; Benj Pasek; Justin Paul - Arabian Nights (2019) X904; EL Records - Pharaoh of Egypt Brandon Fiechter,Derek Fiechter - Land of the Pharaohs 細野晴臣 - はらいそ Traveler - Night Walk 川田瑠夏 - Un cafe, s'il vous plait DANIEL - Rainb",
+        "bvid": "BV1k7SMzqEnV",
+        "author": "超Carry的柴西",
+        "duration": "56:1",
+        "cover": "//i0.hdslb.com/bfs/archive/d75a4a84dcd853474c75491ab82b258472e30e0a.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1k7SMzqEnV&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "柴西和Kerry合体埃及闯关"
       }
     ],
     "qbitai": [
@@ -950,6 +950,16 @@
         "rank": 4
       },
       {
+        "title": "银河证券：A股跨年“躁动”概率提升，持续关注“杠铃”策略",
+        "url": "https://m.36kr.com/newsflashes/4130042804168192",
+        "desc": "36氪获悉，银河证券策略研报认为，短期来看，市场下方有政策机制托底，叠加ETF端持续承接，指数进一步下行的空间相对有限；但向上则受制于增量资金不足、主线共识尚未形成，以及外部扰动的持续牵制。短期调整后情绪有所消化，跨年躁动概率提升，后续行情启动仍需要等待成交放量确认资金面边际改善、外部扰动进一步落地、产业趋势带动主线共识进一步凝聚。配置方面，持续关注“杠铃”策略。一端聚焦成长板块，经历近期调整后，AI产业链短期存在修复空间，主线凝聚仍需成交放量与产业催化配合，重点布局国产算力、半导体零部件、半导体设备、AI应用、人形机器人、网络安全等方向；另一端以红利为底仓，布局银行、煤炭、公用事业、交通运输等板块，并关注向食品饮料、家用电器等消费类红利方向扩散机会；内需方面，以“六张网”为确定性投资底盘，关注服务消费、医疗健康等结构性修复。",
+        "cover": "",
+        "date": 1798353043000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
         "title": "雅培宣布召回部分治疗用营养品",
         "url": "https://m.36kr.com/newsflashes/4130023799580420",
         "desc": "美国食品和药物管理局12月26日发布公告说，雅培制药有限公司23日宣布自愿召回存在变质风险的52批次治疗用营养品。公告说，这些产品为8盎司液体装，主要销售给医院、养老院和医疗中心等机构客户，以及地处美国和部分加勒比岛屿的经销商。此次召回不影响面向普通消费者零售的类似产品，婴儿配方奶粉也不受影响。公告表示，机构、经销商和患者应立即停止使用或分销被召回批次的产品，并予以销毁，食用变质产品可能导致短暂的肠胃症状。（界面）",
@@ -957,7 +967,7 @@
         "date": 1798351882000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "机构：HBM需求不再高度依赖英伟达，三星、海力士竞争将加剧",
@@ -967,7 +977,7 @@
         "date": 1798350612000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "法国雷诺因起火风险要求逾千辆电动汽车停驶",
@@ -977,7 +987,7 @@
         "date": 1798349913000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "全年突破2.5万亿元，A股年末掀起分红潮",
@@ -987,7 +997,7 @@
         "date": 1798349112000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "人民银行上海总部：11月末长三角地区本外币各项存款余额93.1万亿元 同比增长7.9%",
@@ -997,7 +1007,7 @@
         "date": 1798348760463,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "苹果、伯克希尔成为AI交易对冲标的",
@@ -1007,7 +1017,7 @@
         "date": 1798348528000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "消息人士：比亚迪将发布智能化领域重要成果，并对天神之眼C进行升级",
@@ -1017,7 +1027,7 @@
         "date": 1798346928000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "特斯拉-SpaceX合并谈判重启有望？分析师预期新年前后或有消息",
@@ -1027,7 +1037,7 @@
         "date": 1798345818000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "中信建投：化纤行业供需关系持续修复 盈利中枢系统性上移趋势来临",
@@ -1037,7 +1047,7 @@
         "date": 1798344657000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "全球IPO资金向AI企业集中",
@@ -1047,7 +1057,7 @@
         "date": 1798343543000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "Coinbase圣诞日遭攻击，加密盗窃破百亿美元再度推升网络安全支出",
@@ -1057,7 +1067,7 @@
         "date": 1798342854000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "吉利星座完成一期组网收官 有能力向全球用户提供通信服务",
@@ -1067,7 +1077,7 @@
         "date": 1798342070556,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "中证协建议：完善央行工具配套，支持平准基金稳市能力",
@@ -1077,7 +1087,7 @@
         "date": 1798341623000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "中信建投：固态电池政策脉络逐步清晰，预计2027年上半年规模化全固态产线有望启动设备招标",
@@ -1087,7 +1097,7 @@
         "date": 1798340713000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "欧洲圣诞前天然气库存告急，储量较五年均值低25%",
@@ -1097,7 +1107,7 @@
         "date": 1798339812000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "多只机器人概念股近期获得较多机构调研",
@@ -1107,7 +1117,7 @@
         "date": 1798338869000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "韩股2026年盘点：上半年暴涨、下半年暴跌，年内涨幅几乎抹平",
@@ -1117,7 +1127,7 @@
         "date": 1798338003000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "沐曦股份MACA开源年会披露：全年参与编制或跟踪31项标准，开源活动覆盖500所高校",
@@ -1127,7 +1137,7 @@
         "date": 1798337897072,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "从汽车钢到“关节钢”，高端钢材上新，产业结构持续优化",
@@ -1137,25 +1147,15 @@
         "date": 1798337395000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "中国智能穿戴消费升温，前11月AI眼镜网上零售额同比增83.3%",
-        "url": "https://m.36kr.com/newsflashes/4129754258089737",
-        "desc": "中国国际电子商务中心主任徐兴锋26日在江西南昌表示，商务部大数据监测显示，今年1月至11月的重点监测平台智能穿戴产品网上零售额同比增长14.5%，其中智能手表增长18.7%、AI眼镜增长83.3%。（中国新闻网）",
-        "cover": "",
-        "date": 1798336511000,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 24
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798352766633,
-    "bilibili": 1798352115723,
-    "qbitai": 1798323995943,
-    "36kr": 1798323996334
+    "thepaper": 1798353666876,
+    "bilibili": 1798353675308,
+    "qbitai": 1798324895506,
+    "36kr": 1798324895926
   },
   "failures": {}
 }
