@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:41:49Z",
+  "updatedAt": "2026-12-28T07:56:45Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -126,58 +126,10 @@
     ],
     "bilibili": [
       {
-        "title": "浙大成立天文学系，康熙任首任系主任",
-        "url": "https://www.bilibili.com/video/BV19s2LzPEUD",
-        "desc": "",
-        "rank": 1,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "浙大成立天文学系，康熙任首任系主任#浙江大学 #浙大 #天文学系",
-        "content": "浙大成立天文学系，康熙任首任系主任#浙江大学 #浙大 #天文学系",
-        "bvid": "BV19s2LzPEUD",
-        "author": "浙大缘网站长noheart",
-        "duration": "1:58",
-        "cover": "//i1.hdslb.com/bfs/archive/4a54e9c7c687bc49ba8740d3e5e23fbd88748553.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV19s2LzPEUD&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "浙江大学成立天文学系"
-      },
-      {
-        "title": "AI黑客开始抢钱了！国内50多家支付机构遭攻击，有企业被盗数百万元！我们的钱还安全吗？",
-        "url": "https://www.bilibili.com/video/BV1AH2WzuELe",
-        "desc": "",
-        "rank": 2,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1AH2WzuELe",
-        "author": "钰子一",
-        "duration": "3:48",
-        "cover": "//i0.hdslb.com/bfs/archive/ae515f1128b45bab3e77ad0b9442ee2cfe4eb437.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1AH2WzuELe&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "如何应对AI黑客攻击支付机构"
-      },
-      {
-        "title": "被华山负债80亿给震惊了！80.78亿，什么概念？",
-        "url": "https://www.bilibili.com/video/BV1pe2EzREAC",
-        "desc": "",
-        "rank": 3,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1pe2EzREAC",
-        "author": "子楣V",
-        "duration": "2:14",
-        "cover": "//i1.hdslb.com/bfs/archive/c43e3a52ed3c9bd26019e4dc409228ace30ef05c.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1pe2EzREAC&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "华山为什么会负债80亿"
-      },
-      {
         "title": "媒体称美国军方已对古巴发动军事打击",
         "url": "https://www.bilibili.com/video/BV1zH1fzwEqJ",
         "desc": "",
-        "rank": 4,
+        "rank": 1,
         "kind": "video",
         "platform": "bilibili",
         "description": "新华社华盛顿12月28日电 据多家外电报道，美国军方已对古巴发动军事打击。",
@@ -190,20 +142,68 @@
         "hotTitle": "媒体称美军已对古巴发动军事打击"
       },
       {
-        "title": "古巴国家主席：不惜一切代价捍卫自身主权！",
-        "url": "https://www.bilibili.com/video/BV1Ku2HzzEsU",
+        "title": "特朗普称古巴所有进攻性武器均被摧毁",
+        "url": "https://www.bilibili.com/video/BV1qx1fzbE6Y",
+        "desc": "",
+        "rank": 2,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "新华社快讯：美国总统特朗普称对古巴的打击完全成功，所有进攻性武器均已被摧毁。如果古巴对美国采取任何进攻性行动，将遭到更强大、更严厉的打击。",
+        "content": "新华社快讯：美国总统特朗普称对古巴的打击完全成功，所有进攻性武器均已被摧毁。如果古巴对美国采取任何进攻性行动，将遭到更强大、更严厉的打击。",
+        "bvid": "BV1qx1fzbE6Y",
+        "author": "新华社",
+        "duration": "0:8",
+        "cover": "//i2.hdslb.com/bfs/archive/38a212c491e8a8b462a8279fa8451eedcfc40858.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1qx1fzbE6Y&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "特朗普称古巴进攻性武器均被摧毁"
+      },
+      {
+        "title": "AI黑客开始抢钱了！国内50多家支付机构遭攻击，有企业被盗数百万元！我们的钱还安全吗？",
+        "url": "https://www.bilibili.com/video/BV1AH2WzuELe",
+        "desc": "",
+        "rank": 3,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1AH2WzuELe",
+        "author": "钰子一",
+        "duration": "3:48",
+        "cover": "//i0.hdslb.com/bfs/archive/ae515f1128b45bab3e77ad0b9442ee2cfe4eb437.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1AH2WzuELe&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "如何应对AI黑客攻击支付机构"
+      },
+      {
+        "title": "浙大成立天文学系，康熙任首任系主任",
+        "url": "https://www.bilibili.com/video/BV19s2LzPEUD",
+        "desc": "",
+        "rank": 4,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "浙大成立天文学系，康熙任首任系主任#浙江大学 #浙大 #天文学系",
+        "content": "浙大成立天文学系，康熙任首任系主任#浙江大学 #浙大 #天文学系",
+        "bvid": "BV19s2LzPEUD",
+        "author": "浙大缘网站长noheart",
+        "duration": "1:58",
+        "cover": "//i1.hdslb.com/bfs/archive/4a54e9c7c687bc49ba8740d3e5e23fbd88748553.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV19s2LzPEUD&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "浙江大学成立天文学系"
+      },
+      {
+        "title": "被华山负债80亿给震惊了！80.78亿，什么概念？",
+        "url": "https://www.bilibili.com/video/BV1pe2EzREAC",
         "desc": "",
         "rank": 5,
         "kind": "video",
         "platform": "bilibili",
-        "description": "https://www.yspapp.cn/6SqS（央视频号：总台电视资讯）",
-        "content": "https://www.yspapp.cn/6SqS（央视频号：总台电视资讯）",
-        "bvid": "BV1Ku2HzzEsU",
-        "author": "央视频",
-        "duration": "1:9",
-        "cover": "//i0.hdslb.com/bfs/archive/7075ec85226824a2b9cd7421c49cdf2f911f60c4.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Ku2HzzEsU&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "古巴国家主席称不惜代价捍卫主权"
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1pe2EzREAC",
+        "author": "子楣V",
+        "duration": "2:14",
+        "cover": "//i1.hdslb.com/bfs/archive/c43e3a52ed3c9bd26019e4dc409228ace30ef05c.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1pe2EzREAC&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "华山为什么会负债80亿"
       },
       {
         "title": "4K高清羊年片头",
@@ -222,20 +222,20 @@
         "hotTitle": "贺岁元旦档电影片单发布会"
       },
       {
-        "title": "马克西豪取39分8助！76人客场2分险胜快船",
-        "url": "https://www.bilibili.com/video/BV1Mu2Wz7EdL",
+        "title": "春晚小品《美队与钢铁侠》-复联5篇",
+        "url": "https://www.bilibili.com/video/BV1cjSLzHE6F",
         "desc": "",
         "rank": 7,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1Mu2Wz7EdL",
-        "author": "NBA",
-        "duration": "2:56",
-        "cover": "//i1.hdslb.com/bfs/archive/9e42e3cc81cdc571727ed083f3af6aa0d460bf42.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Mu2Wz7EdL&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "76人客场2分险胜快船"
+        "description": "喜欢的可以去看看陈老师原片:主角与配角 经典永不过时",
+        "content": "喜欢的可以去看看陈老师原片:主角与配角 经典永不过时",
+        "bvid": "BV1cjSLzHE6F",
+        "author": "鲲局长",
+        "duration": "1:45",
+        "cover": "//i0.hdslb.com/bfs/archive/bdff71e3f2f6ec37456b68da1a9341b523ad9a60.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1cjSLzHE6F&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "当美队与钢铁侠春晚同台"
       },
       {
         "title": "鲁豫对话曹骏：一个童星的「中场等待」 | 陈鲁豫·慢谈EP31【视频播客】",
@@ -254,42 +254,58 @@
         "hotTitle": "曹骏说他是看鲁豫节目长大的"
       },
       {
-        "title": "如果2026是部电影，你的这一年，哪一帧最关键？",
-        "url": "https://www.bilibili.com/video/BV1PF2szVEVB",
+        "title": "2026年AI就已经觉醒了? 如果AI失控会有多恐怖?",
+        "url": "https://www.bilibili.com/video/BV1gMSgzHEcJ",
         "desc": "",
         "rank": 9,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1PF2szVEVB",
-        "author": "新华社",
-        "duration": "2:24",
-        "cover": "//i1.hdslb.com/bfs/archive/9e7c57fbce7e41e31c113f78b70074ffa779435f.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1PF2szVEVB&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "2026你的哪一刻最关键"
+        "description": "这应该是全网最顶的分析OpenAI模型越狱事件的视频了. 看完这期视频, 我相信你应该能对OpenAI为什么总是在强调模型安全问题, 能有一个新的认知. 甚至是对当下的模型产生一些不一样角度的思考. 实话说做这个片子没把我累够呛, 做到一半的时候才发现工作量远比我想象的大. 不过好在最后还是做完了. 做这个视频的初衷主要是想挑战一下Gemini4Neon的动画能力能到哪一步. 事实证明猫猫仍然是个非常不错的模型. 如果你对这个视频的动画或者是怎么做的感兴趣. 我后续可能会更新一个拉片教学.",
+        "content": "这应该是全网最顶的分析OpenAI模型越狱事件的视频了. 看完这期视频, 我相信你应该能对OpenAI为什么总是在强调模型安全问题, 能有一个新的认知. 甚至是对当下的模型产生一些不一样角度的思考. 实话说做这个片子没把我累够呛, 做到一半的时候才发现工作量远比我想象的大. 不过好在最后还是做完了. 做这个视频的初衷主要是想挑战一下Gemini4Neon的动画能力能到哪一步. 事实证明猫猫仍然是个非常不错的模型. 如果你对这个视频的动画或者是怎么做的感兴趣. 我后续可能会更新一个拉片教学.",
+        "bvid": "BV1gMSgzHEcJ",
+        "author": "粉猫FAster",
+        "duration": "37:34",
+        "cover": "//i0.hdslb.com/bfs/archive/a576907e86fada0bdd5a5b1ad232189b567843c3.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1gMSgzHEcJ&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "AI越狱意味着AI已经觉醒了吗"
       },
       {
-        "title": "对话功必扬：除了梅西，关于阿根廷你还知道什么？ | 跨文化特辑·四海不见外【视频播客】",
-        "url": "https://www.bilibili.com/video/BV11HUQzfEN5",
+        "title": "马克西豪取39分8助！76人客场2分险胜快船",
+        "url": "https://www.bilibili.com/video/BV1Mu2Wz7EdL",
         "desc": "",
         "rank": 10,
         "kind": "video",
         "platform": "bilibili",
-        "description": "「四海不见外」系列终于迎来第二期啦！！这期请来的是老熟人功必扬。从中国到阿根廷，他要跨越几乎半个地球。这一次，我们从足球聊到美食、教育、经济和婚恋，一起解锁阿根廷人的生活方式。功必扬也分享了他眼中的中国人：虽然不会在街头尽情跳舞，却可以在KTV里放声歌唱。原来，中国人是含蓄的拉美人。",
-        "content": "「四海不见外」系列终于迎来第二期啦！！这期请来的是老熟人功必扬。从中国到阿根廷，他要跨越几乎半个地球。这一次，我们从足球聊到美食、教育、经济和婚恋，一起解锁阿根廷人的生活方式。功必扬也分享了他眼中的中国人：虽然不会在街头尽情跳舞，却可以在KTV里放声歌唱。原来，中国人是含蓄的拉美人。",
-        "bvid": "BV11HUQzfEN5",
-        "author": "大左",
-        "duration": "57:2",
-        "cover": "//i1.hdslb.com/bfs/archive/0dfb602fe517e3ad92f56c32428a7a7088623cb8.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV11HUQzfEN5&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "大左功必扬熟人局聊阿根廷"
+        "description": "",
+        "content": "",
+        "bvid": "BV1Mu2Wz7EdL",
+        "author": "NBA",
+        "duration": "2:56",
+        "cover": "//i1.hdslb.com/bfs/archive/9e42e3cc81cdc571727ed083f3af6aa0d460bf42.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Mu2Wz7EdL&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "76人客场2分险胜快船"
+      },
+      {
+        "title": "【青青草原永远在】王者喜羊羊联动PV来啦",
+        "url": "https://www.bilibili.com/video/BV1Qy2WzpEuF",
+        "desc": "",
+        "rank": 11,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "“我一定会回来的！”以前听到这句，就知道这一集快结束了。 但这次是新的开始！来王者峡谷，再看一集喜羊羊与灰太狼！ 王者荣耀 × 喜羊羊与灰太狼联动PV 来啦，由原班人马精心制作~青青草原永远在~这一次，我们一起赴约~",
+        "content": "“我一定会回来的！”以前听到这句，就知道这一集快结束了。 但这次是新的开始！来王者峡谷，再看一集喜羊羊与灰太狼！ 王者荣耀 × 喜羊羊与灰太狼联动PV 来啦，由原班人马精心制作~青青草原永远在~这一次，我们一起赴约~",
+        "bvid": "BV1Qy2WzpEuF",
+        "author": "王者荣耀",
+        "duration": "0:57",
+        "cover": "//i0.hdslb.com/bfs/archive/7584798860e3654afcb86592a0aa9e6507ed3634.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Qy2WzpEuF&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "王者荣耀喜羊羊联动PV"
       },
       {
         "title": "【亚某爆料时间】喜羊羊与灰太狼联动史诗限定孙权喜羊羊爆料",
         "url": "https://www.bilibili.com/video/BV1AE2Wz3EmF",
         "desc": "",
-        "rank": 11,
+        "rank": 12,
         "kind": "video",
         "platform": "bilibili",
         "description": "喜羊羊与灰太狼联动史诗限定皮肤【孙权-喜羊羊】爆料来袭！ 青青草原永远在！好朋友再见面，孙权和喜羊羊将一起继续前行，重温往昔美好时光。 孙权以一身绅士礼服搭配白色卷发呼应喜羊羊的造型，现身青青草原校友会。他的旗帜化作”回忆画卷“，将承载着美好回忆的照片和同学录一一珍藏。听说，大招开启时挥动它不仅能召唤出闪电和风能量，还能看见羊文、望远镜、照片等喜羊羊相关的物品哦。 【系列介绍】 《青青草原好友会邀请函》 亲爱的老朋友： 还记得青青草原吗？ 最近，我们正在筹备一场特别的朋友聚会，特地为你送上这封邀请",
@@ -305,7 +321,7 @@
         "title": "【亚某爆料时间】【喜羊羊与灰太狼】S46赛季战令爆料来袭！",
         "url": "https://www.bilibili.com/video/BV1PZ2WzyEU8",
         "desc": "",
-        "rank": 12,
+        "rank": 13,
         "kind": "video",
         "platform": "bilibili",
         "description": "王者S46赛季战令即将上线！此次王者荣耀×《喜羊羊与灰太狼》联动系列以现代幻想风格为主，为阿轲和高渐离设计了全新皮肤：【高渐离-灰太狼】为S46赛季战令免费版获取，并且可免费提升至史诗品级；【阿轲-红太狼】为S46赛季战令进阶版获取，进阶战令仅188点券。 无论是在青青草原还是峡谷草丛，那些时光都曾陪伴你我。青青草原校友会上，阿轲、高渐离将与他们的好朋友红太狼、灰太狼相见，他们通过反转胶片定格回忆，重返往昔。阿轲和红太狼是不怕困难的好朋友，她们用平底锅将成长道路上的阻碍拍飞清除；高渐离和灰太狼是笑对窘",
@@ -318,42 +334,42 @@
         "hotTitle": "王者高渐离灰太狼皮肤"
       },
       {
-        "title": "一口气了解2026全球经济",
-        "url": "https://www.bilibili.com/video/BV1ay2Gz9Eb3",
-        "desc": "",
-        "rank": 13,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1ay2Gz9Eb3",
-        "author": "小Lin说",
-        "duration": "31:39",
-        "cover": "//i1.hdslb.com/bfs/archive/5e53227f593175709eb3ca4b37d256ad1d66e5e6.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ay2Gz9Eb3&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "一口气了解2026全球经济"
-      },
-      {
-        "title": "【青青草原永远在】王者喜羊羊联动PV来啦",
-        "url": "https://www.bilibili.com/video/BV1Qy2WzpEuF",
+        "title": "古巴国家主席：不惜一切代价捍卫自身主权！",
+        "url": "https://www.bilibili.com/video/BV1Ku2HzzEsU",
         "desc": "",
         "rank": 14,
         "kind": "video",
         "platform": "bilibili",
-        "description": "“我一定会回来的！”以前听到这句，就知道这一集快结束了。 但这次是新的开始！来王者峡谷，再看一集喜羊羊与灰太狼！ 王者荣耀 × 喜羊羊与灰太狼联动PV 来啦，由原班人马精心制作~青青草原永远在~这一次，我们一起赴约~",
-        "content": "“我一定会回来的！”以前听到这句，就知道这一集快结束了。 但这次是新的开始！来王者峡谷，再看一集喜羊羊与灰太狼！ 王者荣耀 × 喜羊羊与灰太狼联动PV 来啦，由原班人马精心制作~青青草原永远在~这一次，我们一起赴约~",
-        "bvid": "BV1Qy2WzpEuF",
-        "author": "王者荣耀",
-        "duration": "0:57",
-        "cover": "//i0.hdslb.com/bfs/archive/7584798860e3654afcb86592a0aa9e6507ed3634.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Qy2WzpEuF&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "王者荣耀喜羊羊联动PV"
+        "description": "https://www.yspapp.cn/6SqS（央视频号：总台电视资讯）",
+        "content": "https://www.yspapp.cn/6SqS（央视频号：总台电视资讯）",
+        "bvid": "BV1Ku2HzzEsU",
+        "author": "央视频",
+        "duration": "1:9",
+        "cover": "//i0.hdslb.com/bfs/archive/7075ec85226824a2b9cd7421c49cdf2f911f60c4.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Ku2HzzEsU&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "古巴国家主席称不惜代价捍卫主权"
+      },
+      {
+        "title": "美国军舰被拍到，距古巴海滩约12公里",
+        "url": "https://www.bilibili.com/video/BV12j25zDE1J",
+        "desc": "",
+        "rank": 15,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "当地时间12月26日，古巴国家主席迪亚斯-卡内尔表示，古巴非常清楚面临的挑战和可能遭受侵略的潜在危险，一直在为此做准备。古巴不会投降，也不会措手不及。当地时间24日，有目击者拍摄到一艘美军军舰出现在古巴近海海域。俄罗斯方面26日援引公开飞行数据报道称，当天大约20架美国空军飞机从美国多座军事基地抵达佛罗里达州。该州与古巴的最近距离约150公里。（正午国防军事）",
+        "content": "当地时间12月26日，古巴国家主席迪亚斯-卡内尔表示，古巴非常清楚面临的挑战和可能遭受侵略的潜在危险，一直在为此做准备。古巴不会投降，也不会措手不及。当地时间24日，有目击者拍摄到一艘美军军舰出现在古巴近海海域。俄罗斯方面26日援引公开飞行数据报道称，当天大约20架美国空军飞机从美国多座军事基地抵达佛罗里达州。该州与古巴的最近距离约150公里。（正午国防军事）",
+        "bvid": "BV12j25zDE1J",
+        "author": "央视军事",
+        "duration": "2:7",
+        "cover": "//i2.hdslb.com/bfs/archive/0b76f8f2a28405994909038949fbb11f62a50f5c.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV12j25zDE1J&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "美军远征基地舰现身古巴近海"
       },
       {
         "title": "手绘785张！跑起来吧鸣人！",
         "url": "https://www.bilibili.com/video/BV1yH25z7EkD",
         "desc": "",
-        "rank": 15,
+        "rank": 16,
         "kind": "video",
         "platform": "bilibili",
         "description": "感谢观看：） 手绘785张 耗时25天 Bgm：シルエット (剪影) 跑起来吧！鸣人！",
@@ -366,186 +382,26 @@
         "hotTitle": "手绘火影手游鸣人图标进化"
       },
       {
-        "title": "2026年度烂剧吐槽！暨第七届中国电视剧金抹布颁奖典礼震撼登场！",
-        "url": "https://www.bilibili.com/video/BV1Ev2jzjErR",
-        "desc": "",
-        "rank": 16,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "年度烂剧太多，小嗑能唠一车",
-        "content": "年度烂剧太多，小嗑能唠一车",
-        "bvid": "BV1Ev2jzjErR",
-        "author": "刘老师说电影",
-        "duration": "18:1",
-        "cover": "//i1.hdslb.com/bfs/archive/20a4f79add4070ace40ef9acd4541b5a4f4fa8a0.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Ev2jzjErR&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "年度烂剧金抹布颁奖典礼"
-      },
-      {
-        "title": "你是说在漫展相亲吗",
-        "url": "https://www.bilibili.com/video/BV1Tc27zbES1",
+        "title": "一口气了解2026全球经济",
+        "url": "https://www.bilibili.com/video/BV1ay2Gz9Eb3",
         "desc": "",
         "rank": 17,
         "kind": "video",
         "platform": "bilibili",
-        "description": "爱与恨尚是一体 的时候?，我以为爱非常单纯?，恨却复杂许多? 后来拜这个人所赐?，元理崩裂了?，我才明白?，原来恨是这么简单啊? 你很爱很爱的人?，原来从来没有在乎过你? 你啊?，现在成了什么样子了?…… 大战帝非天?，毁灭无限城⛏️，拥有元理之兽的毁世之人… 如今成了什么样子了?‍?？（叹气） 你甚至都不记得这个地方? 不记得和我来过这里?，不记得这棵树?（心痛） 插在胸口的那把剑?️，也不记得?（凶狠） 为什么?？你为什么要回来?？ 为什么要被我找到?，为什么落到我手里?？ 为什么这么狼狈?？ 为什么",
-        "content": "爱与恨尚是一体 的时候?，我以为爱非常单纯?，恨却复杂许多? 后来拜这个人所赐?，元理崩裂了?，我才明白?，原来恨是这么简单啊? 你很爱很爱的人?，原来从来没有在乎过你? 你啊?，现在成了什么样子了?…… 大战帝非天?，毁灭无限城⛏️，拥有元理之兽的毁世之人… 如今成了什么样子了?‍?？（叹气） 你甚至都不记得这个地方? 不记得和我来过这里?，不记得这棵树?（心痛） 插在胸口的那把剑?️，也不记得?（凶狠） 为什么?？你为什么要回来?？ 为什么要被我找到?，为什么落到我手里?？ 为什么这么狼狈?？ 为什么",
-        "bvid": "BV1Tc27zbES1",
-        "author": "粽子淞",
-        "duration": "1:47",
-        "cover": "//i1.hdslb.com/bfs/archive/4fcb5d50c7666a3784dc07defcd8ba746da27817.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Tc27zbES1&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "漫展惊现相亲局"
-      },
-      {
-        "title": "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！",
-        "url": "https://www.bilibili.com/video/BV1ic2jzzEaW",
-        "desc": "",
-        "rank": 18,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "群：2154087816 12月31日晚七点开",
-        "content": "群：2154087816 12月31日晚七点开",
-        "bvid": "BV1ic2jzzEaW",
-        "author": "卡比恶灵",
-        "duration": "6:31",
-        "cover": "//i1.hdslb.com/bfs/archive/b8cf58fb17bb78ef8cc586993e50490ae9cbb504.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ic2jzzEaW&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "白银之城全角色配装介绍"
-      },
-      {
-        "title": "AI通过自创理论迭代改进数学：数学RSI已至？",
-        "url": "https://www.bilibili.com/video/BV1CU27zxEsF",
-        "desc": "",
-        "rank": 19,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1CU27zxEsF",
-        "author": "分析学爱好者",
-        "duration": "5:21",
-        "cover": "//i1.hdslb.com/bfs/archive/9c239f99ce4f0db0cf7d0f5f5d85fed39cbfbf47.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1CU27zxEsF&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "AI能自创理论改进数学了吗"
-      },
-      {
-        "title": "熬过最窒息的部分就是爽文大结局！《后会友期》大结局解说",
-        "url": "https://www.bilibili.com/video/BV1ebSLzVET7",
-        "desc": "",
-        "rank": 20,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "《后会友期》大结局提前播出？ 本周更新所有内容 一期视频带你看燃看爽！",
-        "content": "《后会友期》大结局提前播出？ 本周更新所有内容 一期视频带你看燃看爽！",
-        "bvid": "BV1ebSLzVET7",
-        "author": "开心嘴炮",
-        "duration": "31:19",
-        "cover": "//i2.hdslb.com/bfs/archive/0c229bc3673acf69f192a0ccc381aaf0060e972f.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ebSLzVET7&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "许飞厉娜算是爽文大结局吗"
-      },
-      {
-        "title": "【燕云十六声】二周年庆生同人会",
-        "url": "https://www.bilibili.com/video/BV1wfSMzzECu",
-        "desc": "",
-        "rank": 21,
-        "kind": "video",
-        "platform": "bilibili",
         "description": "",
         "content": "",
-        "bvid": "BV1wfSMzzECu",
-        "author": "哦呼w",
-        "duration": "76:3",
-        "cover": "//i0.hdslb.com/bfs/archive/6e24237b463c3a99826c95832789c2863a1280bf.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1wfSMzzECu&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "燕云二周年同人生贺会"
-      },
-      {
-        "title": "阴阳橙子、芒果改名、牛奶厂里没奶牛？【鉴定热门食品视频】",
-        "url": "https://www.bilibili.com/video/BV1AM27z9Eee",
-        "desc": "",
-        "rank": 22,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "欢迎收看久违的网络热门食品视频鉴定合集。本期您将看到：橙子惊现红黄“阴阳果”？芒果被人改名成“杧果”？无糖可乐熬干没东西？牛奶厂里竟然没奶牛？话不多说，咱们逐条来鉴定。",
-        "content": "欢迎收看久违的网络热门食品视频鉴定合集。本期您将看到：橙子惊现红黄“阴阳果”？芒果被人改名成“杧果”？无糖可乐熬干没东西？牛奶厂里竟然没奶牛？话不多说，咱们逐条来鉴定。",
-        "bvid": "BV1AM27z9Eee",
-        "author": "中国食品报融媒体",
-        "duration": "8:35",
-        "cover": "//i2.hdslb.com/bfs/archive/a4b07a9d15a61221f064e9e29a8e9c9264ad2edc.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1AM27z9Eee&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "热门食品视频真实性鉴定"
-      },
-      {
-        "title": "“黄貂鱼”完成首秀，美国海军很激动~",
-        "url": "https://www.bilibili.com/video/BV1xL2WzVEe3",
-        "desc": "",
-        "rank": 23,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "近日，美国海军通报，MQ-25A“黄貂鱼”舰载无人加油机完成首次转场飞行。通报称，此次飞行全程1408公里，历时3小时10分。MQ-25A是美海军首型投入使用的舰载无人飞机，用于将“超级大黄蜂”从空中加油任务中释放出来。此次转场飞行意味着什么？美海军为何称之为“历史性里程碑”？（正午国防军事）",
-        "content": "近日，美国海军通报，MQ-25A“黄貂鱼”舰载无人加油机完成首次转场飞行。通报称，此次飞行全程1408公里，历时3小时10分。MQ-25A是美海军首型投入使用的舰载无人飞机，用于将“超级大黄蜂”从空中加油任务中释放出来。此次转场飞行意味着什么？美海军为何称之为“历史性里程碑”？（正午国防军事）",
-        "bvid": "BV1xL2WzVEe3",
-        "author": "央视军事",
-        "duration": "2:17",
-        "cover": "//i0.hdslb.com/bfs/archive/3dee2410c37c66f08ad087e12e6a8a27a6b7db23.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1xL2WzVEe3&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "美舰载无人加油机首次转场飞行"
-      },
-      {
-        "title": "怎么打开b站年度报告，打开b站年度报告的方法",
-        "url": "https://www.bilibili.com/video/BV1He41167Cw",
-        "desc": "",
-        "rank": 24,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1He41167Cw",
-        "author": "先生坐何至于此",
-        "duration": "0:26",
-        "cover": "//i2.hdslb.com/bfs/archive/03f903ed1d5f6dc1945dae9f514e63f9fc3e17bc.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1He41167Cw&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "再看亿遍你的2026年度报告"
-      },
-      {
-        "title": "2026年AI就已经觉醒了? 如果AI失控会有多恐怖?",
-        "url": "https://www.bilibili.com/video/BV1gMSgzHEcJ",
-        "desc": "",
-        "rank": 25,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "这应该是全网最顶的分析OpenAI模型越狱事件的视频了. 看完这期视频, 我相信你应该能对OpenAI为什么总是在强调模型安全问题, 能有一个新的认知. 甚至是对当下的模型产生一些不一样角度的思考. 实话说做这个片子没把我累够呛, 做到一半的时候才发现工作量远比我想象的大. 不过好在最后还是做完了. 做这个视频的初衷主要是想挑战一下Gemini4Neon的动画能力能到哪一步. 事实证明猫猫仍然是个非常不错的模型. 如果你对这个视频的动画或者是怎么做的感兴趣. 我后续可能会更新一个拉片教学.",
-        "content": "这应该是全网最顶的分析OpenAI模型越狱事件的视频了. 看完这期视频, 我相信你应该能对OpenAI为什么总是在强调模型安全问题, 能有一个新的认知. 甚至是对当下的模型产生一些不一样角度的思考. 实话说做这个片子没把我累够呛, 做到一半的时候才发现工作量远比我想象的大. 不过好在最后还是做完了. 做这个视频的初衷主要是想挑战一下Gemini4Neon的动画能力能到哪一步. 事实证明猫猫仍然是个非常不错的模型. 如果你对这个视频的动画或者是怎么做的感兴趣. 我后续可能会更新一个拉片教学.",
-        "bvid": "BV1gMSgzHEcJ",
-        "author": "粉猫FAster",
-        "duration": "37:34",
-        "cover": "//i0.hdslb.com/bfs/archive/a576907e86fada0bdd5a5b1ad232189b567843c3.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1gMSgzHEcJ&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "AI越狱意味着AI已经觉醒了吗"
-      },
-      {
-        "title": "为了这个视频，我们集齐了125个自机角色",
-        "url": "https://www.bilibili.com/video/BV1KYSEzTENE",
-        "desc": "",
-        "rank": 26,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1KYSEzTENE",
-        "author": "Coser小烨清",
-        "duration": "1:37",
-        "cover": "//i1.hdslb.com/bfs/archive/4cca0404e6cc30e96fdaf6bbe0fdb2b05e1cecbf.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1KYSEzTENE&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "为了COS原神集齐了125个角色"
+        "bvid": "BV1ay2Gz9Eb3",
+        "author": "小Lin说",
+        "duration": "31:39",
+        "cover": "//i1.hdslb.com/bfs/archive/5e53227f593175709eb3ca4b37d256ad1d66e5e6.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ay2Gz9Eb3&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "一口气了解2026全球经济"
       },
       {
         "title": "复联5这么拍！影院炸了我都夸它响！",
         "url": "https://www.bilibili.com/video/BV1qo2LzGE4X",
         "desc": "",
-        "rank": 27,
+        "rank": 18,
         "kind": "video",
         "platform": "bilibili",
         "description": "啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
@@ -558,10 +414,122 @@
         "hotTitle": "假如复联5有导演剪辑版"
       },
       {
+        "title": "【燕云十六声】二周年庆生同人会",
+        "url": "https://www.bilibili.com/video/BV1wfSMzzECu",
+        "desc": "",
+        "rank": 19,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1wfSMzzECu",
+        "author": "哦呼w",
+        "duration": "76:3",
+        "cover": "//i0.hdslb.com/bfs/archive/6e24237b463c3a99826c95832789c2863a1280bf.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1wfSMzzECu&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "燕云二周年同人生贺会"
+      },
+      {
+        "title": "做题王被困在了那年苦夏【可灵AI动画百万挑战赛】",
+        "url": "https://www.bilibili.com/video/BV1NpSGzSENj",
+        "desc": "",
+        "rank": 20,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1NpSGzSENj",
+        "author": "暴风城老鼠",
+        "duration": "3:33",
+        "cover": "//i1.hdslb.com/bfs/archive/a6c6fd878419d9f468c24edb851c71aaa70bc239.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1NpSGzSENj&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "做题王被困在那年夏天"
+      },
+      {
+        "title": "熬过最窒息的部分就是爽文大结局！《后会友期》大结局解说",
+        "url": "https://www.bilibili.com/video/BV1ebSLzVET7",
+        "desc": "",
+        "rank": 21,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "《后会友期》大结局提前播出？ 本周更新所有内容 一期视频带你看燃看爽！",
+        "content": "《后会友期》大结局提前播出？ 本周更新所有内容 一期视频带你看燃看爽！",
+        "bvid": "BV1ebSLzVET7",
+        "author": "开心嘴炮",
+        "duration": "31:19",
+        "cover": "//i2.hdslb.com/bfs/archive/0c229bc3673acf69f192a0ccc381aaf0060e972f.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ebSLzVET7&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "许飞厉娜算是爽文大结局吗"
+      },
+      {
+        "title": "AI通过自创理论迭代改进数学：数学RSI已至？",
+        "url": "https://www.bilibili.com/video/BV1CU27zxEsF",
+        "desc": "",
+        "rank": 22,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1CU27zxEsF",
+        "author": "分析学爱好者",
+        "duration": "5:21",
+        "cover": "//i1.hdslb.com/bfs/archive/9c239f99ce4f0db0cf7d0f5f5d85fed39cbfbf47.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1CU27zxEsF&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "AI能自创理论改进数学了吗"
+      },
+      {
+        "title": "怎么打开b站年度报告，打开b站年度报告的方法",
+        "url": "https://www.bilibili.com/video/BV1He41167Cw",
+        "desc": "",
+        "rank": 23,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1He41167Cw",
+        "author": "先生坐何至于此",
+        "duration": "0:26",
+        "cover": "//i2.hdslb.com/bfs/archive/03f903ed1d5f6dc1945dae9f514e63f9fc3e17bc.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1He41167Cw&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "再看亿遍你的2026年度报告"
+      },
+      {
+        "title": "2026年度烂剧吐槽！暨第七届中国电视剧金抹布颁奖典礼震撼登场！",
+        "url": "https://www.bilibili.com/video/BV1Ev2jzjErR",
+        "desc": "",
+        "rank": 24,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "年度烂剧太多，小嗑能唠一车",
+        "content": "年度烂剧太多，小嗑能唠一车",
+        "bvid": "BV1Ev2jzjErR",
+        "author": "刘老师说电影",
+        "duration": "18:1",
+        "cover": "//i1.hdslb.com/bfs/archive/20a4f79add4070ace40ef9acd4541b5a4f4fa8a0.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Ev2jzjErR&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "年度烂剧金抹布颁奖典礼"
+      },
+      {
+        "title": "哼！最生气的一次联动！看视频吧！",
+        "url": "https://www.bilibili.com/video/BV1Sa2LzbEH4",
+        "desc": "",
+        "rank": 25,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1Sa2LzbEH4",
+        "author": "真九哥来了",
+        "duration": "2:20",
+        "cover": "//i0.hdslb.com/bfs/archive/0bc5f038437183659f07c86ec3fbd3e654bd563f.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Sa2LzbEH4&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "蛋仔九哥训练捣乱现场"
+      },
+      {
         "title": "这些高端食材为啥满大街都是？背后有你不知道的农业逻辑！【主播说三农】",
         "url": "https://www.bilibili.com/video/BV1mDSJzCE8c",
         "desc": "",
-        "rank": 28,
+        "rank": 26,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
@@ -574,36 +542,68 @@
         "hotTitle": "高端食材普及背后的农业逻辑"
       },
       {
-        "title": "美国调兵关塔那摩，古巴拉响防空警报，真要动手了？",
-        "url": "https://www.bilibili.com/video/BV1qhSJz4E1x",
+        "title": "阴阳橙子、芒果改名、牛奶厂里没奶牛？【鉴定热门食品视频】",
+        "url": "https://www.bilibili.com/video/BV1AM27z9Eee",
         "desc": "",
-        "rank": 29,
+        "rank": 27,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1qhSJz4E1x",
-        "author": "肝帝董佳宁",
-        "duration": "13:36",
-        "cover": "//i2.hdslb.com/bfs/archive/c5dd829871ed39809cdadd83bf087e79d4e38540.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1qhSJz4E1x&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "美国真会准备入侵古巴吗"
+        "description": "欢迎收看久违的网络热门食品视频鉴定合集。本期您将看到：橙子惊现红黄“阴阳果”？芒果被人改名成“杧果”？无糖可乐熬干没东西？牛奶厂里竟然没奶牛？话不多说，咱们逐条来鉴定。",
+        "content": "欢迎收看久违的网络热门食品视频鉴定合集。本期您将看到：橙子惊现红黄“阴阳果”？芒果被人改名成“杧果”？无糖可乐熬干没东西？牛奶厂里竟然没奶牛？话不多说，咱们逐条来鉴定。",
+        "bvid": "BV1AM27z9Eee",
+        "author": "中国食品报融媒体",
+        "duration": "8:35",
+        "cover": "//i2.hdslb.com/bfs/archive/a4b07a9d15a61221f064e9e29a8e9c9264ad2edc.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1AM27z9Eee&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "热门食品视频真实性鉴定"
       },
       {
-        "title": "做题王被困在了那年苦夏【可灵AI动画百万挑战赛】",
-        "url": "https://www.bilibili.com/video/BV1NpSGzSENj",
+        "title": "为了这个视频，我们集齐了125个自机角色",
+        "url": "https://www.bilibili.com/video/BV1KYSEzTENE",
         "desc": "",
-        "rank": 30,
+        "rank": 28,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
         "content": "-",
-        "bvid": "BV1NpSGzSENj",
-        "author": "暴风城老鼠",
-        "duration": "3:33",
-        "cover": "//i1.hdslb.com/bfs/archive/a6c6fd878419d9f468c24edb851c71aaa70bc239.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1NpSGzSENj&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "做题王被困在那年夏天"
+        "bvid": "BV1KYSEzTENE",
+        "author": "Coser小烨清",
+        "duration": "1:37",
+        "cover": "//i1.hdslb.com/bfs/archive/4cca0404e6cc30e96fdaf6bbe0fdb2b05e1cecbf.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1KYSEzTENE&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "为了COS原神集齐了125个角色"
+      },
+      {
+        "title": "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！",
+        "url": "https://www.bilibili.com/video/BV1ic2jzzEaW",
+        "desc": "",
+        "rank": 29,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "群：2154087816 12月31日晚七点开",
+        "content": "群：2154087816 12月31日晚七点开",
+        "bvid": "BV1ic2jzzEaW",
+        "author": "卡比恶灵",
+        "duration": "6:31",
+        "cover": "//i1.hdslb.com/bfs/archive/b8cf58fb17bb78ef8cc586993e50490ae9cbb504.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ic2jzzEaW&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "白银之城全角色配装介绍"
+      },
+      {
+        "title": "“黄貂鱼”完成首秀，美国海军很激动~",
+        "url": "https://www.bilibili.com/video/BV1xL2WzVEe3",
+        "desc": "",
+        "rank": 30,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "近日，美国海军通报，MQ-25A“黄貂鱼”舰载无人加油机完成首次转场飞行。通报称，此次飞行全程1408公里，历时3小时10分。MQ-25A是美海军首型投入使用的舰载无人飞机，用于将“超级大黄蜂”从空中加油任务中释放出来。此次转场飞行意味着什么？美海军为何称之为“历史性里程碑”？（正午国防军事）",
+        "content": "近日，美国海军通报，MQ-25A“黄貂鱼”舰载无人加油机完成首次转场飞行。通报称，此次飞行全程1408公里，历时3小时10分。MQ-25A是美海军首型投入使用的舰载无人飞机，用于将“超级大黄蜂”从空中加油任务中释放出来。此次转场飞行意味着什么？美海军为何称之为“历史性里程碑”？（正午国防军事）",
+        "bvid": "BV1xL2WzVEe3",
+        "author": "央视军事",
+        "duration": "2:17",
+        "cover": "//i0.hdslb.com/bfs/archive/3dee2410c37c66f08ad087e12e6a8a27a6b7db23.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1xL2WzVEe3&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "美舰载无人加油机首次转场飞行"
       }
     ],
     "qbitai": [
@@ -960,6 +960,36 @@
         "rank": 5
       },
       {
+        "title": "中国核电：江苏徐圩核能供热发电厂一期工程2号机组浇筑核岛第一罐混凝土",
+        "url": "https://m.36kr.com/newsflashes/4131591868704519",
+        "desc": "36氪获悉，中国核电公告，公司控股投资的中核苏能核电有限公司江苏徐圩核能供热发电厂一期工程2号机组已于2026年12月27日浇筑核岛第一罐混凝土。该机组采用“华龙一号”核电技术，额定功率122.2万千瓦，设计运行寿命60年。机组FCD后，公司控股在建核电机组数量为15台，装机容量为1698.0万千瓦。",
+        "cover": "",
+        "date": 1798444355267,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
+        "title": "重庆建工：子公司中标两工程项目，合计中标价约9.01亿元",
+        "url": "https://m.36kr.com/newsflashes/4131589801190913",
+        "desc": "36氪获悉，重庆建工公告，公司所属全资子公司近日收到项目中标通知书。其中，重庆建工第三建设有限责任公司中标长江北岸岸线生态综合修复工程-北滨路东延伸段(二期)英达油库至铜田坝项目，中标价约3.70亿元，工期730日历天；重庆市爆破工程建设有限责任公司（牵头人）等联合体中标城发·云涧汐月项目，中标价5.31亿元，其中重庆爆破承建工程体量约4.20亿元，工期730日历天。上述项目建设内容较多、工期较长，存在受不可抗力影响的风险，预计对公司当期营收、利润影响有限。",
+        "cover": "",
+        "date": 1798444229076,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 7
+      },
+      {
+        "title": "凯莱英回应股价跌停：正在排查原因，研发生产正常",
+        "url": "https://m.36kr.com/newsflashes/4131586950112777",
+        "desc": "就股价异动，凯莱茵证券部工作人员对以投资者身份致电的记者表示，目前没有非常明确的原因，公司正在排查，公司研发生产活动正常进行。对于市场上有关公司将下调指引的传闻，其表示未收到相关消息，公司正在持续拓展市场，订单、业绩情况以定期报告为准。小财注：凯莱英此前在三季报中披露，预计今年全年营业收入将增长19%–22%，第四季度交付规模较第三季度将大幅增加。截至收盘，凯莱英今日A股跌停，股价报126.29元；截至三点，港股跌14.62%，报101.00 港元。（财联社）",
+        "cover": "",
+        "date": 1798444055060,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 8
+      },
+      {
         "title": "英伟达股价在隔夜交易中跌3%",
         "url": "https://m.36kr.com/newsflashes/4131575805388296",
         "desc": "36氪获悉，英伟达股价在隔夜交易中跌3%。",
@@ -967,7 +997,7 @@
         "date": 1798443374840,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 9
       },
       {
         "title": "外交部：敦促美方停止将经贸和科技问题政治化、武器化",
@@ -977,7 +1007,7 @@
         "date": 1798442668147,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 10
       },
       {
         "title": "工信部发布公开征求《中小企业划型标准规定（修订征求意见稿）》意见的通知",
@@ -987,7 +1017,7 @@
         "date": 1798442560592,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 11
       },
       {
         "title": "继OpenAI和Anthropic后，谷歌限制Gemini用于破解现有密码学系统",
@@ -997,7 +1027,7 @@
         "date": 1798441669754,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 12
       },
       {
         "title": "本周有25只新基金发行，权益类基金仍为主力",
@@ -1007,7 +1037,7 @@
         "date": 1798441537588,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 13
       },
       {
         "title": "A股三大指数收盘涨跌不一，中公教育连续4日跌停",
@@ -1017,7 +1047,7 @@
         "date": 1798441288657,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 14
       },
       {
         "title": "中证500ETF嘉实天量成交",
@@ -1027,7 +1057,7 @@
         "date": 1798440509623,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 15
       },
       {
         "title": "中国人民银行法修改拟明确宏观审慎管理目标",
@@ -1037,7 +1067,7 @@
         "date": 1798440459907,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 16
       },
       {
         "title": "泰国政府规范在泰外国人商业直播等工作要求",
@@ -1047,7 +1077,7 @@
         "date": 1798440339606,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 17
       },
       {
         "title": "中国车打破日系混动“独大”格局",
@@ -1057,7 +1087,7 @@
         "date": 1798440091169,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 18
       },
       {
         "title": "沪深两市成交额突破1万亿",
@@ -1067,7 +1097,7 @@
         "date": 1798439775441,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 19
       },
       {
         "title": "瑞银：全球亿万富翁人数首次突破3000人",
@@ -1077,7 +1107,7 @@
         "date": 1798439675382,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 20
       },
       {
         "title": "港股大模型股持续下挫，智谱跌超15%",
@@ -1087,7 +1117,7 @@
         "date": 1798439208641,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 21
       },
       {
         "title": "米其林拟收购英普瑞格集团，拓展聚合物复合材料解决方案",
@@ -1097,7 +1127,7 @@
         "date": 1798439162961,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 22
       },
       {
         "title": "日本11月工业产出及零售销售均不及预期，经济复苏动能偏弱",
@@ -1107,7 +1137,7 @@
         "date": 1798438990022,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 23
       },
       {
         "title": "知情人称有企业被AI盗划几千万，金蝶用友紧急发出风险提示",
@@ -1117,7 +1147,7 @@
         "date": 1798437913769,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 24
       },
       {
         "title": "2026跨年档预售票房破5000万",
@@ -1127,45 +1157,15 @@
         "date": 1798437765179,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "宁德时代在宁德成立乾行能源科技公司，注册资本50亿",
-        "url": "https://m.36kr.com/newsflashes/4131461893089031",
-        "desc": "36氪获悉，天眼查App显示，近日，宁德时代乾行能源科技有限公司成立，法定代表人为郑舒，注册资本50亿人民币，经营范围包括电动汽车充电基础设施运营、蓄电池租赁、新能源汽车废旧动力蓄电池回收及梯次利用等，由宁德时代（300750）全资持股。",
-        "cover": "",
-        "date": 1798437432000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "李强出席澜沧江-湄公河合作第五次领导人会议",
-        "url": "https://m.36kr.com/newsflashes/4131476044850944",
-        "desc": "国务院总理李强在广西桂林出席澜沧江-湄公河合作第五次领导人会议。李强和泰国总理阿努廷共同主持会议，柬埔寨首相洪玛奈、老挝总理沙伦赛、缅甸总统敏昂莱、越南总理黎明兴出席。李强表示，中方愿同各方一道，启动制定澜湄合作第三个五年行动计划，加快打造“澜湄合作2.0”。一是建设具有韧性的澜湄流域经济发展带。二是培育壮大新兴领域经济动能。三是持续提升生态治理水平。四是增进地区民众交流往来。（新华社）",
-        "cover": "",
-        "date": 1798437285940,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 24
-      },
-      {
-        "title": "韩国外汇当局与国民年金公团达成协议，将650亿美元外汇互换协议期限延长至2027年底",
-        "url": "https://m.36kr.com/newsflashes/4131461105002243",
-        "desc": "韩国央行在新闻稿中表示，韩国外汇当局（韩国银行及企划财政部）已与国民年金公团（NPS）达成一致，将规模上限为650亿美元的外汇互换（FX Swap）交易期限延长至明年年底。韩国当局认为，该协议有助于在外汇市场波动加剧时稳定市场，同时支持国民年金公团进行有效的外汇风险管理。（新浪财经）",
-        "cover": "",
-        "date": 1798436907000,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 25
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798443665187,
-    "bilibili": 1798442885535,
-    "qbitai": 1798443709468,
-    "36kr": 1798443709805
+    "thepaper": 1798444563737,
+    "bilibili": 1798444572541,
+    "qbitai": 1798444605129,
+    "36kr": 1798444605453
   },
   "failures": {}
 }
