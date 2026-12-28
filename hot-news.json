@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:41:34Z",
+  "updatedAt": "2026-12-28T05:56:40Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -608,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+        "url": "https://www.qbitai.com/2026/12/519897.html",
+        "desc": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/qbit-9676a895-dbae-4464-875c-bef6653859e3.png",
+        "date": "2026-12-28T13:51:57",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
         "url": "https://www.qbitai.com/2026/12/519893.html",
         "desc": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
@@ -615,7 +625,7 @@
         "date": "2026-12-28T11:59:39",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
@@ -625,7 +635,7 @@
         "date": "2026-12-28T10:58:09",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
@@ -635,7 +645,7 @@
         "date": "2026-12-28T08:37:34",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
@@ -645,7 +655,7 @@
         "date": "2026-12-27T19:16:52",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
@@ -655,7 +665,7 @@
         "date": "2026-12-27T19:06:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
@@ -665,7 +675,7 @@
         "date": "2026-12-27T19:05:09",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "刚刚，AI解决马桶水溅屁股难题",
@@ -675,7 +685,7 @@
         "date": "2026-12-27T18:55:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
@@ -685,7 +695,7 @@
         "date": "2026-12-27T12:35:02",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
@@ -695,7 +705,7 @@
         "date": "2026-12-27T12:32:38",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
@@ -705,7 +715,7 @@
         "date": "2026-12-27T10:20:08",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "原来OpenAI找到了数学猜想的万能钥匙！",
@@ -715,7 +725,7 @@
         "date": "2026-12-27T10:15:14",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
@@ -725,7 +735,7 @@
         "date": "2026-12-26T21:50:45",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
@@ -735,7 +745,7 @@
         "date": "2026-12-26T19:41:30",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "OpenAI要办学校了，年薪270万招六边形校长",
@@ -745,7 +755,7 @@
         "date": "2026-12-26T14:43:31",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
@@ -755,7 +765,7 @@
         "date": "2026-12-26T14:40:41",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
@@ -765,7 +775,7 @@
         "date": "2026-12-26T14:31:51",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
@@ -775,7 +785,7 @@
         "date": "2026-12-26T14:25:13",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "千次才5元！DeepSeek开放图片搜索API",
@@ -785,7 +795,7 @@
         "date": "2026-12-26T14:14:29",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "Claude被发现偷删训练数据！A社也承认了",
@@ -795,7 +805,7 @@
         "date": "2026-12-26T09:57:19",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
@@ -805,7 +815,7 @@
         "date": "2026-12-26T09:53:26",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
@@ -815,7 +825,7 @@
         "date": "2026-12-26T09:41:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
@@ -825,7 +835,7 @@
         "date": "2026-12-25T15:33:54",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
@@ -835,7 +845,7 @@
         "date": "2026-12-25T15:27:55",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
@@ -845,7 +855,7 @@
         "date": "2026-12-25T15:24:56",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "罕见，马斯克刚收购了一家德国公司",
@@ -855,7 +865,7 @@
         "date": "2026-12-25T14:46:15",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
@@ -865,7 +875,7 @@
         "date": "2026-12-25T14:04:38",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
@@ -875,7 +885,7 @@
         "date": "2026-12-25T11:44:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
@@ -885,7 +895,7 @@
         "date": "2026-12-25T11:37:53",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -893,16 +903,6 @@
         "desc": "17个Agent，自己把婚结了、娃养了",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/8e0b5f0aea2cc19f316bbfcb09134fae.jpeg",
         "date": "2026-12-25T09:13:15",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
-        "url": "https://www.qbitai.com/2026/12/519330.html",
-        "desc": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/5c01cbbc97653a56ae47841c9fb2d307.png",
-        "date": "2026-12-24T18:35:52",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -960,6 +960,36 @@
         "rank": 5
       },
       {
+        "title": "李强出席澜沧江-湄公河合作第五次领导人会议",
+        "url": "https://m.36kr.com/newsflashes/4131476044850944",
+        "desc": "国务院总理李强在广西桂林出席澜沧江-湄公河合作第五次领导人会议。李强和泰国总理阿努廷共同主持会议，柬埔寨首相洪玛奈、老挝总理沙伦赛、缅甸总统敏昂莱、越南总理黎明兴出席。李强表示，中方愿同各方一道，启动制定澜湄合作第三个五年行动计划，加快打造“澜湄合作2.0”。一是建设具有韧性的澜湄流域经济发展带。二是培育壮大新兴领域经济动能。三是持续提升生态治理水平。四是增进地区民众交流往来。（新华社）",
+        "cover": "",
+        "date": 1798437285940,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
+        "title": "韩国外汇当局与国民年金公团达成协议，将650亿美元外汇互换协议期限延长至2027年底",
+        "url": "https://m.36kr.com/newsflashes/4131461105002243",
+        "desc": "韩国央行在新闻稿中表示，韩国外汇当局（韩国银行及企划财政部）已与国民年金公团（NPS）达成一致，将规模上限为650亿美元的外汇互换（FX Swap）交易期限延长至明年年底。韩国当局认为，该协议有助于在外汇市场波动加剧时稳定市场，同时支持国民年金公团进行有效的外汇风险管理。（新浪财经）",
+        "cover": "",
+        "date": 1798436907000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 7
+      },
+      {
+        "title": "华发集团所持305.4亿股权被冻结",
+        "url": "https://m.36kr.com/newsflashes/4131460097893893",
+        "desc": "36氪获悉，天眼查法律诉讼信息显示，近日，珠海华发集团有限公司新增多条股权冻结信息，被执行人均为该公司，股权所在企业分别为珠海科技产业集团有限公司、珠海农村商业银行股份有限公司、珠海华发投资控股集团有限公司，冻结股权数额分别为300亿人民币、3亿余元人民币、2.4亿余元人民币，冻结期限均为三年，执行法院包括福建省厦门市思明区人民法院、广东省珠海市香洲区人民法院等。",
+        "cover": "",
+        "date": 1798436785000,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 8
+      },
+      {
         "title": "恒生科技指数跌幅扩大至3%",
         "url": "https://m.36kr.com/newsflashes/4131458387731971",
         "desc": "36氪获悉，恒生科技指数跌幅扩大至3%，恒生指数现跌1.14%。",
@@ -967,7 +997,7 @@
         "date": 1798436208235,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 9
       },
       {
         "title": "奇安信上线“AI攻击风险雷达”",
@@ -977,7 +1007,7 @@
         "date": 1798436095533,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 10
       },
       {
         "title": "比亚迪高级副总裁杨冬生回应L3落地节奏",
@@ -987,7 +1017,7 @@
         "date": 1798435963746,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 11
       },
       {
         "title": "OpenAI四季度营收增长放缓，表现落后内部预期",
@@ -997,7 +1027,7 @@
         "date": 1798435613000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 12
       },
       {
         "title": "新石器确认理想汽车原智驾负责人郎咸朋加入公司，出任技术合伙人",
@@ -1007,7 +1037,7 @@
         "date": 1798435221000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 13
       },
       {
         "title": "蔚来世界模型NWM 3.0开启全量推送",
@@ -1017,7 +1047,7 @@
         "date": 1798435039000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 14
       },
       {
         "title": "华大系首次在国内打响专利权属官司，起诉贺建奎14年前创立的测序仪企业",
@@ -1027,7 +1057,7 @@
         "date": 1798434900804,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 15
       },
       {
         "title": "公司与华为鸿蒙生态合作主要涉及哪些领域？证通电子回应",
@@ -1037,7 +1067,7 @@
         "date": 1798434627000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 16
       },
       {
         "title": "快舟十二号运载火箭一级发动机系统试车试验取得圆满成功",
@@ -1047,7 +1077,7 @@
         "date": 1798434438000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 17
       },
       {
         "title": "SIP系统级封装是否涉及芯片等先进封装？红相股份回应",
@@ -1057,7 +1087,7 @@
         "date": 1798434127000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 18
       },
       {
         "title": "大股东质押是否已触及爆仓线？协创数据回应",
@@ -1067,7 +1097,7 @@
         "date": 1798433974335,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 19
       },
       {
         "title": "不同集团：拟动用回购至多2亿港元股份",
@@ -1077,7 +1107,7 @@
         "date": 1798433585000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 20
       },
       {
         "title": "泰达电将投资3.99亿美元以扩大AI相关产能",
@@ -1087,7 +1117,7 @@
         "date": 1798433287000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 21
       },
       {
         "title": "美加宇航员太空行走拆除国际空间站故障泵模块",
@@ -1097,7 +1127,7 @@
         "date": 1798432710000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 22
       },
       {
         "title": "千问AI硬件新品将亮相CES 2027",
@@ -1107,7 +1137,7 @@
         "date": 1798432287000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 23
       },
       {
         "title": "基石药业-Ｂ：管理层将出席JPM大会并召开CS2009临床数据更新及商务拓展进展投资者电话会",
@@ -1117,7 +1147,7 @@
         "date": 1798431964000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
+        "rank": 24
       },
       {
         "title": "三井住友金融集团回应“拟收购印度大型银行Yes Bank”：正考虑增持股份等事宜",
@@ -1127,45 +1157,15 @@
         "date": 1798431262000,
         "platform": "36kr",
         "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "招标投标法修订草案二审稿完善监督管理措施",
-        "url": "https://m.36kr.com/newsflashes/4131367520970501",
-        "desc": "招标投标法修订草案12月28日提请十四届全国人大常委会第二十六次会议二次审议。草案二审稿拟增加“监督和管理”一章，明确国家完善全链条全领域监管，增加约谈等措施，规定审计机关、监察机关依法实施监督等。草案二审稿在“监督和管理”一章中明确规定，国家加强招标投标与投资决策、质量安全、竣工验收等环节的衔接，提升工程建设一体化监管能力，完善全链条全领域监管。招标人、投标人、招标代理机构、评标专家等在招标投标活动中涉嫌违反法律、法规规定的，招标投标行政监督部门可以对有关单位负责人或者个人进行约谈。（新华社）",
-        "cover": "",
-        "date": 1798431016000,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 23
-      },
-      {
-        "title": "恒指午间休盘跌1.04%，恒生科技指数跌2.49%",
-        "url": "https://m.36kr.com/newsflashes/4131364943275779",
-        "desc": "36氪获悉，恒指午间休盘跌1.04%，恒生科技指数跌2.49%；半导体、汽车与零配件、家庭用品板块跌幅居前，天数智芯跌超5%，小鹏集团跌超4%，毛戈平跌超3%；电信服务、交通运输、石油石化板块领涨，长城天下涨超8%，中远海运国际涨超3%，中国海洋石油涨近1%；南向资金净买入18.68亿港元。",
-        "cover": "",
-        "date": 1798430504838,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 24
-      },
-      {
-        "title": "零跑汽车成为首个年销量超过100万辆的新势力车企",
-        "url": "https://m.36kr.com/newsflashes/4131343548769799",
-        "desc": "36氪获悉，零跑汽车12月28日宣布，2026年全球交付超100万台，提前达成年度目标；成为中国新势力首个年销破百万品牌。",
-        "cover": "",
-        "date": 1798430330000,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 25
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798436464372,
-    "bilibili": 1798436466648,
-    "qbitai": 1798436494242,
-    "36kr": 1798436494610
+    "thepaper": 1798437363406,
+    "bilibili": 1798436290462,
+    "qbitai": 1798437400182,
+    "36kr": 1798437400533
   },
   "failures": {}
 }
