@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:41:41Z",
+  "updatedAt": "2026-12-29T14:56:43Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -574,19 +574,19 @@
         "hotTitle": "高级AI会淘汰普通AI吗"
       },
       {
-        "title": "2026，致敬了不起的你！",
-        "url": "https://www.bilibili.com/video/BV13h2PzhE7j",
+        "title": "认真、努力生活的人，永远闪闪发光！",
+        "url": "https://www.bilibili.com/video/BV1LySAzCEd8",
         "desc": "",
         "rank": 29,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
         "content": "",
-        "bvid": "BV13h2PzhE7j",
+        "bvid": "BV1LySAzCEd8",
         "author": "央视新闻",
-        "duration": "5:20",
-        "cover": "//i1.hdslb.com/bfs/archive/edcd08c5b649d041b964449ea70c7f1d689fc5e1.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV13h2PzhE7j&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "duration": "3:10",
+        "cover": "//i2.hdslb.com/bfs/archive/12362753bb72bc80c34c42d8e6a1fe5f0cdd33fe.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1LySAzCEd8&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "致敬2026了不起的你"
       },
       {
@@ -1152,10 +1152,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798555262853,
-    "bilibili": 1798555271392,
-    "qbitai": 1798555301375,
-    "36kr": 1798555301739
+    "thepaper": 1798556163066,
+    "bilibili": 1798555144287,
+    "qbitai": 1798556203481,
+    "36kr": 1798556203853
   },
   "failures": {}
 }
