@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T11:56:54Z",
-  "liveSourceCount": 3,
+  "updatedAt": "2026-12-30T12:11:41Z",
+  "liveSourceCount": 4,
   "sources": {
     "thepaper": [
       {
@@ -142,10 +142,20 @@
         "hotTitle": "成都AG超玩会战胜长沙TES.A KPL"
       },
       {
-        "title": "谷歌两款Gemini 4代码被盗",
-        "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E4%B8%A4%E6%AC%BEGemini%204%E4%BB%A3%E7%A0%81%E8%A2%AB%E7%9B%97",
+        "title": "谷歌刚参照核武标准管控AI，AI代码就失窃了",
+        "url": "https://www.bilibili.com/video/BV1XZ2CzLEA4",
         "desc": "",
-        "rank": 2
+        "rank": 2,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1XZ2CzLEA4",
+        "author": "分析学爱好者",
+        "duration": "3:53",
+        "cover": "//i0.hdslb.com/bfs/archive/96525cae3390ad12cb6ec53f3c4433dd10165910.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1XZ2CzLEA4&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "谷歌两款Gemini 4代码被盗"
       },
       {
         "title": "詹姆斯41岁最后一战！率领76人狂胜国王43分！",
@@ -598,6 +608,16 @@
     ],
     "qbitai": [
       {
+        "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+        "url": "https://www.qbitai.com/2026/12/520127.html",
+        "desc": "10余款新品齐发，开发者突破100万",
+        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/123-1.png",
+        "date": "2026-12-30T19:51:56",
+        "platform": "qbitai",
+        "kind": "article",
+        "rank": 1
+      },
+      {
         "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
         "url": "https://www.qbitai.com/2026/12/520116.html",
         "desc": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
@@ -605,7 +625,7 @@
         "date": "2026-12-30T18:13:28",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 1
+        "rank": 2
       },
       {
         "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
@@ -615,7 +635,7 @@
         "date": "2026-12-30T16:09:17",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 2
+        "rank": 3
       },
       {
         "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
@@ -625,7 +645,7 @@
         "date": "2026-12-30T15:52:09",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 3
+        "rank": 4
       },
       {
         "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
@@ -635,7 +655,7 @@
         "date": "2026-12-30T14:13:28",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 4
+        "rank": 5
       },
       {
         "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
@@ -645,7 +665,7 @@
         "date": "2026-12-30T14:06:28",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 5
+        "rank": 6
       },
       {
         "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
@@ -655,7 +675,7 @@
         "date": "2026-12-29T17:43:52",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 6
+        "rank": 7
       },
       {
         "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
@@ -665,7 +685,7 @@
         "date": "2026-12-29T17:20:50",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 7
+        "rank": 8
       },
       {
         "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
@@ -675,7 +695,7 @@
         "date": "2026-12-29T15:58:20",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 8
+        "rank": 9
       },
       {
         "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
@@ -685,7 +705,7 @@
         "date": "2026-12-29T14:47:36",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 9
+        "rank": 10
       },
       {
         "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
@@ -695,7 +715,7 @@
         "date": "2026-12-29T12:56:02",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 10
+        "rank": 11
       },
       {
         "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
@@ -705,7 +725,7 @@
         "date": "2026-12-29T11:17:30",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 11
+        "rank": 12
       },
       {
         "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
@@ -715,7 +735,7 @@
         "date": "2026-12-29T10:51:21",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 12
+        "rank": 13
       },
       {
         "title": "刚刚，中国第一家年销百万的新势力诞生了",
@@ -725,7 +745,7 @@
         "date": "2026-12-28T19:49:55",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 13
+        "rank": 14
       },
       {
         "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
@@ -735,7 +755,7 @@
         "date": "2026-12-28T17:56:53",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 14
+        "rank": 15
       },
       {
         "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
@@ -745,7 +765,7 @@
         "date": "2026-12-28T17:03:02",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 15
+        "rank": 16
       },
       {
         "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
@@ -755,7 +775,7 @@
         "date": "2026-12-28T15:32:44",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 16
+        "rank": 17
       },
       {
         "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
@@ -765,7 +785,7 @@
         "date": "2026-12-28T15:02:16",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 17
+        "rank": 18
       },
       {
         "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
@@ -775,7 +795,7 @@
         "date": "2026-12-28T13:51:57",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 18
+        "rank": 19
       },
       {
         "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
@@ -785,7 +805,7 @@
         "date": "2026-12-28T11:59:39",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 19
+        "rank": 20
       },
       {
         "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
@@ -795,7 +815,7 @@
         "date": "2026-12-28T10:58:09",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 20
+        "rank": 21
       },
       {
         "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
@@ -805,7 +825,7 @@
         "date": "2026-12-28T08:37:34",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 21
+        "rank": 22
       },
       {
         "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
@@ -815,7 +835,7 @@
         "date": "2026-12-27T19:16:52",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 22
+        "rank": 23
       },
       {
         "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
@@ -825,7 +845,7 @@
         "date": "2026-12-27T19:06:33",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 23
+        "rank": 24
       },
       {
         "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
@@ -835,7 +855,7 @@
         "date": "2026-12-27T19:05:09",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 24
+        "rank": 25
       },
       {
         "title": "刚刚，AI解决马桶水溅屁股难题",
@@ -845,7 +865,7 @@
         "date": "2026-12-27T18:55:06",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 25
+        "rank": 26
       },
       {
         "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
@@ -855,7 +875,7 @@
         "date": "2026-12-27T12:35:02",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 26
+        "rank": 27
       },
       {
         "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
@@ -865,7 +885,7 @@
         "date": "2026-12-27T12:32:38",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 27
+        "rank": 28
       },
       {
         "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
@@ -875,7 +895,7 @@
         "date": "2026-12-27T10:20:08",
         "platform": "qbitai",
         "kind": "article",
-        "rank": 28
+        "rank": 29
       },
       {
         "title": "原来OpenAI找到了数学猜想的万能钥匙！",
@@ -883,16 +903,6 @@
         "desc": "张量的欧几里得几何",
         "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/article-image-4-8.jpg",
         "date": "2026-12-27T10:15:14",
-        "platform": "qbitai",
-        "kind": "article",
-        "rank": 29
-      },
-      {
-        "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-        "url": "https://www.qbitai.com/2026/12/519737.html",
-        "desc": "曾经的冷门博士，现在被围抢",
-        "cover": "https://www.qbitai.com/wp-content/uploads/2026/12/fb4cf3d6df989f3cefd965fcd0d8ebf5.jpeg",
-        "date": "2026-12-26T21:50:45",
         "platform": "qbitai",
         "kind": "article",
         "rank": 30
@@ -930,6 +940,26 @@
         "rank": 3
       },
       {
+        "title": "外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本",
+        "url": "https://m.36kr.com/newsflashes/4134668917434120",
+        "desc": "为规范外卖平台补贴行为（指外卖平台为促进外卖商品交易，通过红包、满减、价款减免、返现等方式降低实际交易价格的行为），促进形成优质优价、良性竞争的市场秩序，推动行业创新和健康发展，市场监管总局发布《外卖平台补贴行为规范十条》。一、外卖平台开展补贴活动应当坚持公平、合理、无歧视原则，确保公平对待平台内经营者、外卖骑手、消费者等各方主体。二、外卖平台应当通过提升服务水平、提高产品质量开展良性竞争，不得通过长期、大额补贴排除、限制市场竞争，扰乱市场竞争秩序。三、外卖平台投入资金开展补贴活动应当利用经营收入、自有资金等合法合规资金，不得利用资本优势实施垄断、不正当竞争等行为。四、外卖平台不得利用平台规则、流量、算法、技术等，通过惩罚性、激励性等措施，强制或者变相强制平台内经营者参加平台开展的补贴活动，要求或者变相要求平台内经营者、外卖骑手承担补贴成本。五、外卖平台开展补贴活动不得导致平台内经营者以低于成本的价格销售商品，扰乱正常价格秩序。六、外卖平台开展补贴活动，需至少提前7日向社会公开补贴交易规则的主要信息，接受社会监督。七、外卖平台开展补贴活动，向社会公开的交易规则主要信息包括：补贴的金额、构成和类型；补贴的活动规则和实施方式；实施补贴的开始和结束时间；其他需要说明的情况。八、外卖平台在补贴活动开展前和实施后，可向社会公开补贴对市场秩序和社会公共利益影响的自评报告，重点评估对其他平台以及平台内经营者、外卖骑手、消费者可能产生的影响等，接受社会监督。九、外卖平台应当严格遵守《中华人民共和国反垄断法》《中华人民共和国反不正当竞争法》《中华人民共和国价格法》《中华人民共和国电子商务法》《中华人民共和国食品安全法》等法律法规规定，自觉规范补贴行为，落实平台主体责任，维护市场秩序。十、外卖平台违反法律法规开展补贴活动，任何单位和个人有权进行举报，市场监管部门将依法开展调查并严肃处理。（央视新闻）",
+        "cover": "",
+        "date": 1798632163417,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 4
+      },
+      {
+        "title": "特斯拉上海超级工厂年内第100万辆整车下线",
+        "url": "https://m.36kr.com/newsflashes/4134664752080385",
+        "desc": "36氪获悉，12月30日，特斯拉上海超级工厂2026年第100万辆整车正式下线。",
+        "cover": "",
+        "date": 1798631909184,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
         "title": "海南矿业：拟5000万元—1亿元回购公司股份",
         "url": "https://m.36kr.com/newsflashes/4134661606696711",
         "desc": "36氪获悉，海南矿业公告，拟5000万元—1亿元回购公司股份，用于员工持股计划或股权激励，回购价格不超过10.71元/股（含）。",
@@ -937,7 +967,7 @@
         "date": 1798631717205,
         "platform": "36kr",
         "kind": "article",
-        "rank": 4
+        "rank": 6
       },
       {
         "title": "*ST航图：12月31日开市起停牌核查",
@@ -947,7 +977,7 @@
         "date": 1798630791102,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 7
       },
       {
         "title": "宇瞳光学：拟3000万元—6000万元回购公司股份",
@@ -957,7 +987,7 @@
         "date": 1798630644559,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 8
       },
       {
         "title": "吉视传媒：董事长等拟增持30万股—60万股公司股份",
@@ -967,7 +997,7 @@
         "date": 1798630542325,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 9
       },
       {
         "title": "津荣天宇：拟定增募资不超2.55亿元，用于具身机器人精密部品产业化项目等",
@@ -977,7 +1007,7 @@
         "date": 1798630174640,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 10
       },
       {
         "title": "*ST中基：控股股东将变更为新业集团",
@@ -987,7 +1017,7 @@
         "date": 1798629504984,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 11
       },
       {
         "title": "中国建筑：近期获得7个重大项目，项目金额合计197.3亿元",
@@ -997,7 +1027,7 @@
         "date": 1798628847710,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 12
       },
       {
         "title": "天津3宗涉宅用地12.23亿元成交，最高溢价率13.88%",
@@ -1007,7 +1037,7 @@
         "date": 1798628758089,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 13
       },
       {
         "title": "桂冠电力：拟约7.01亿元投建曌唐风电项目",
@@ -1017,7 +1047,7 @@
         "date": 1798628172890,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 14
       },
       {
         "title": "荣安地产：董事长拟2000万元—4000万元增持公司股份",
@@ -1027,7 +1057,7 @@
         "date": 1798628057814,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 15
       },
       {
         "title": "智元正式开源AGIBOT WORLD 2026第五期“空间智能”数据集",
@@ -1037,7 +1067,7 @@
         "date": 1798627640923,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 16
       },
       {
         "title": "通灵股份：控股股东拟增持100万股—200万股公司股份",
@@ -1047,7 +1077,7 @@
         "date": 1798627576343,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 17
       },
       {
         "title": "潮宏基：终止发行H股股票并在香港联交所上市",
@@ -1057,7 +1087,7 @@
         "date": 1798627030759,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 18
       },
       {
         "title": "Seedance ARR下半年接近45亿美元？豆包公关负责人：完全错误，实际差距较大",
@@ -1067,7 +1097,7 @@
         "date": 1798626914350,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 19
       },
       {
         "title": "万兴科技旗下万兴剧厂首批接入Sand.ai",
@@ -1077,7 +1107,7 @@
         "date": 1798626689384,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 20
       },
       {
         "title": "机构今日买入三未信安等20股，卖出东方海洋1.22亿元",
@@ -1087,7 +1117,7 @@
         "date": 1798626508995,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 21
       },
       {
         "title": "技源集团：拟3000万元—5000万元回购公司股份",
@@ -1097,7 +1127,7 @@
         "date": 1798626266456,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
+        "rank": 22
       },
       {
         "title": "豫园股份：拟5000万元—1亿元回购公司股份",
@@ -1107,36 +1137,15 @@
         "date": 1798625787848,
         "platform": "36kr",
         "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "中国国新：坚定看好中国资本市场发展前景，坚决当好央企常态化稳市的战略资本力量",
-        "url": "https://m.36kr.com/newsflashes/4134561411556873",
-        "desc": "36氪获悉，据中国国新消息，中国国新控股有限责任公司（以下简称中国国新）坚定看好中国资本市场发展前景，坚决当好长期资本、耐心资本、战略资本，坚定支持央企科技创新和产业创新，助力央企高质量发展。2025年4月以来，中国国新旗下国新投资有限公司相关主体已累计运用股票回购增持专项再贷款及自有资金增持近700亿元，重点投向战略性新兴产业和战略安全领域关键环节的央企上市公司。下一步，中国国新将坚决贯彻落实党中央、国务院关于完善资本市场稳市机制的决策部署，按照国务院国资委健全中央企业常态化稳市机制工作要求，持续发挥国有资本运营公司功能作用，用好用足股票回购增持专项再贷款政策工具，积极开展有关股票增持，更大力度支持科技类央企上市公司，助力央企上市公司高质量发展，为促进资本市场平稳健康运行作出更大贡献。",
-        "cover": "",
-        "date": 1798625601779,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "中国诚通：将用好股票回购增持再贷款政策，坚决做好常态化稳市工作",
-        "url": "https://m.36kr.com/newsflashes/4134560653027075",
-        "desc": "36氪获悉，据中国诚通消息，12月29日，国务院国资委就健全中央企业常态化稳市机制答记者问，明确支持中央企业股票回购增持，将指导中国诚通、中国国新和具备条件的中央企业用好用足股票回购增持贷款，积极开展有关股票回购和增持。作为国有资本运营公司，中国诚通坚定看好中国资本市场发展前景，已累计使用股票回购增持再贷款资金增持上市公司股票超600亿元。后续，中国诚通将全面落实常态化稳市工作部署要求，立足国有资本运营公司定位，用好用足股票回购增持再贷款政策，加大权益资产配置，持续发挥长期资本、耐心资本、战略资本作用，加大力度支持央企科技上市公司，服务央企高质量发展，促进资本市场平稳健康发展。",
-        "cover": "",
-        "date": 1798625555482,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 23
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798631763125,
-    "bilibili": 1798631771489,
-    "36kr": 1798631814721
+    "thepaper": 1798632662610,
+    "bilibili": 1798631717685,
+    "qbitai": 1798632701075,
+    "36kr": 1798632701374
   },
-  "failures": {
-    "qbitai": "RuntimeError('QbitAI JSON not found')"
-  }
+  "failures": {}
 }
