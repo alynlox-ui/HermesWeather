@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:41:39Z",
+  "updatedAt": "2026-12-30T12:56:45Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -126,26 +126,10 @@
     ],
     "bilibili": [
       {
-        "title": "染详镜抢龙切C样样精通！刀锋宝贝首秀打出至锋之剑！AG新阵容零封滔博！",
-        "url": "https://www.bilibili.com/video/BV1N82CzvEod",
-        "desc": "",
-        "rank": 1,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "【2027KPL春季赛】12月30日 成都AG超玩会 3：0 长沙TES.A",
-        "content": "【2027KPL春季赛】12月30日 成都AG超玩会 3：0 长沙TES.A",
-        "bvid": "BV1N82CzvEod",
-        "author": "奇轵",
-        "duration": "4:34",
-        "cover": "//i1.hdslb.com/bfs/archive/08273db88bd7a82e9316055041261dd27a795250.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1N82CzvEod&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "成都AG超玩会战胜长沙TES.A KPL"
-      },
-      {
         "title": "谷歌刚参照核武标准管控AI，AI代码就失窃了",
         "url": "https://www.bilibili.com/video/BV1XZ2CzLEA4",
         "desc": "",
-        "rank": 2,
+        "rank": 1,
         "kind": "video",
         "platform": "bilibili",
         "description": "-",
@@ -161,7 +145,7 @@
         "title": "Anthropic员工：应允许AI杀人；Anthropic要求AI绝不参与杀害大部分人类的行为，Claude内置间谍后门",
         "url": "https://www.bilibili.com/video/BV18w2yzkEiA",
         "desc": "",
-        "rank": 3,
+        "rank": 2,
         "kind": "video",
         "platform": "bilibili",
         "description": "最近，一名叫做Tao Lin的Anthropic的安全保障研究员，公开在访谈视频里说：“我认为，即使你认为人工智能很可能会杀死所有人，从事提升AI能力的研究也仍然可能是正确的。” 当被问到人们是否应该对他感到愤怒时，他笑了：“大家确实该恨我、恨所有造 AI 的人，但被人恨其实也没啥大不了的——我们活在一个泡泡里，我反正不会遇到那些人。” 就有一种AI嘉豪的感觉。 估计这样的人，在Anthropic并不算少数。 具体本视频会来详细分析，感谢赞赏支持。",
@@ -174,42 +158,10 @@
         "hotTitle": "Anthropic研究员为何惹众怒"
       },
       {
-        "title": "《原神》特别EP -「雪落」MV",
-        "url": "https://www.bilibili.com/video/BV1jH2KzLEki",
-        "desc": "",
-        "rank": 4,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "本次特别EP《雪落 And the Snow Falls》，由HOYO-MiX音乐团队制作，由演员Marina Alexandrova表演，由歌手polnalyubvi演唱。 —————————————————— 音乐出品：HOYO-MiX 作曲：李洋（HOYO-MiX） 演唱：polnalyubvi 《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
-        "content": "本次特别EP《雪落 And the Snow Falls》，由HOYO-MiX音乐团队制作，由演员Marina Alexandrova表演，由歌手polnalyubvi演唱。 —————————————————— 音乐出品：HOYO-MiX 作曲：李洋（HOYO-MiX） 演唱：polnalyubvi 《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
-        "bvid": "BV1jH2KzLEki",
-        "author": "原神",
-        "duration": "3:12",
-        "cover": "//i2.hdslb.com/bfs/archive/cc28f7dfdded58c025af9b291f5e139fe026c208.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1jH2KzLEki&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "原神特别EP雪落MV"
-      },
-      {
-        "title": "🧧视频点进来！2027新年必发财！于谦说的",
-        "url": "https://www.bilibili.com/video/BV1Yt2Kz3E6v",
-        "desc": "",
-        "rank": 5,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "2027新年快乐！记得31号晚上一起看b站跨年晚会哦！！！",
-        "content": "2027新年快乐！记得31号晚上一起看b站跨年晚会哦！！！",
-        "bvid": "BV1Yt2Kz3E6v",
-        "author": "三十六贱笑",
-        "duration": "2:11",
-        "cover": "//i1.hdslb.com/bfs/archive/218194dfb8011ba8c3445ea566f9ed17980f7c53.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Yt2Kz3E6v&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "于谦祝你2027新年必发财"
-      },
-      {
         "title": "核弹级交易！追梦浓眉互换东家！勇士奇才谁赚谁亏？追梦能重回勇士吗？",
         "url": "https://www.bilibili.com/video/BV1y82rzdEQf",
         "desc": "",
-        "rank": 6,
+        "rank": 3,
         "kind": "video",
         "platform": "bilibili",
         "description": "追梦格林，安东尼戴维斯互换东家！勇士奇才谁赚谁亏？",
@@ -222,106 +174,26 @@
         "hotTitle": "追梦浓眉互换东家谁赚了"
       },
       {
-        "title": "【重庆狼队信】2026.12.27直播回放",
-        "url": "https://www.bilibili.com/video/BV1nq2nzhEZb",
+        "title": "染详镜抢龙切C样样精通！刀锋宝贝首秀打出至锋之剑！AG新阵容零封滔博！",
+        "url": "https://www.bilibili.com/video/BV1N82CzvEod",
         "desc": "",
-        "rank": 7,
+        "rank": 4,
         "kind": "video",
         "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1nq2nzhEZb",
-        "author": "天才少女信宝",
-        "duration": "89:8",
-        "cover": "//i1.hdslb.com/bfs/archive/5c0c871364295d1dcf18698cc7867a99d1b106af.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1nq2nzhEZb&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "重庆狼队 vs 北京WB KPL"
-      },
-      {
-        "title": "【摇滚圣徒 | 官方MV 】周杰伦 Hosea 柯有伦 杨瑞代 融合摇滚与嘻哈的强劲曲风瞬间点燃全场!!!",
-        "url": "https://www.bilibili.com/video/BV1vx26z6E9x",
-        "desc": "",
-        "rank": 8,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1vx26z6E9x",
-        "author": "杰威尔音乐",
-        "duration": "3:49",
-        "cover": "//i1.hdslb.com/bfs/archive/2fddf696d826f898555ab6134726393585c3d63f.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1vx26z6E9x&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "周杰伦新年单曲MV上线"
-      },
-      {
-        "title": "【B站独家】2026驻美手记：从白宫记者晚宴枪击案到两院翻盘，我亲历的美国大变局",
-        "url": "https://www.bilibili.com/video/BV1ar2GzdESd",
-        "desc": "",
-        "rank": 9,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1ar2GzdESd",
-        "author": "冰汝看美国",
-        "duration": "8:16",
-        "cover": "//i1.hdslb.com/bfs/archive/9cc8159d16600d44306555a1a8bc4ebf8dc8d078.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ar2GzdESd&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "驻美记者回顾2026美国变局"
-      },
-      {
-        "title": "【2026IVL秋季赛】 总决赛 Day1 成都GG vs MRC",
-        "url": "https://www.bilibili.com/video/BV1H52kzdEng",
-        "desc": "",
-        "rank": 10,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "第五人格职业联赛，简称IVL（Identity V League）。是中国大陆地区最高级别的第五人格职业比赛，是每年中国大陆赛区通往第五人格深渊的呼唤COA（Call of the Abyss）全球赛的重要通道之一。同时，IVL还是国内首个非对称对抗竞技职业联赛。",
-        "content": "第五人格职业联赛，简称IVL（Identity V League）。是中国大陆地区最高级别的第五人格职业比赛，是每年中国大陆赛区通往第五人格深渊的呼唤COA（Call of the Abyss）全球赛的重要通道之一。同时，IVL还是国内首个非对称对抗竞技职业联赛。",
-        "bvid": "BV1H52kzdEng",
-        "author": "第五人格赛事",
-        "duration": "241:31",
-        "cover": "//i2.hdslb.com/bfs/archive/25676a33db027487108e649c6bdfa61b38a30080.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1H52kzdEng&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "ACT vs GR IVL秋季赛"
-      },
-      {
-        "title": "【绝区零】3.5版本前瞻直播兑换码、卡池安排、前瞻信息",
-        "url": "https://www.bilibili.com/video/BV1DL2TzME5K",
-        "desc": "",
-        "rank": 11,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1DL2TzME5K",
-        "author": "原神代肝-蛋总",
-        "duration": "0:36",
-        "cover": "//i2.hdslb.com/bfs/archive/afbff8a4a0f291247e1677541aeb650b8601c3b4.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1DL2TzME5K&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "绝区零3.5版本前瞻"
-      },
-      {
-        "title": "羊村第六季（1）",
-        "url": "https://www.bilibili.com/video/BV1Fr2rzJEni",
-        "desc": "",
-        "rank": 12,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "羊村6来啦！！大活真的真的太不容易了， 会加快更新，希望观众老爷喜欢本系列！ 游戏均为节目效果，请勿当真！ 感谢《蛋仔派对》对本节目的倾情赞助！ 感谢大家！祝大家天天开心！！",
-        "content": "羊村6来啦！！大活真的真的太不容易了， 会加快更新，希望观众老爷喜欢本系列！ 游戏均为节目效果，请勿当真！ 感谢《蛋仔派对》对本节目的倾情赞助！ 感谢大家！祝大家天天开心！！",
-        "bvid": "BV1Fr2rzJEni",
-        "author": "小潮院长",
-        "duration": "52:18",
-        "cover": "//i1.hdslb.com/bfs/archive/daba9c65e5e31c81048d9698cab0a9acb6b948d8.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Fr2rzJEni&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "蛋仔羊村系列更新了"
+        "description": "【2027KPL春季赛】12月30日 成都AG超玩会 3：0 长沙TES.A",
+        "content": "【2027KPL春季赛】12月30日 成都AG超玩会 3：0 长沙TES.A",
+        "bvid": "BV1N82CzvEod",
+        "author": "奇轵",
+        "duration": "4:34",
+        "cover": "//i1.hdslb.com/bfs/archive/08273db88bd7a82e9316055041261dd27a795250.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1N82CzvEod&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "成都AG超玩会战胜长沙TES.A KPL"
       },
       {
         "title": "浏览器游戏还能这么玩？【B站AI创造公开赛】",
         "url": "https://www.bilibili.com/video/BV1Nh1ZzTEXB",
         "desc": "",
-        "rank": 13,
+        "rank": 5,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
@@ -334,90 +206,74 @@
         "hotTitle": "UP主自制网页版极限国度"
       },
       {
-        "title": "2026，正在生成年度回忆……",
-        "url": "https://www.bilibili.com/video/BV1k72yzaECE",
+        "title": "《绝区零》世界观PV | 旧都重建计划",
+        "url": "https://www.bilibili.com/video/BV14u2kzFEwL",
         "desc": "",
-        "rank": 14,
+        "rank": 6,
         "kind": "video",
         "platform": "bilibili",
-        "description": "“AI，帮我总结一下2026年。” “好的，请给我一点时间，毕竟，你们这一年太精彩了。”",
-        "content": "“AI，帮我总结一下2026年。” “好的，请给我一点时间，毕竟，你们这一年太精彩了。”",
-        "bvid": "BV1k72yzaECE",
-        "author": "新华社",
-        "duration": "5:37",
-        "cover": "//i2.hdslb.com/bfs/archive/c105aab8116f1ee2d81fb00fff15915f367acf9d.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1k72yzaECE&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "用AI生成2026年度记忆"
+        "description": "《旧都重建计划_第8194版》 撰稿人：Ghost 再改是狗。 …因包含Youkai在内的不可抗力导致的意外状况除外。 -领衔主演- Ghost ‌ -友情参演- 艾什莉·德拉格纳 梅洛·拉蒙蒂娅 洛维塔·佩罗 海德·加德纳 莱欧希娅·艾芙海姆 蕾欧娜·诺克图雅 莉莉丝·安提赫普 —— 欢迎来到罗斯凯利法！—— ▼《绝区零》3.5版本「在我们的时代里」将于1月13日上线！ 3.5版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到共计可领取加密母带×20，参与活动还可瓜分66亿菲林！",
+        "content": "《旧都重建计划_第8194版》 撰稿人：Ghost 再改是狗。 …因包含Youkai在内的不可抗力导致的意外状况除外。 -领衔主演- Ghost ‌ -友情参演- 艾什莉·德拉格纳 梅洛·拉蒙蒂娅 洛维塔·佩罗 海德·加德纳 莱欧希娅·艾芙海姆 蕾欧娜·诺克图雅 莉莉丝·安提赫普 —— 欢迎来到罗斯凯利法！—— ▼《绝区零》3.5版本「在我们的时代里」将于1月13日上线！ 3.5版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到共计可领取加密母带×20，参与活动还可瓜分66亿菲林！",
+        "bvid": "BV14u2kzFEwL",
+        "author": "绝区零",
+        "duration": "21:56",
+        "cover": "//i1.hdslb.com/bfs/archive/b0d188e11f9eb782a0374af81ec55c178ee77fe1.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV14u2kzFEwL&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "绝区零足迹PV"
       },
       {
-        "title": "【战双帕弥什】七周年纪念动画 | 群星的归宿 Your Voice",
-        "url": "https://www.bilibili.com/video/BV1ZDU2zeEJm",
+        "title": "🧧视频点进来！2027新年必发财！于谦说的",
+        "url": "https://www.bilibili.com/video/BV1Yt2Kz3E6v",
         "desc": "",
-        "rank": 15,
+        "rank": 7,
         "kind": "video",
         "platform": "bilibili",
-        "description": "纵使群星无数次坠入火海，于废墟中燃烧，被黑暗反复吞没。 只因听见了你的声音，这条跨越无尽长夜的归途，便不再迷惘。 ——“愿每一位重返家园的地球之子，平安。” 七周年主题曲《群星的归宿 Your Voice》完整版今日陆续上架QQ音乐、酷狗音乐等平台，欢迎指挥官前往收听~ 出品：战双帕弥什 歌手：伊洱盼 作词：Jazzfira 作曲：伊洱盼 编曲：伊洱盼 母带工程师: 赵靖BIG.J @SBMS Beijing 母带录音室: SpeedBumps Music Studio Beijing 监制：战双帕弥什",
-        "content": "纵使群星无数次坠入火海，于废墟中燃烧，被黑暗反复吞没。 只因听见了你的声音，这条跨越无尽长夜的归途，便不再迷惘。 ——“愿每一位重返家园的地球之子，平安。” 七周年主题曲《群星的归宿 Your Voice》完整版今日陆续上架QQ音乐、酷狗音乐等平台，欢迎指挥官前往收听~ 出品：战双帕弥什 歌手：伊洱盼 作词：Jazzfira 作曲：伊洱盼 编曲：伊洱盼 母带工程师: 赵靖BIG.J @SBMS Beijing 母带录音室: SpeedBumps Music Studio Beijing 监制：战双帕弥什",
-        "bvid": "BV1ZDU2zeEJm",
-        "author": "战双帕弥什",
-        "duration": "9:13",
-        "cover": "//i0.hdslb.com/bfs/archive/69e98b8f493372babe9f5a10e1d72627c85f0461.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ZDU2zeEJm&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "战双帕弥什七周年纪念动画"
+        "description": "2027新年快乐！记得31号晚上一起看b站跨年晚会哦！！！",
+        "content": "2027新年快乐！记得31号晚上一起看b站跨年晚会哦！！！",
+        "bvid": "BV1Yt2Kz3E6v",
+        "author": "三十六贱笑",
+        "duration": "2:11",
+        "cover": "//i1.hdslb.com/bfs/archive/218194dfb8011ba8c3445ea566f9ed17980f7c53.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Yt2Kz3E6v&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "于谦祝你2027新年必发财"
       },
       {
-        "title": "挑战翻唱Ado新歌《异于天堂》，唱的太爽了！哈哈哈哈~",
-        "url": "https://www.bilibili.com/video/BV16s2yzoEqu",
+        "title": "《原神》特别EP -「雪落」MV",
+        "url": "https://www.bilibili.com/video/BV1jH2KzLEki",
         "desc": "",
-        "rank": 16,
+        "rank": 8,
         "kind": "video",
         "platform": "bilibili",
-        "description": "【异于天堂】主题曲《《STRANGER THAN HEAVEN》 原唱：Ado Snoop Dogg Tori Kelly 藤原聪（Official髭男dism） 翻唱：咻咻满",
-        "content": "【异于天堂】主题曲《《STRANGER THAN HEAVEN》 原唱：Ado Snoop Dogg Tori Kelly 藤原聪（Official髭男dism） 翻唱：咻咻满",
-        "bvid": "BV16s2yzoEqu",
-        "author": "咻咻满",
-        "duration": "1:54",
-        "cover": "//i1.hdslb.com/bfs/archive/5843bca34c4d5d971efbac6c8736eb03a0774b64.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV16s2yzoEqu&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "咻咻满挑战Ado新歌 异于天堂"
+        "description": "本次特别EP《雪落 And the Snow Falls》，由HOYO-MiX音乐团队制作，由演员Marina Alexandrova表演，由歌手polnalyubvi演唱。 —————————————————— 音乐出品：HOYO-MiX 作曲：李洋（HOYO-MiX） 演唱：polnalyubvi 《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
+        "content": "本次特别EP《雪落 And the Snow Falls》，由HOYO-MiX音乐团队制作，由演员Marina Alexandrova表演，由歌手polnalyubvi演唱。 —————————————————— 音乐出品：HOYO-MiX 作曲：李洋（HOYO-MiX） 演唱：polnalyubvi 《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
+        "bvid": "BV1jH2KzLEki",
+        "author": "原神",
+        "duration": "3:12",
+        "cover": "//i2.hdslb.com/bfs/archive/cc28f7dfdded58c025af9b291f5e139fe026c208.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1jH2KzLEki&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "原神特别EP雪落MV"
       },
       {
-        "title": "纯稚，乘兴而来",
-        "url": "https://www.bilibili.com/video/BV1Eg2wzTEsr",
+        "title": "【摇滚圣徒 | 官方MV 】周杰伦 Hosea 柯有伦 杨瑞代 融合摇滚与嘻哈的强劲曲风瞬间点燃全场!!!",
+        "url": "https://www.bilibili.com/video/BV1vx26z6E9x",
         "desc": "",
-        "rank": 17,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "晓楠1v1 三年冷战也够了，我可以尽兴而归了。但我好像还是想跟你交朋友，那就当是我又乘兴而来了吧。",
-        "content": "晓楠1v1 三年冷战也够了，我可以尽兴而归了。但我好像还是想跟你交朋友，那就当是我又乘兴而来了吧。",
-        "bvid": "BV1Eg2wzTEsr",
-        "author": "最强水法upp",
-        "duration": "24:30",
-        "cover": "//i1.hdslb.com/bfs/archive/6fc37c09e97f202e8c024e39ecb1cd2f92588313.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Eg2wzTEsr&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "纯稚和好过程中译中"
-      },
-      {
-        "title": "【2027春季赛二路弹幕版】西安WE vs 深圳DYG 2026.12.30",
-        "url": "https://www.bilibili.com/video/BV1su2kzFE3L",
-        "desc": "",
-        "rank": 18,
+        "rank": 9,
         "kind": "video",
         "platform": "bilibili",
         "description": "",
         "content": "",
-        "bvid": "BV1su2kzFE3L",
-        "author": "KPL电竞榨菜",
-        "duration": "190:23",
-        "cover": "//i2.hdslb.com/bfs/archive/1de2c91cba48cb39d5737083ac06b4cd2c2b81af.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1su2kzFE3L&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "深圳DYG战胜西安WE KPL"
+        "bvid": "BV1vx26z6E9x",
+        "author": "杰威尔音乐",
+        "duration": "3:49",
+        "cover": "//i1.hdslb.com/bfs/archive/2fddf696d826f898555ab6134726393585c3d63f.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1vx26z6E9x&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "周杰伦新年单曲MV上线"
       },
       {
         "title": "墨镜一戴，全员开麦，RDZ（蠕动者）电子竞技俱乐部正式加入三角洲行动烽火职业联赛",
         "url": "https://www.bilibili.com/video/BV17p2MzpEK5",
         "desc": "",
-        "rank": 19,
+        "rank": 10,
         "kind": "video",
         "platform": "bilibili",
         "description": "RDZ回归，再战职业赛！",
@@ -430,36 +286,180 @@
         "hotTitle": "百大UP主组建三角洲职业战队"
       },
       {
-        "title": "在路上，我总能遇到曾经的“自己”，回望来时路，我最应该感谢的人是？",
-        "url": "https://www.bilibili.com/video/BV1j42kzmEiQ",
+        "title": "羊村第六季（1）",
+        "url": "https://www.bilibili.com/video/BV1Fr2rzJEni",
+        "desc": "",
+        "rank": 11,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "羊村6来啦！！大活真的真的太不容易了， 会加快更新，希望观众老爷喜欢本系列！ 游戏均为节目效果，请勿当真！ 感谢《蛋仔派对》对本节目的倾情赞助！ 感谢大家！祝大家天天开心！！",
+        "content": "羊村6来啦！！大活真的真的太不容易了， 会加快更新，希望观众老爷喜欢本系列！ 游戏均为节目效果，请勿当真！ 感谢《蛋仔派对》对本节目的倾情赞助！ 感谢大家！祝大家天天开心！！",
+        "bvid": "BV1Fr2rzJEni",
+        "author": "小潮院长",
+        "duration": "52:18",
+        "cover": "//i1.hdslb.com/bfs/archive/daba9c65e5e31c81048d9698cab0a9acb6b948d8.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Fr2rzJEni&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "蛋仔羊村系列更新了"
+      },
+      {
+        "title": "一个人去沈阳搓澡，再战洗浴文化～",
+        "url": "https://www.bilibili.com/video/BV1Ky2Kz8EAf",
+        "desc": "",
+        "rank": 12,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1Ky2Kz8EAf",
+        "author": "-欣小萌-",
+        "duration": "52:13",
+        "cover": "//i2.hdslb.com/bfs/archive/9637b53891a325ddf42119e03a7da069d4b03891.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Ky2Kz8EAf&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "欣小萌再战东北洗浴文化"
+      },
+      {
+        "title": "MVP表现三双0失误！弗拉格砍39分11篮板10助攻率队五连胜！",
+        "url": "https://www.bilibili.com/video/BV18c2kzvE5n",
+        "desc": "",
+        "rank": 13,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV18c2kzvE5n",
+        "author": "NBA",
+        "duration": "2:17",
+        "cover": "//i2.hdslb.com/bfs/archive/a485146f476c654eb97e1d7cee1109b4b4958418.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV18c2kzvE5n&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "弗拉格率独行侠豪取五连胜"
+      },
+      {
+        "title": "【重庆狼队信】2026.12.27直播回放",
+        "url": "https://www.bilibili.com/video/BV1nq2nzhEZb",
+        "desc": "",
+        "rank": 14,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1nq2nzhEZb",
+        "author": "天才少女信宝",
+        "duration": "89:8",
+        "cover": "//i1.hdslb.com/bfs/archive/5c0c871364295d1dcf18698cc7867a99d1b106af.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1nq2nzhEZb&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "重庆狼队 vs 北京WB KPL"
+      },
+      {
+        "title": "【绝区零】3.5版本前瞻直播兑换码、卡池安排、前瞻信息",
+        "url": "https://www.bilibili.com/video/BV1DL2TzME5K",
+        "desc": "",
+        "rank": 15,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1DL2TzME5K",
+        "author": "原神代肝-蛋总",
+        "duration": "0:36",
+        "cover": "//i2.hdslb.com/bfs/archive/afbff8a4a0f291247e1677541aeb650b8601c3b4.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1DL2TzME5K&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "绝区零3.5版本前瞻"
+      },
+      {
+        "title": "【战双帕弥什】七周年纪念动画 | 群星的归宿 Your Voice",
+        "url": "https://www.bilibili.com/video/BV1ZDU2zeEJm",
+        "desc": "",
+        "rank": 16,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "纵使群星无数次坠入火海，于废墟中燃烧，被黑暗反复吞没。 只因听见了你的声音，这条跨越无尽长夜的归途，便不再迷惘。 ——“愿每一位重返家园的地球之子，平安。” 七周年主题曲《群星的归宿 Your Voice》完整版今日陆续上架QQ音乐、酷狗音乐等平台，欢迎指挥官前往收听~ 出品：战双帕弥什 歌手：伊洱盼 作词：Jazzfira 作曲：伊洱盼 编曲：伊洱盼 母带工程师: 赵靖BIG.J @SBMS Beijing 母带录音室: SpeedBumps Music Studio Beijing 监制：战双帕弥什",
+        "content": "纵使群星无数次坠入火海，于废墟中燃烧，被黑暗反复吞没。 只因听见了你的声音，这条跨越无尽长夜的归途，便不再迷惘。 ——“愿每一位重返家园的地球之子，平安。” 七周年主题曲《群星的归宿 Your Voice》完整版今日陆续上架QQ音乐、酷狗音乐等平台，欢迎指挥官前往收听~ 出品：战双帕弥什 歌手：伊洱盼 作词：Jazzfira 作曲：伊洱盼 编曲：伊洱盼 母带工程师: 赵靖BIG.J @SBMS Beijing 母带录音室: SpeedBumps Music Studio Beijing 监制：战双帕弥什",
+        "bvid": "BV1ZDU2zeEJm",
+        "author": "战双帕弥什",
+        "duration": "9:13",
+        "cover": "//i0.hdslb.com/bfs/archive/69e98b8f493372babe9f5a10e1d72627c85f0461.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ZDU2zeEJm&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "战双帕弥什七周年纪念动画"
+      },
+      {
+        "title": "【2026IVL秋季赛】 总决赛 Day1 成都GG vs MRC",
+        "url": "https://www.bilibili.com/video/BV1H52kzdEng",
+        "desc": "",
+        "rank": 17,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "第五人格职业联赛，简称IVL（Identity V League）。是中国大陆地区最高级别的第五人格职业比赛，是每年中国大陆赛区通往第五人格深渊的呼唤COA（Call of the Abyss）全球赛的重要通道之一。同时，IVL还是国内首个非对称对抗竞技职业联赛。",
+        "content": "第五人格职业联赛，简称IVL（Identity V League）。是中国大陆地区最高级别的第五人格职业比赛，是每年中国大陆赛区通往第五人格深渊的呼唤COA（Call of the Abyss）全球赛的重要通道之一。同时，IVL还是国内首个非对称对抗竞技职业联赛。",
+        "bvid": "BV1H52kzdEng",
+        "author": "第五人格赛事",
+        "duration": "241:31",
+        "cover": "//i2.hdslb.com/bfs/archive/25676a33db027487108e649c6bdfa61b38a30080.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1H52kzdEng&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "ACT vs GR IVL秋季赛"
+      },
+      {
+        "title": "黎曼猜想成国产AI习题册！交大团队拆出4782道题，国模数学能力直接翻倍！",
+        "url": "https://www.bilibili.com/video/BV1Py2BzSERp",
+        "desc": "",
+        "rank": 18,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "论文作者之一的孔令和教授，6 年前还教过我《计算机网络》。当时我坐台下听老师讲课，现在在B站解说老师参与的论文，哈哈，世界真小啊。 我偶尔会解读一些前沿有趣的AI论文！喜欢的话求求点赞~ B站激励大砍点赞才有收益~ 另：《人类大战AI》系列视频元旦会继续更新，更好玩的人机大战游戏来了！",
+        "content": "论文作者之一的孔令和教授，6 年前还教过我《计算机网络》。当时我坐台下听老师讲课，现在在B站解说老师参与的论文，哈哈，世界真小啊。 我偶尔会解读一些前沿有趣的AI论文！喜欢的话求求点赞~ B站激励大砍点赞才有收益~ 另：《人类大战AI》系列视频元旦会继续更新，更好玩的人机大战游戏来了！",
+        "bvid": "BV1Py2BzSERp",
+        "author": "小毛毛熊丶",
+        "duration": "3:51",
+        "cover": "//i0.hdslb.com/bfs/archive/794ca04fd7c0df28efe27320db0bac9a5c2d14cc.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Py2BzSERp&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "黎曼猜想成国产AI训练素材"
+      },
+      {
+        "title": "童年国漫大乱斗【年度动画巡礼】",
+        "url": "https://www.bilibili.com/video/BV1Es1fzcEb7",
+        "desc": "",
+        "rank": 19,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "大家都熟悉几个呢？看过的都应该是00后了吧",
+        "content": "大家都熟悉几个呢？看过的都应该是00后了吧",
+        "bvid": "BV1Es1fzcEb7",
+        "author": "AI小王子Jay",
+        "duration": "4:44",
+        "cover": "//i0.hdslb.com/bfs/archive/c58ec3b1c30eb06f4c72247eee8ad6b27f3bac07.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Es1fzcEb7&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "童年国漫高燃混剪"
+      },
+      {
+        "title": "新联邦的出生率是不是有点太高了？",
+        "url": "https://www.bilibili.com/video/BV1Vv2kzVE7Q",
         "desc": "",
         "rank": 20,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1j42kzmEiQ",
-        "author": "李如儒也是李蠕蠕",
-        "duration": "2:42",
-        "cover": "//i2.hdslb.com/bfs/archive/ab435430cb753a9a58c6988d5fe124ff404664d5.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1j42kzmEiQ&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "李蠕蠕的2026年终总结"
+        "description": "点个关注再走吧！",
+        "content": "点个关注再走吧！",
+        "bvid": "BV1Vv2kzVE7Q",
+        "author": "瓶子君152",
+        "duration": "12:54",
+        "cover": "//i0.hdslb.com/bfs/archive/e3fcccc1ea23d5c76e770b4137a0016a764af91e.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Vv2kzVE7Q&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "鸣潮新联邦剧情杂谈"
       },
       {
-        "title": "【爱×死亡×幽灵】 EP.01 原装货",
-        "url": "https://www.bilibili.com/video/BV1ux2FzEEbk",
+        "title": "【2027春季赛二路弹幕版】西安WE vs 深圳DYG 2026.12.30",
+        "url": "https://www.bilibili.com/video/BV1su2kzFE3L",
         "desc": "",
         "rank": 21,
         "kind": "video",
         "platform": "bilibili",
-        "description": "为了让她能够再次触碰这个世界。 早就想做一期赛博朋克世界观的爱弥斯了，电子幽灵的设定很适配，可惜联动剧情爱弥斯并没能出场，可灵4.5的出现让我看到了希望，目前刚开始用可能还不太熟练，之后的更新会努力减少视频bug。 内容仅供娱乐，请勿过分解读，部分可能存在ooc，非常抱歉 ———————————————————————— 创作声明：本视频内出现的人物均来源于游戏《鸣潮》，其最终解释权归广州库洛游戏公司所有 非常感谢上一期为我充电和推广的小伙伴们。",
-        "content": "为了让她能够再次触碰这个世界。 早就想做一期赛博朋克世界观的爱弥斯了，电子幽灵的设定很适配，可惜联动剧情爱弥斯并没能出场，可灵4.5的出现让我看到了希望，目前刚开始用可能还不太熟练，之后的更新会努力减少视频bug。 内容仅供娱乐，请勿过分解读，部分可能存在ooc，非常抱歉 ———————————————————————— 创作声明：本视频内出现的人物均来源于游戏《鸣潮》，其最终解释权归广州库洛游戏公司所有 非常感谢上一期为我充电和推广的小伙伴们。",
-        "bvid": "BV1ux2FzEEbk",
-        "author": "星原はなび",
-        "duration": "3:49",
-        "cover": "//i2.hdslb.com/bfs/archive/c573a0ccccc1179d44f43ded0fc7a3d30b2143f9.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ux2FzEEbk&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "UP主自制动画爱死亡幽灵"
+        "description": "",
+        "content": "",
+        "bvid": "BV1su2kzFE3L",
+        "author": "KPL电竞榨菜",
+        "duration": "190:23",
+        "cover": "//i2.hdslb.com/bfs/archive/1de2c91cba48cb39d5737083ac06b4cd2c2b81af.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1su2kzFE3L&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "深圳DYG战胜西安WE KPL"
       },
       {
         "title": "【徐静雨】勇士几乎0成本换来浓眉！再见了绿小弟！",
@@ -494,74 +494,10 @@
         "hotTitle": "2026年度时刻高燃混剪"
       },
       {
-        "title": "一个人去沈阳搓澡，再战洗浴文化～",
-        "url": "https://www.bilibili.com/video/BV1Ky2Kz8EAf",
-        "desc": "",
-        "rank": 24,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "",
-        "content": "",
-        "bvid": "BV1Ky2Kz8EAf",
-        "author": "-欣小萌-",
-        "duration": "52:13",
-        "cover": "//i2.hdslb.com/bfs/archive/9637b53891a325ddf42119e03a7da069d4b03891.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Ky2Kz8EAf&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "欣小萌再战东北洗浴文化"
-      },
-      {
-        "title": "个人原创志怪动画《成仙》开番了",
-        "url": "https://www.bilibili.com/video/BV1je2WzcEtq",
-        "desc": "",
-        "rank": 25,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "原创志怪IP动画《成仙》EPO1！ 成仙！成仙？早年妖患横行，朝廷会同修行世家、阴司，择妖敕封，立为一方守护神—护一方百姓，受一方香火。香火里的众生愿力，能长道行，也能铺出一条通往天门的路。 都是庙耗子，你这个位置，我也可以坐！！ 本片使用商汤 Seko 平台的 Kling 4.5 Preview 模型创！ 作。 友情提示：内容为作者虚构，请务必不要带入现实，无任何不良影响！无任何封建迷信！请大家相信科学！",
-        "content": "原创志怪IP动画《成仙》EPO1！ 成仙！成仙？早年妖患横行，朝廷会同修行世家、阴司，择妖敕封，立为一方守护神—护一方百姓，受一方香火。香火里的众生愿力，能长道行，也能铺出一条通往天门的路。 都是庙耗子，你这个位置，我也可以坐！！ 本片使用商汤 Seko 平台的 Kling 4.5 Preview 模型创！ 作。 友情提示：内容为作者虚构，请务必不要带入现实，无任何不良影响！无任何封建迷信！请大家相信科学！",
-        "bvid": "BV1je2WzcEtq",
-        "author": "夏等魅树",
-        "duration": "7:53",
-        "cover": "//i1.hdslb.com/bfs/archive/5dbed569ab84ba081f28bef66bcdf3b795c198c0.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1je2WzcEtq&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "UP主原创志怪动画成仙"
-      },
-      {
-        "title": "🔔他予回声StarToU |「PH:X」组合PV公开",
-        "url": "https://www.bilibili.com/video/BV1kJ2Wz6ECz",
-        "desc": "",
-        "rank": 26,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "StarToU · 实时热点 #PHtoX# 组合PV释出，热度攀升中>> 🎥PH:X · 是世界既定规律的「定数」 是世界未曾预见的「变数」 「PH:X」 定数构筑秩序，秩序成就完美。 从Φ到X，既定之外，完美新生。 ※更多展陈今日揭幕。 —爱都于此触及。IDOL, a TOUCH away.— 沉浸式共感3D偶像游戏《他予回声StarToU》「循星测试」招募已开启，即刻报名 >>> https://www.biligame.com/detail",
-        "content": "StarToU · 实时热点 #PHtoX# 组合PV释出，热度攀升中>> 🎥PH:X · 是世界既定规律的「定数」 是世界未曾预见的「变数」 「PH:X」 定数构筑秩序，秩序成就完美。 从Φ到X，既定之外，完美新生。 ※更多展陈今日揭幕。 —爱都于此触及。IDOL, a TOUCH away.— 沉浸式共感3D偶像游戏《他予回声StarToU》「循星测试」招募已开启，即刻报名 >>> https://www.biligame.com/detail",
-        "bvid": "BV1kJ2Wz6ECz",
-        "author": "他予回声StarToU",
-        "duration": "6:59",
-        "cover": "//i1.hdslb.com/bfs/archive/764d58cccfe24ecc4ecfd8cc2d2cc310faf7b94d.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1kJ2Wz6ECz&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "他予回声新团公开PV"
-      },
-      {
-        "title": "黑暗寓言，细思极恐！一个微缩的黑暗森林，真正的《三体》前传！细嗦《三体短篇集：火鸡科学家》",
-        "url": "https://www.bilibili.com/video/BV15EUUzKEXj",
-        "desc": "",
-        "rank": 27,
-        "kind": "video",
-        "platform": "bilibili",
-        "description": "黑暗寓言，细思极恐！一个微缩的黑暗森林，真正的《三体》前传！细嗦《三体短篇集：火鸡科学家》",
-        "content": "黑暗寓言，细思极恐！一个微缩的黑暗森林，真正的《三体》前传！细嗦《三体短篇集：火鸡科学家》",
-        "bvid": "BV15EUUzKEXj",
-        "author": "不善言辞的秃秃",
-        "duration": "24:56",
-        "cover": "//i1.hdslb.com/bfs/archive/ca1e02b91ede9aa887ae6523ac742fe0f5fcf00a.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV15EUUzKEXj&p=1&high_quality=1&danmaku=0&autoplay=0",
-        "hotTitle": "三体短篇集思想钢印"
-      },
-      {
         "title": "探访切尔诺贝利核禁区，40年过去了，现在的隔离区怎么样了？",
         "url": "https://www.bilibili.com/video/BV1Ec1ZzoEqr",
         "desc": "",
-        "rank": 28,
+        "rank": 24,
         "kind": "video",
         "platform": "bilibili",
         "description": "提到切尔诺贝利，大家都会想到人类历史上最严重的核事故， 这次核爆炸导致了16万平方公里的土地受到污染 40多万人被迫离开了自己的家园，更有无数人因此丧命。 周边2600平方公里被彻底遗弃，沦为废城，成为了生命禁区。 如今40年过去了，这个核禁区现在怎么样了？ 辐射还严重吗？传说中的变异动物真的存在吗？ 那这次我们将带着这些疑问，前切尔诺贝利核禁区， 看看那里的现状到底怎么样？话不多说一起出发吧！",
@@ -577,7 +513,7 @@
         "title": "《愤怒的小鸟：经典归来》今天正式公测！🐦",
         "url": "https://www.bilibili.com/video/BV1xD2MzPEja",
         "desc": "",
-        "rank": 29,
+        "rank": 25,
         "kind": "video",
         "platform": "bilibili",
         "description": "经典弹弓玩法回归，还有更多新内容等你体验。 拉开弹弓，和熟悉的小鸟一起出发。 叫上当年的老朋友，一起开弹~ #愤怒的小鸟游戏上线",
@@ -588,6 +524,70 @@
         "cover": "//i1.hdslb.com/bfs/archive/aad41cbad0a876e187ed1e00cef73e44a434730c.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1xD2MzPEja&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "愤怒的小鸟公测PV"
+      },
+      {
+        "title": "黑暗寓言，细思极恐！一个微缩的黑暗森林，真正的《三体》前传！细嗦《三体短篇集：火鸡科学家》",
+        "url": "https://www.bilibili.com/video/BV15EUUzKEXj",
+        "desc": "",
+        "rank": 26,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "黑暗寓言，细思极恐！一个微缩的黑暗森林，真正的《三体》前传！细嗦《三体短篇集：火鸡科学家》",
+        "content": "黑暗寓言，细思极恐！一个微缩的黑暗森林，真正的《三体》前传！细嗦《三体短篇集：火鸡科学家》",
+        "bvid": "BV15EUUzKEXj",
+        "author": "不善言辞的秃秃",
+        "duration": "24:56",
+        "cover": "//i1.hdslb.com/bfs/archive/ca1e02b91ede9aa887ae6523ac742fe0f5fcf00a.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV15EUUzKEXj&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "三体短篇集思想钢印"
+      },
+      {
+        "title": "真正的埃及人怎么看《替法老疼的人》",
+        "url": "https://www.bilibili.com/video/BV1jT2uzpEqU",
+        "desc": "",
+        "rank": 27,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1jT2uzpEqU",
+        "author": "埃及南希",
+        "duration": "4:39",
+        "cover": "//i0.hdslb.com/bfs/archive/7fb491bcf7217799f0a5bf9a31ca903d6e6d95e2.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1jT2uzpEqU&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "埃及UP主怎么看替法老疼的人"
+      },
+      {
+        "title": "🔔他予回声StarToU |「PH:X」组合PV公开",
+        "url": "https://www.bilibili.com/video/BV1kJ2Wz6ECz",
+        "desc": "",
+        "rank": 28,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "StarToU · 实时热点 #PHtoX# 组合PV释出，热度攀升中>> 🎥PH:X · 是世界既定规律的「定数」 是世界未曾预见的「变数」 「PH:X」 定数构筑秩序，秩序成就完美。 从Φ到X，既定之外，完美新生。 ※更多展陈今日揭幕。 —爱都于此触及。IDOL, a TOUCH away.— 沉浸式共感3D偶像游戏《他予回声StarToU》「循星测试」招募已开启，即刻报名 >>> https://www.biligame.com/detail",
+        "content": "StarToU · 实时热点 #PHtoX# 组合PV释出，热度攀升中>> 🎥PH:X · 是世界既定规律的「定数」 是世界未曾预见的「变数」 「PH:X」 定数构筑秩序，秩序成就完美。 从Φ到X，既定之外，完美新生。 ※更多展陈今日揭幕。 —爱都于此触及。IDOL, a TOUCH away.— 沉浸式共感3D偶像游戏《他予回声StarToU》「循星测试」招募已开启，即刻报名 >>> https://www.biligame.com/detail",
+        "bvid": "BV1kJ2Wz6ECz",
+        "author": "他予回声StarToU",
+        "duration": "6:59",
+        "cover": "//i1.hdslb.com/bfs/archive/764d58cccfe24ecc4ecfd8cc2d2cc310faf7b94d.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1kJ2Wz6ECz&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "他予回声新团公开PV"
+      },
+      {
+        "title": "【爱×死亡×幽灵】 EP.01 原装货",
+        "url": "https://www.bilibili.com/video/BV1ux2FzEEbk",
+        "desc": "",
+        "rank": 29,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "为了让她能够再次触碰这个世界。 早就想做一期赛博朋克世界观的爱弥斯了，电子幽灵的设定很适配，可惜联动剧情爱弥斯并没能出场，可灵4.5的出现让我看到了希望，目前刚开始用可能还不太熟练，之后的更新会努力减少视频bug。 内容仅供娱乐，请勿过分解读，部分可能存在ooc，非常抱歉 ———————————————————————— 创作声明：本视频内出现的人物均来源于游戏《鸣潮》，其最终解释权归广州库洛游戏公司所有 非常感谢上一期为我充电和推广的小伙伴们。",
+        "content": "为了让她能够再次触碰这个世界。 早就想做一期赛博朋克世界观的爱弥斯了，电子幽灵的设定很适配，可惜联动剧情爱弥斯并没能出场，可灵4.5的出现让我看到了希望，目前刚开始用可能还不太熟练，之后的更新会努力减少视频bug。 内容仅供娱乐，请勿过分解读，部分可能存在ooc，非常抱歉 ———————————————————————— 创作声明：本视频内出现的人物均来源于游戏《鸣潮》，其最终解释权归广州库洛游戏公司所有 非常感谢上一期为我充电和推广的小伙伴们。",
+        "bvid": "BV1ux2FzEEbk",
+        "author": "星原はなび",
+        "duration": "3:49",
+        "cover": "//i2.hdslb.com/bfs/archive/c573a0ccccc1179d44f43ded0fc7a3d30b2143f9.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1ux2FzEEbk&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "UP主自制动画爱死亡幽灵"
       },
       {
         "title": "关晓彤COS演绎全新神装弦梦之偶·莉莉安",
@@ -940,6 +940,36 @@
         "rank": 3
       },
       {
+        "title": "热门中概股美股盘前集体走强，哔哩哔哩涨超3%",
+        "url": "https://m.36kr.com/newsflashes/4134718615906056",
+        "desc": "36氪获悉，热门中概股美股盘前集体走强，截至发稿，哔哩哔哩涨超3%，理想汽车涨超2%，阿里巴巴、网易涨超1%，小鹏集团涨0.75%，蔚来涨0.4%。",
+        "cover": "",
+        "date": 1798635196771,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 4
+      },
+      {
+        "title": "美股大型科技股盘前多数上涨，英特尔涨超1%",
+        "url": "https://m.36kr.com/newsflashes/4134716045764099",
+        "desc": "36氪获悉，美股大型科技股盘前多数上涨，截至发稿，闪迪涨超2%，英特尔涨超1%，特斯拉涨0.74%，英伟达涨0.55%，亚马逊涨0.33%，微软涨0.13%，谷歌涨0.01%；苹果跌0.18%，奈飞跌0.1%，Meta跌0.08%。",
+        "cover": "",
+        "date": 1798635039902,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 5
+      },
+      {
+        "title": "河南：实施文旅旗舰企业培育计划，推动优质文旅企业上市",
+        "url": "https://m.36kr.com/newsflashes/4134709913511432",
+        "desc": "36氪获悉，河南省政府印发《河南省文化和旅游发展“十五五”规划》。规划提出，建强文旅市场主体。实施文旅旗舰企业培育计划，发展具有核心竞争力的大型文旅集团，扶持新型文旅企业，打造特色小微企业，形成龙头引领、骨干支撑、基础稳固的文旅产业发展雁阵。实施促进民营经济高质量发展行动计划，建好支撑性、引领性文旅项目，推动优质文旅企业上市，盘活存量文旅项目，帮扶管理运营不善的文旅企业，充分激发文旅市场活力。",
+        "cover": "",
+        "date": 1798634665619,
+        "platform": "36kr",
+        "kind": "article",
+        "rank": 6
+      },
+      {
         "title": "武汉天源：子公司签订垃圾焚烧发电项目特许经营协议",
         "url": "https://m.36kr.com/newsflashes/4134703454398211",
         "desc": "36氪获悉，武汉天源公告，全资子公司塔城宝润环保电力有限公司签订《额敏县生活垃圾焚烧发电项目特许经营协议》，项目总投资为3.49亿元，本项目特许经营期为32年。",
@@ -947,7 +977,7 @@
         "date": 1798634271386,
         "platform": "36kr",
         "kind": "article",
-        "rank": 4
+        "rank": 7
       },
       {
         "title": "Sharon AI获9.2亿美元GPU订单",
@@ -957,7 +987,7 @@
         "date": 1798633776364,
         "platform": "36kr",
         "kind": "article",
-        "rank": 5
+        "rank": 8
       },
       {
         "title": "中基协：截至2026年11月底，公募基金资产净值37.74万亿元",
@@ -967,7 +997,7 @@
         "date": 1798633437481,
         "platform": "36kr",
         "kind": "article",
-        "rank": 6
+        "rank": 9
       },
       {
         "title": "上海：引导长期资金投资多层次REITs市场",
@@ -977,7 +1007,7 @@
         "date": 1798632875225,
         "platform": "36kr",
         "kind": "article",
-        "rank": 7
+        "rank": 10
       },
       {
         "title": "外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本",
@@ -987,7 +1017,7 @@
         "date": 1798632163417,
         "platform": "36kr",
         "kind": "article",
-        "rank": 8
+        "rank": 11
       },
       {
         "title": "特斯拉上海超级工厂年内第100万辆整车下线",
@@ -997,7 +1027,7 @@
         "date": 1798631909184,
         "platform": "36kr",
         "kind": "article",
-        "rank": 9
+        "rank": 12
       },
       {
         "title": "海南矿业：拟5000万元—1亿元回购公司股份",
@@ -1007,7 +1037,7 @@
         "date": 1798631717205,
         "platform": "36kr",
         "kind": "article",
-        "rank": 10
+        "rank": 13
       },
       {
         "title": "*ST航图：12月31日开市起停牌核查",
@@ -1017,7 +1047,7 @@
         "date": 1798630791102,
         "platform": "36kr",
         "kind": "article",
-        "rank": 11
+        "rank": 14
       },
       {
         "title": "宇瞳光学：拟3000万元—6000万元回购公司股份",
@@ -1027,7 +1057,7 @@
         "date": 1798630644559,
         "platform": "36kr",
         "kind": "article",
-        "rank": 12
+        "rank": 15
       },
       {
         "title": "吉视传媒：董事长等拟增持30万股—60万股公司股份",
@@ -1037,7 +1067,7 @@
         "date": 1798630542325,
         "platform": "36kr",
         "kind": "article",
-        "rank": 13
+        "rank": 16
       },
       {
         "title": "津荣天宇：拟定增募资不超2.55亿元，用于具身机器人精密部品产业化项目等",
@@ -1047,7 +1077,7 @@
         "date": 1798630174640,
         "platform": "36kr",
         "kind": "article",
-        "rank": 14
+        "rank": 17
       },
       {
         "title": "*ST中基：控股股东将变更为新业集团",
@@ -1057,7 +1087,7 @@
         "date": 1798629504984,
         "platform": "36kr",
         "kind": "article",
-        "rank": 15
+        "rank": 18
       },
       {
         "title": "中国建筑：近期获得7个重大项目，项目金额合计197.3亿元",
@@ -1067,7 +1097,7 @@
         "date": 1798628847710,
         "platform": "36kr",
         "kind": "article",
-        "rank": 16
+        "rank": 19
       },
       {
         "title": "天津3宗涉宅用地12.23亿元成交，最高溢价率13.88%",
@@ -1077,7 +1107,7 @@
         "date": 1798628758089,
         "platform": "36kr",
         "kind": "article",
-        "rank": 17
+        "rank": 20
       },
       {
         "title": "桂冠电力：拟约7.01亿元投建曌唐风电项目",
@@ -1087,7 +1117,7 @@
         "date": 1798628172890,
         "platform": "36kr",
         "kind": "article",
-        "rank": 18
+        "rank": 21
       },
       {
         "title": "荣安地产：董事长拟2000万元—4000万元增持公司股份",
@@ -1097,7 +1127,7 @@
         "date": 1798628057814,
         "platform": "36kr",
         "kind": "article",
-        "rank": 19
+        "rank": 22
       },
       {
         "title": "智元正式开源AGIBOT WORLD 2026第五期“空间智能”数据集",
@@ -1107,45 +1137,15 @@
         "date": 1798627640923,
         "platform": "36kr",
         "kind": "article",
-        "rank": 20
-      },
-      {
-        "title": "通灵股份：控股股东拟增持100万股—200万股公司股份",
-        "url": "https://m.36kr.com/newsflashes/4134593762813444",
-        "desc": "36氪获悉，通灵股份公告，控股股东尚昆生物拟通过集中竞价交易、大宗交易方式增持公司股份，增持股份数量不低于100万股、不超过200万股（分别占公司总股本的0.83%、1.67%）。",
-        "cover": "",
-        "date": 1798627576343,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 21
-      },
-      {
-        "title": "潮宏基：终止发行H股股票并在香港联交所上市",
-        "url": "https://m.36kr.com/newsflashes/4134584823965191",
-        "desc": "36氪获悉，潮宏基公告，公司于2026年12月30日召开第七届董事会第十二次会议，审议通过了《关于终止发行H股股票并在香港联合交易所有限公司上市的议案》，同意终止发行H股股票并申请在香港联交所主板挂牌上市的相关事项。本次终止事项属于股东会授权董事会全权处理的授权范围，无需提交股东会审议。公司目前生产经营及财务状况正常，本次终止发行H股上市事项不会对经营活动和持续发展造成重大不利影响。",
-        "cover": "",
-        "date": 1798627030759,
-        "platform": "36kr",
-        "kind": "article",
-        "rank": 22
-      },
-      {
-        "title": "豆包发言人：最新国产算力并未用于Seedance推理，主要用老旧芯片和低端卡",
-        "url": "https://m.36kr.com/newsflashes/4134582916720136",
-        "desc": "36氪获悉，针对媒体报道“字节近期拿到的昇腾950芯片主要用于Seedance推理”“Seedance ARR一度接近45亿美元”，豆包公关负责人刘星回应称上述说法不实：Seedance推理主要由老旧型号芯片完成，ARR接近45亿美元的信息也完全错误，与实际情况差距较大。刘星进一步表示，Seedance作为DiT模型，推理并不使用高端卡，主要采用此前为搜索、推荐等业务设计的旧芯片以及其他低端卡。字节对国产卡的适配和使用开始得很早：2024年已使用国产卡在豆包进行大规模推理，2025年又使用国产卡完成大语言模型的大规模训练。",
-        "cover": "",
-        "date": 1798626914350,
-        "platform": "36kr",
-        "kind": "article",
         "rank": 23
       }
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798634464406,
-    "bilibili": 1798633521661,
-    "qbitai": 1798634498713,
-    "36kr": 1798634499101
+    "thepaper": 1798635362964,
+    "bilibili": 1798635371286,
+    "qbitai": 1798635405223,
+    "36kr": 1798635405541
   },
   "failures": {}
 }
