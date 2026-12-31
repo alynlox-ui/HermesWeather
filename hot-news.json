@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:42:18Z",
+  "updatedAt": "2026-12-31T16:56:37Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -16,62 +16,62 @@
         "rank": 2
       },
       {
-        "title": "【新年献词】我们大于孤独",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34811249",
-        "desc": "",
-        "rank": 3
-      },
-      {
         "title": "普京与特朗普就乌克兰、古巴等问题进行电话交谈",
         "url": "https://www.thepaper.cn/newsDetail_forward_34819160",
         "desc": "",
-        "rank": 4
+        "rank": 3
       },
       {
         "title": "言短意长｜惩戒学生决不能体罚，老教师尤其要丢掉戒尺",
         "url": "https://www.thepaper.cn/newsDetail_forward_34817941",
         "desc": "",
-        "rank": 5
+        "rank": 4
       },
       {
         "title": "美相关法案将禁止中国汽车在美销售，外交部：强烈不满，坚决反对",
         "url": "https://www.thepaper.cn/newsDetail_forward_34823734",
         "desc": "",
-        "rank": 6
+        "rank": 5
       },
       {
         "title": "斯人远去：2026年逝世的中外历史学者",
         "url": "https://www.thepaper.cn/newsDetail_forward_34801434",
         "desc": "",
-        "rank": 7
+        "rank": 6
       },
       {
         "title": "娃哈哈系工厂风波后，宗馥莉最新发声",
         "url": "https://www.thepaper.cn/newsDetail_forward_34824094",
         "desc": "",
-        "rank": 8
+        "rank": 7
       },
       {
         "title": "被忽视的战场2026｜战争、粮食与天灾，2026年十大人道主义危机",
         "url": "https://www.thepaper.cn/newsDetail_forward_34815072",
         "desc": "",
-        "rank": 9
+        "rank": 8
       },
       {
         "title": "“鸿茅药酒事件”当事人谭秦东去世，其妻回应网友捐助",
         "url": "https://www.thepaper.cn/newsDetail_forward_34821679",
         "desc": "",
-        "rank": 10
+        "rank": 9
       },
       {
         "title": "金正恩：2027年要更加重视发展同中国的关系",
         "url": "https://www.thepaper.cn/newsDetail_forward_34818421",
         "desc": "",
-        "rank": 11
+        "rank": 10
       },
       {
         "title": "跨年夜“南北两头热”，主题乐园跨年场次预订热度月环比涨超414%",
         "url": "https://www.thepaper.cn/newsDetail_forward_34816835",
+        "desc": "",
+        "rank": 11
+      },
+      {
+        "title": "一批国家标准2027年1月1日起实施，含儿童手表、汽车门把手、汽车辅助驾驶等",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34826077",
         "desc": "",
         "rank": 12
       },
@@ -100,26 +100,26 @@
         "rank": 16
       },
       {
-        "title": "一批国家标准2027年1月1日起实施，含儿童手表、汽车门把手、汽车辅助驾驶等",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34826077",
-        "desc": "",
-        "rank": 17
-      },
-      {
         "title": "钟华论：共绘中国式现代化新气象——2027年新年献词",
         "url": "https://www.thepaper.cn/newsDetail_forward_34819036",
         "desc": "",
-        "rank": 18
+        "rank": 17
       },
       {
         "title": "2027年全国两会召开时间来了",
         "url": "https://www.thepaper.cn/newsDetail_forward_34824136",
         "desc": "",
-        "rank": 19
+        "rank": 18
       },
       {
         "title": "晋侯苏钟、侯马盟书，晋国重器亮相上海",
         "url": "https://www.thepaper.cn/newsDetail_forward_34815287",
+        "desc": "",
+        "rank": 19
+      },
+      {
+        "title": "班禅额尔德尼·确吉杰布圆满结束在藏履职办公、社会调研和佛事活动",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34818755",
         "desc": "",
         "rank": 20
       }
@@ -254,10 +254,20 @@
         "hotTitle": "听到友谊地久天长才算跨年"
       },
       {
-        "title": "B站零点的告白是永远都会在",
-        "url": "https://search.bilibili.com/all?keyword=B%E7%AB%99%E9%9B%B6%E7%82%B9%E7%9A%84%E5%91%8A%E7%99%BD%E6%98%AF%E6%B0%B8%E8%BF%9C%E9%83%BD%E4%BC%9A%E5%9C%A8",
+        "title": "【4K 60帧】又一起跨年啦！B站跨年晚会零点秀《永远都会在》带来新年的第一份温暖【2026B站跨年晚会单品】",
+        "url": "https://www.bilibili.com/video/BV1z92mzeEpC",
         "desc": "",
-        "rank": 9
+        "rank": 9,
+        "kind": "video",
+        "platform": "bilibili",
+        "description": "",
+        "content": "",
+        "bvid": "BV1z92mzeEpC",
+        "author": "沙一汀",
+        "duration": "5:31",
+        "cover": "//i1.hdslb.com/bfs/archive/f71a24f8bda81ecf7ea552bf36c31ab8cde9ba63.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1z92mzeEpC&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "hotTitle": "B站零点的告白是永远都会在"
       },
       {
         "title": "【4K 60帧】随手一截就是壁纸！鞠婧祎置身花海献唱《花》美出新高度！【2026B站跨年晚会单品】",
@@ -1152,10 +1162,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798735262286,
-    "bilibili": 1798735272159,
-    "qbitai": 1798735336721,
-    "36kr": 1798735338216
+    "thepaper": 1798736162830,
+    "bilibili": 1798734915163,
+    "qbitai": 1798736196550,
+    "36kr": 1798736197059
   },
   "failures": {}
 }
