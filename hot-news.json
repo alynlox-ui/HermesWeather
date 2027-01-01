@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:11:41Z",
+  "updatedAt": "2027-01-01T07:27:00Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -70,56 +70,56 @@
         "rank": 11
       },
       {
-        "title": "马上评｜教学公开课成“演戏”，老师不想当演员",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34823439",
-        "desc": "",
-        "rank": 12
-      },
-      {
-        "title": "吉林辽源公布一起瞒报事故调查报告：厂长带病上岗突然倒下碰撞压力表引发管道爆炸，致2人死亡",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34821862",
-        "desc": "",
-        "rank": 13
-      },
-      {
         "title": "中年简史：青年向外寻求到的东西，中年人必须向内寻得",
         "url": "https://www.thepaper.cn/newsDetail_forward_34822859",
         "desc": "",
-        "rank": 14
-      },
-      {
-        "title": "新华社刊文：这几天，老卡斯特罗那句口号为何在古巴刷屏",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34824741",
-        "desc": "",
-        "rank": 15
+        "rank": 12
       },
       {
         "title": "12306优化候补购票，新增“接受夜间兑现”功能",
         "url": "https://www.thepaper.cn/newsDetail_forward_34832162",
         "desc": "",
-        "rank": 16
+        "rank": 13
+      },
+      {
+        "title": "新华社刊文：这几天，老卡斯特罗那句口号为何在古巴刷屏",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34824741",
+        "desc": "",
+        "rank": 14
       },
       {
         "title": "一批国家标准2027年1月1日起实施，含儿童手表、汽车门把手、汽车辅助驾驶等",
         "url": "https://www.thepaper.cn/newsDetail_forward_34826077",
         "desc": "",
-        "rank": 17
+        "rank": 15
       },
       {
         "title": "2027年全国两会召开时间来了",
         "url": "https://www.thepaper.cn/newsDetail_forward_34824136",
         "desc": "",
-        "rank": 18
+        "rank": 16
       },
       {
         "title": "澎湃评论年终策划丨我的AI工作台里，有一片“无用”的花田",
         "url": "https://www.thepaper.cn/newsDetail_forward_34806570",
         "desc": "",
-        "rank": 19
+        "rank": 17
       },
       {
         "title": "新一年哪些体育大赛不容错过？请收好这份2027年体坛赛历",
         "url": "https://www.thepaper.cn/newsDetail_forward_34824397",
+        "desc": "",
+        "rank": 18
+      },
+      {
+        "title": "2027，我们一路向前",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34816817",
+        "desc": "",
+        "rank": 19
+      },
+      {
+        "title": "中交集团原董事长王彤宙、原总经理王海怀被“双开”",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34824615",
         "desc": "",
         "rank": 20
       }
@@ -206,19 +206,19 @@
         "hotTitle": "天安门广场升旗仪式"
       },
       {
-        "title": "【2027KPL春季赛】1月1日 南通Hero久竞 VS 西安WE",
-        "url": "https://www.bilibili.com/video/BV1Fy2ezPEsA",
+        "title": "【2027KPL春季赛二路解说合集】1月1日 南通Hero久竞 vs 西安WE 全程二路解说",
+        "url": "https://www.bilibili.com/video/BV1pk2ezvEeG",
         "desc": "",
         "rank": 6,
         "kind": "video",
         "platform": "bilibili",
-        "description": "【2027KPL春季赛】1月1日 南通Hero久竞 VS 西安WE",
-        "content": "【2027KPL春季赛】1月1日 南通Hero久竞 VS 西安WE",
-        "bvid": "BV1Fy2ezPEsA",
-        "author": "哔哩哔哩王者荣耀赛事",
-        "duration": "57:57",
-        "cover": "//i1.hdslb.com/bfs/archive/e8bbb3842c0a4eb2473ff09c67cb64e9ce507aed.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Fy2ezPEsA&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "-",
+        "content": "-",
+        "bvid": "BV1pk2ezvEeG",
+        "author": "kpl二路",
+        "duration": "319:35",
+        "cover": "//i0.hdslb.com/bfs/archive/a119816dd4f17036b183fdc28197bd460c4a94ba.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1pk2ezvEeG&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "南通Hero久竞 vs 西安WE KPL"
       },
       {
@@ -1162,10 +1162,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798787463162,
-    "bilibili": 1798787471474,
-    "qbitai": 1798787501172,
-    "36kr": 1798787501610
+    "thepaper": 1798788367932,
+    "bilibili": 1798787357354,
+    "qbitai": 1798788420204,
+    "36kr": 1798788420626
   },
   "failures": {}
 }
