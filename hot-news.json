@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:26:30Z",
+  "updatedAt": "2027-01-01T09:41:30Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -200,7 +200,7 @@
         "content": "-",
         "bvid": "BV1pk2ezvEeG",
         "author": "kpl二路",
-        "duration": "2050:34",
+        "duration": "2346:2",
         "cover": "//i0.hdslb.com/bfs/archive/a119816dd4f17036b183fdc28197bd460c4a94ba.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1pk2ezvEeG&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "南通Hero久竞战胜西安WE"
@@ -409,7 +409,7 @@
         "bvid": "BV1hV2DzbE5X",
         "author": "小鹿Lawrence",
         "duration": "28:47",
-        "cover": "//i1.hdslb.com/bfs/archive/7564e0277ce8b3e366bb28ef340ab63098b45236.jpg",
+        "cover": "//i0.hdslb.com/bfs/archive/5f580f62942f7d5a4d3c7126b2be201d78c5424f.jpg",
         "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1hV2DzbE5X&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "六冠王到了东北也得入乡随俗"
       },
@@ -1162,10 +1162,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798795563985,
-    "bilibili": 1798795567321,
-    "qbitai": 1798795589700,
-    "36kr": 1798795590072
+    "thepaper": 1798796463191,
+    "bilibili": 1798795239842,
+    "qbitai": 1798796490011,
+    "36kr": 1798796490307
   },
   "failures": {}
 }
