@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:41:39Z",
+  "updatedAt": "2027-01-01T06:56:37Z",
   "liveSourceCount": 4,
   "sources": {
     "thepaper": [
@@ -350,19 +350,19 @@
         "hotTitle": "单依纯跨年独唱5首组曲"
       },
       {
-        "title": "冲上热搜！Hero首发名单曝光！有机会进四强吗？",
-        "url": "https://www.bilibili.com/video/BV1JJCWzfEfV",
+        "title": "【2027KPL春季赛】1月1日 南通Hero久竞 VS 西安WE",
+        "url": "https://www.bilibili.com/video/BV1Fy2ezPEsA",
         "desc": "",
         "rank": 15,
         "kind": "video",
         "platform": "bilibili",
-        "description": "-",
-        "content": "-",
-        "bvid": "BV1JJCWzfEfV",
-        "author": "one牢师",
-        "duration": "2:27",
-        "cover": "//i2.hdslb.com/bfs/archive/647c1739afe059d28db88c1cde02a793e0dad444.jpg",
-        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1JJCWzfEfV&p=1&high_quality=1&danmaku=0&autoplay=0",
+        "description": "【2027KPL春季赛】1月1日 南通Hero久竞 VS 西安WE",
+        "content": "【2027KPL春季赛】1月1日 南通Hero久竞 VS 西安WE",
+        "bvid": "BV1Fy2ezPEsA",
+        "author": "哔哩哔哩王者荣耀赛事",
+        "duration": "57:57",
+        "cover": "//i1.hdslb.com/bfs/archive/e8bbb3842c0a4eb2473ff09c67cb64e9ce507aed.jpg",
+        "embedUrl": "https://player.bilibili.com/player.html?isOutside=true&bvid=BV1Fy2ezPEsA&p=1&high_quality=1&danmaku=0&autoplay=0",
         "hotTitle": "南通Hero久竞 vs 西安WE KPL"
       },
       {
@@ -1162,10 +1162,10 @@
     ]
   },
   "providerUpdatedTime": {
-    "thepaper": 1798785663219,
-    "bilibili": 1798785671699,
-    "qbitai": 1798785698689,
-    "36kr": 1798785699033
+    "thepaper": 1798786563518,
+    "bilibili": 1798785555201,
+    "qbitai": 1798786597632,
+    "36kr": 1798786597958
   },
   "failures": {}
 }
